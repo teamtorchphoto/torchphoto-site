@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>A practical NAS folder structure for iPhone photos | TorchPhoto</title>
+    <meta name="description" content="Organize a shared NAS photo archive with per-device inboxes, date-based folders and file names that keep Live Photo stills and videos together.">
+    <link rel="canonical" href="https://torchphoto.com/blog/organize-nas-photo-folders/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="A practical NAS folder structure for iPhone photos | TorchPhoto">
+    <meta property="og:description" content="Organize a shared NAS photo archive with per-device inboxes, date-based folders and file names that keep Live Photo stills and videos together.">
+    <meta property="og:url" content="https://torchphoto.com/blog/organize-nas-photo-folders/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "A practical NAS folder structure for iPhone photos",
+          "description": "Organize a shared NAS photo archive with per-device inboxes, date-based folders and file names that keep Live Photo stills and videos together.",
+          "url": "https://torchphoto.com/blog/organize-nas-photo-folders/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/organize-nas-photo-folders/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Browsing",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "A practical NAS folder structure for iPhone photos",
+              "item": "https://torchphoto.com/blog/organize-nas-photo-folders/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#browsing">Browse your library</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>A practical NAS folder structure for iPhone photos</h1>
+                    <p class="article-lead">Use a writable inbox per device and a stable archive organized by year and event or month. That gives each upload a predictable destination and makes files easier to find or restore from another client without relying on a photo app’s catalog.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#separate-incoming-files-from-the-long-term-archive">Separate incoming files from the long-term archive</a></li>
+                        <li><a href="#preserve-pairs-and-avoid-collisions">Preserve pairs and avoid collisions</a></li>
+                        <li><a href="#roll-out-a-new-structure-one-folder-at-a-time">Roll out a new structure one folder at a time</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="separate-incoming-files-from-the-long-term-archive">Separate incoming files from the long-term archive</h2>
+                <p>Use <code>Incoming</code> for backups still being reviewed. Keep permanent folders somewhere you can give family members read access without letting them change the originals. One workable structure for two phones and a camera looks like this:</p>
+                <pre><code>Photos/
+  Incoming/
+    Alex-iPhone/
+    Sam-iPhone/
+    Camera/
+  Archive/
+    2025/
+      2025-08 Camping/
+    2026/
+      2026-01/
+      2026-07 Coast Trip/</code></pre>
+                <p>For routine photos, a month folder is usually enough. Give a named folder to events you expect to revisit as a set. Zero-pad months so folder names sort chronologically in a file list. For a multi-day event, use the first date or month consistently so it’s easy to guess where it landed.</p>
+                <h2 id="preserve-pairs-and-avoid-collisions">Preserve pairs and avoid collisions</h2>
+                <p>Two cameras can produce <code>IMG_0001.JPG</code>. Keep device inboxes separate and check for a name collision when merging them. If you rename files, apply the same base-name change to both parts of a Live Photo. Keep the paired still and motion clip in the same folder. Preserve useful sidecars from an export alongside the files they describe.</p>
+                <p>Use one convention for edits. For example, keep originals under their existing names and put JPEG exports intended for sharing under a clearly named <code>Edited</code> subfolder. This makes it easy to tell which file to restore later and which one is already cropped or resized.</p>
+                <h2 id="roll-out-a-new-structure-one-folder-at-a-time">Roll out a new structure one folder at a time</h2>
+                <ol>
+                <li>Start with future uploads. Leave older folders in place while you decide whether a migration is worth the effort.</li>
+                <li>Copy one older folder into the proposed structure. Verify file counts, open representative originals and check any pairs before changing the old location.</li>
+                <li>Point TorchPhoto to the verified path and generate thumbnails there. A move or rename can change the path associated with prepared previews and locally stored app information.</li>
+                </ol>
+                <p>If your goal is to find pictures from a date across devices, generate thumbnails and use PRO’s Timeline Viewer before moving thousands of files. You can browse the same date across folders and keep an archive structure that already works.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../guide.html#viewer-organization">TorchPhoto folder browsing and display guide</a></li>
+                    <li><a href="../../guide.html#directory-selection-mode">TorchPhoto directory selection guide</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">How to back up iPhone photos to a NAS</a></h3>
+                    <p>Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../nas-photo-timeline-viewer-iphone/">Browse NAS photos by date or location with Timeline Viewer</a></h3>
+                    <p>Use TorchPhoto PRO’s Timeline Viewer to browse by year, month, day or map across servers. Learn how thumbnails, capture dates and GPS affect the view.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">How to back up and restore Live Photos from a NAS</a></h3>
+                    <p>Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

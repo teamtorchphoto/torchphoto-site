@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>How to back up iPhone photos to a NAS | TorchPhoto</title>
+    <meta name="description" content="Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.">
+    <link rel="canonical" href="https://torchphoto.com/blog/back-up-iphone-photos-to-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to back up iPhone photos to a NAS | TorchPhoto">
+    <meta property="og:description" content="Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.">
+    <meta property="og:url" content="https://torchphoto.com/blog/back-up-iphone-photos-to-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "How to back up iPhone photos to a NAS",
+          "description": "Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.",
+          "url": "https://torchphoto.com/blog/back-up-iphone-photos-to-nas/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/back-up-iphone-photos-to-nas/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Backup",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to back up iPhone photos to a NAS",
+              "item": "https://torchphoto.com/blog/back-up-iphone-photos-to-nas/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Back up &amp; restore</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>How to back up iPhone photos to a NAS</h1>
+                    <p class="article-lead">Connect to a writable folder on your NAS, upload a small batch from your iPhone, then open and restore a few files from the destination. A regular backup is much easier to trust after you’ve seen it work in both directions.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#give-uploads-their-own-folder">Give uploads their own folder</a></li>
+                        <li><a href="#upload-a-batch-small-enough-to-check">Upload a batch small enough to check</a></li>
+                        <li><a href="#open-a-copy-from-the-destination">Open a copy from the destination</a></li>
+                        <li><a href="#set-a-routine-you-can-check">Set a routine you can check</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="give-uploads-their-own-folder">Give uploads their own folder</h2>
+                <p>Create a destination such as <code>Photos/Incoming/Alex-iPhone</code>. A separate folder keeps new uploads away from the family archive and makes it clear which files came from which phone. Give the account read and write access to this folder. A family member who only views the main archive can use a different account with read access there.</p>
+                <p>On your home Wi-Fi, add your server in TorchPhoto with the protocol the NAS already offers. For a typical SMB setup, you need the NAS address, account credentials and the share name, plus any subfolder you want as the starting point. Open the destination and confirm you can see its contents before starting a transfer.</p>
+                <h2 id="upload-a-batch-small-enough-to-check">Upload a batch small enough to check</h2>
+                <ol>
+                <li><strong>Choose three distinct items.</strong> A recent photo, a video with sound and one Live Photo cover three different restore cases. Pick files you can recognize and safely use for a test.</li>
+                <li><strong>Open the Upload screen.</strong> Select the NAS, destination and test items. Review the media options. Enable Live Photo video upload if you want the motion component, and choose JPEG conversion only if a JPEG copy fits your archive policy.</li>
+                <li><strong>Start on stable Wi-Fi.</strong> Keep TorchPhoto in the foreground for a large manual transfer. Use the Upload screen’s Wi-Fi-only setting if you want manual uploads to stop when Wi-Fi drops.</li>
+                <li><strong>Review the Upload Log and the NAS folder.</strong> A skipped file calls for a quick look at what already exists. For a Live Photo, expect two components when you’ve asked for both.</li>
+                </ol>
+                <h2 id="open-a-copy-from-the-destination">Open a copy from the destination</h2>
+                <p>Open a full-resolution photo and play the video with sound from the NAS, preferably from a second device. Check a photo’s dimensions and capture date against what you expected. Next, save a sample back to Photos using the workflow you plan to rely on. A TorchPhoto thumbnail can help you find the item. Recovery depends on the original file being readable.</p>
+                <aside class="note"><strong>Before clearing space</strong><p>Keep the iPhone copies until you’ve checked the NAS originals and made a second independent copy of irreplaceable files. If iCloud Photos is enabled, deleting an item in Photos also syncs that deletion to other devices using the library.</p></aside>
+                <h2 id="set-a-routine-you-can-check">Set a routine you can check</h2>
+                <p>After the sample passes, transfer older months in batches and review each batch before moving on. For ongoing captures, use manual date ranges or schedule the date-based shortcut with TorchPhoto PRO. Write down the destination and the last date you verified so a missed run is easy to recover.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../guide.html#upload-backup">TorchPhoto upload guide</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">How to verify a NAS photo backup and restore it to iPhone</a></h3>
+                    <p>Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">How to back up and restore Live Photos from a NAS</a></h3>
+                    <p>Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">Connect an iPhone to a Synology NAS photo folder over SMB</a></h3>
+                    <p>Set up a Synology SMB photo share for iPhone. Verify the share name, DSM permissions and TorchPhoto root path before your first upload.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

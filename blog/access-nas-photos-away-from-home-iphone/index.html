@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>How to access NAS photos away from home on iPhone | TorchPhoto</title>
+    <meta name="description" content="Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.">
+    <link rel="canonical" href="https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to access NAS photos away from home on iPhone | TorchPhoto">
+    <meta property="og:description" content="Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.">
+    <meta property="og:url" content="https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "How to access NAS photos away from home on iPhone",
+          "description": "Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.",
+          "url": "https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Connections",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to access NAS photos away from home on iPhone",
+              "item": "https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#connections">Connect your NAS</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>How to access NAS photos away from home on iPhone</h1>
+                    <p class="article-lead">If your NAS works over SMB at home, use a trusted VPN route into the home network for remote access. Test over cellular before you leave. For times when the server is asleep or the route is unavailable, prepare thumbnails and separately save any originals you’ll need.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#start-from-a-working-home-connection">Start from a working home connection</a></li>
+                        <li><a href="#test-with-wi-fi-switched-off">Test with Wi-Fi switched off</a></li>
+                        <li><a href="#when-the-vpn-connects-but-files-don-t-open">When the VPN connects but files don’t open</a></li>
+                        <li><a href="#prepare-a-small-offline-collection">Prepare a small offline collection</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="start-from-a-working-home-connection">Start from a working home connection</h2>
+                <p>On home Wi-Fi, use the server account and folder you plan to take with you. Open one original in TorchPhoto. This gives you a baseline: if the same photo opens at home but times out away from home, check the remote route before changing passwords or folder permissions.</p>
+                <p>Set up remote access using a supported VPN on your router, NAS or another trusted device on your network. The iPhone needs a route to the NAS address, and that route needs to permit the service you use. Keep the SMB service private. For a regular home share, leave TCP port 445 closed to inbound internet traffic.</p>
+                <h2 id="test-with-wi-fi-switched-off">Test with Wi-Fi switched off</h2>
+                <ol>
+                <li>Turn off Wi-Fi on the iPhone and connect the VPN over cellular. Check that the VPN route includes your NAS network.</li>
+                <li>Open the same server in TorchPhoto using an address that resolves over the VPN. If the local hostname works only at home, try the reachable private address or the name your VPN configuration provides.</li>
+                <li>Go to the folder and request an original. Use a small file first. A cached grid can appear even if the current network can’t reach the NAS.</li>
+                <li>If you expect to upload, copy one test photo to a writable folder and read it back. Test automatic original loading separately if you limit downloads over cellular.</li>
+                </ol>
+                <h2 id="when-the-vpn-connects-but-files-don-t-open">When the VPN connects but files don’t open</h2>
+                <p>Check whether the NAS is awake and whether the VPN actually routes to its subnet. A home subnet and the Wi-Fi network you’re visiting can use overlapping private addresses. If the connection works over cellular but fails on a specific Wi-Fi network, that overlap or the network’s restrictions are worth checking. Compare a direct original download with cached browsing before troubleshooting the viewer.</p>
+                <h2 id="prepare-a-small-offline-collection">Prepare a small offline collection</h2>
+                <p>Before a flight or a planned server shutdown, generate thumbnails for the folders you care about while connected. Save the few full-resolution photos or videos you know you’ll need. At the airport, the saved originals are the copy you can send or edit. The cached grid helps you find and revisit other images until the server is back.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../guide.html#vpn-ftp-security">TorchPhoto’s VPN and FTP connection notes</a></li>
+                    <li><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-secure-traffic">Microsoft’s guide to protecting SMB traffic</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">How to browse NAS photos offline on iPhone</a></h3>
+                    <p>Prepare TorchPhoto thumbnails while your NAS is online, then browse saved previews after shutdown. Know when you need a downloaded original.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?</a></h3>
+                    <p>Compare TorchPhoto’s five supported protocols by home-network use, encryption and setup. Choose the endpoint that fits how you browse and back up photos.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone can’t connect to your NAS? Find where it fails</a></h3>
+                    <p>Diagnose an iPhone-to-NAS timeout, rejected login, empty SMB share or failed upload with a step-by-step checklist and a second-client test.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

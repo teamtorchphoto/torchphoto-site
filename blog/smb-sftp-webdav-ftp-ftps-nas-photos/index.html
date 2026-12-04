@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>SMB, SFTP, WebDAV, FTP or FTPS for NAS photos? | TorchPhoto</title>
+    <meta name="description" content="Compare TorchPhoto’s five supported protocols by home-network use, encryption and setup. Choose the endpoint that fits how you browse and back up photos.">
+    <link rel="canonical" href="https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="SMB, SFTP, WebDAV, FTP or FTPS for NAS photos? | TorchPhoto">
+    <meta property="og:description" content="Compare TorchPhoto’s five supported protocols by home-network use, encryption and setup. Choose the endpoint that fits how you browse and back up photos.">
+    <meta property="og:url" content="https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?",
+          "description": "Compare TorchPhoto’s five supported protocols by home-network use, encryption and setup. Choose the endpoint that fits how you browse and back up photos.",
+          "url": "https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Connections",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?",
+              "item": "https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#connections">Connect your NAS</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?</h1>
+                    <p class="article-lead">Start with SMB for a NAS share on your home network. Use SFTP if you already have an SSH file-transfer endpoint, or HTTPS WebDAV if your server offers it. TorchPhoto also supports FTP and FTPS. Choose the service your server actually runs and test both browsing and uploading before switching a library over.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#choose-by-network-and-server-setup">Choose by network and server setup</a></li>
+                        <li><a href="#make-each-comparison-with-the-same-files">Make each comparison with the same files</a></li>
+                        <li><a href="#keep-the-path-tied-to-the-protocol">Keep the path tied to the protocol</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="choose-by-network-and-server-setup">Choose by network and server setup</h2>
+                <div class="table-wrap"><table><caption>Common ways to connect an iPhone to a photo archive</caption><thead><tr><th scope="col">Protocol</th><th scope="col">Where it fits</th><th scope="col">What to confirm</th></tr></thead><tbody>
+                <tr><th scope="row">SMB</th><td>An existing NAS or computer share, usually on a private network or over a VPN.</td><td>Share name, credentials and root path. For access away from home, use a private route.</td></tr>
+                <tr><th scope="row">SFTP</th><td>A server that provides file transfer over SSH.</td><td>SSH endpoint and the folder visible to the SFTP account. Its root can differ from the system path.</td></tr>
+                <tr><th scope="row">WebDAV</th><td>An HTTP-based file service. Pick the HTTPS endpoint for encrypted transport.</td><td>The full WebDAV endpoint path and a valid certificate. A browser login page is a different URL.</td></tr>
+                <tr><th scope="row">FTP</th><td>A legacy service on a controlled private network.</td><td>Plain FTP lacks transport encryption. Use a trusted private network or an encrypted tunnel.</td></tr>
+                <tr><th scope="row">FTPS</th><td>A server that provides FTP protected with TLS.</td><td>Match the server’s FTPS settings and certificate. FTPS is a separate service from SSH-based SFTP.</td></tr>
+                </tbody></table></div>
+                <h2 id="make-each-comparison-with-the-same-files">Make each comparison with the same files</h2>
+                <p>If your NAS offers more than one protocol, open the same folder and try a small photo, a large video and an upload to a test directory. Try it on the network you actually use. Home Wi-Fi, a VPN route and a remote HTTPS service can behave differently even when all three connect to the same storage. The photo library, network and server settings matter more than a universal speed ranking.</p>
+                <h2 id="keep-the-path-tied-to-the-protocol">Keep the path tied to the protocol</h2>
+                <p><code>FamilyPhotos/Trips</code> may be the correct SMB root, while the same files could appear as <code>/archive/trips</code> through SFTP or under a WebDAV endpoint. Copy the endpoint details from the server configuration. When testing a replacement connection, compare the folder contents, read one original and try writing only to the folder intended for uploads.</p>
+                <aside class="note"><strong>Changing an existing connection</strong><p>Check how your app settings and prepared thumbnails are associated with the old server and path before removing that connection. Keep the old setup until you’ve confirmed you can open originals under the replacement.</p></aside>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="https://man.openbsd.org/sftp">OpenBSD’s SFTP manual</a></li>
+                    <li><a href="https://www.rfc-editor.org/rfc/rfc4217">IETF specification for FTP over TLS</a></li>
+                    <li><a href="https://www.rfc-editor.org/rfc/rfc4918">IETF WebDAV specification</a></li>
+                    <li><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-secure-traffic">Microsoft’s guide to securing SMB traffic</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">Connect an iPhone to a Synology NAS photo folder over SMB</a></h3>
+                    <p>Set up a Synology SMB photo share for iPhone. Verify the share name, DSM permissions and TorchPhoto root path before your first upload.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../connect-iphone-to-qnap-nas/">Connect an iPhone to a QNAP NAS photo share over SMB</a></h3>
+                    <p>Connect TorchPhoto to a QNAP QTS photo share, with a small read/write test and a practical fix for accounts that can browse but cannot upload.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">How to access NAS photos away from home on iPhone</a></h3>
+                    <p>Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

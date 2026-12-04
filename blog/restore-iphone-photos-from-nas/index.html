@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>How to verify a NAS photo backup and restore it to iPhone | TorchPhoto</title>
+    <meta name="description" content="Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.">
+    <link rel="canonical" href="https://torchphoto.com/blog/restore-iphone-photos-from-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to verify a NAS photo backup and restore it to iPhone | TorchPhoto">
+    <meta property="og:description" content="Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.">
+    <meta property="og:url" content="https://torchphoto.com/blog/restore-iphone-photos-from-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "How to verify a NAS photo backup and restore it to iPhone",
+          "description": "Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.",
+          "url": "https://torchphoto.com/blog/restore-iphone-photos-from-nas/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/restore-iphone-photos-from-nas/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Backup",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to verify a NAS photo backup and restore it to iPhone",
+              "item": "https://torchphoto.com/blog/restore-iphone-photos-from-nas/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Back up &amp; restore</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>How to verify a NAS photo backup and restore it to iPhone</h1>
+                    <p class="article-lead">Choose a recent still, an older photo, a video with sound and a Live Photo from the NAS. Open the originals and save fresh copies to an iPhone. You’ll learn whether the account, files and restore workflow are ready while you still have the source library.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#choose-a-sample-with-different-failure-modes">Choose a sample with different failure modes</a></li>
+                        <li><a href="#restore-and-inspect-independent-copies">Restore and inspect independent copies</a></li>
+                        <li><a href="#read-the-result-at-the-right-level">Read the result at the right level</a></li>
+                        <li><a href="#repeat-after-a-change-that-affects-recovery">Repeat after a change that affects recovery</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="choose-a-sample-with-different-failure-modes">Choose a sample with different failure modes</h2>
+                <p>Take samples from more than one upload date or device folder. A recent JPEG confirms that basic viewing works. An old iCloud export checks your historical batch. A video tests sustained access and playback, and a Live Photo needs two valid originals. If the library also includes files such as RAW images, add one from each format you care about.</p>
+                <p>Use the account you’ll have on a replacement phone, including any read-only permissions you normally use. Write down the share, folder and expected format for each sample before opening TorchPhoto.</p>
+                <h2 id="restore-and-inspect-independent-copies">Restore and inspect independent copies</h2>
+                <ol>
+                <li><strong>Check the server copy.</strong> Open the NAS folder from the phone or another client. Confirm the expected files exist and have plausible sizes, then read or play each original.</li>
+                <li><strong>Save a photo and a video to the phone.</strong> In TorchPhoto, open each original and use its save or download option. After saving, inspect the new copy in Apple Photos. Check dimensions for the still and duration, picture and sound for the video.</li>
+                <li><strong>Restore a Live Photo.</strong> In TorchPhoto PRO, use Video Pairing and <strong>Save Live Photo</strong> with both original files reachable. Press and hold the saved item in Photos to verify motion.</li>
+                <li><strong>Check capture dates where they matter.</strong> Compare the media date in Photos or in file metadata with the known capture. A new NAS modification date often records the copy operation.</li>
+                </ol>
+                <h2 id="read-the-result-at-the-right-level">Read the result at the right level</h2>
+                <ul>
+                <li><strong>Upload Log:</strong> identifies completed, skipped and failed work. Match the entries to the expected batch and investigate gaps.</li>
+                <li><strong>Cached preview:</strong> shows that a thumbnail was prepared at some point. Try opening the original to test what is reachable now.</li>
+                <li><strong>Sample restore:</strong> proves the tested files and workflow worked. For a migration, reconcile the rest of the library against a folder inventory or the source batches as well. Two component files can correspond to one Live Photo in the source count.</li>
+                </ul>
+                <h2 id="repeat-after-a-change-that-affects-recovery">Repeat after a change that affects recovery</h2>
+                <p>Run the sample again after moving the archive, changing credentials or switching export settings. If you also maintain versioned USB or off-site copies, periodically read a sample directly from that copy. Keep the restoration notes with your backup documentation, without storing passwords in the notes.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../guide.html#Save-Live-Photo">TorchPhoto Save Live Photo guide</a></li>
+                    <li><a href="../../guide.html#upload-backup">TorchPhoto upload and backup guide</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">How to back up iPhone photos to a NAS</a></h3>
+                    <p>Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">How to back up and restore Live Photos from a NAS</a></h3>
+                    <p>Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">How to browse NAS photos offline on iPhone</a></h3>
+                    <p>Prepare TorchPhoto thumbnails while your NAS is online, then browse saved previews after shutdown. Know when you need a downloaded original.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

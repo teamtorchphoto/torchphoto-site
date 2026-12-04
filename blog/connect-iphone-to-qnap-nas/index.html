@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Connect an iPhone to a QNAP NAS photo share over SMB | TorchPhoto</title>
+    <meta name="description" content="Connect TorchPhoto to a QNAP QTS photo share, with a small read/write test and a practical fix for accounts that can browse but cannot upload.">
+    <link rel="canonical" href="https://torchphoto.com/blog/connect-iphone-to-qnap-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Connect an iPhone to a QNAP NAS photo share over SMB | TorchPhoto">
+    <meta property="og:description" content="Connect TorchPhoto to a QNAP QTS photo share, with a small read/write test and a practical fix for accounts that can browse but cannot upload.">
+    <meta property="og:url" content="https://torchphoto.com/blog/connect-iphone-to-qnap-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Connect an iPhone to a QNAP NAS photo share over SMB",
+          "description": "Connect TorchPhoto to a QNAP QTS photo share, with a small read/write test and a practical fix for accounts that can browse but cannot upload.",
+          "url": "https://torchphoto.com/blog/connect-iphone-to-qnap-nas/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/connect-iphone-to-qnap-nas/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Connections",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Connect an iPhone to a QNAP NAS photo share over SMB",
+              "item": "https://torchphoto.com/blog/connect-iphone-to-qnap-nas/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#connections">Connect your NAS</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Connect an iPhone to a QNAP NAS photo share over SMB</h1>
+                    <p class="article-lead">Enable Microsoft Networking on the QNAP, then connect from iPhone with a NAS account that has access to the exact share. Use a read-only account for viewing or a separate writable destination for phone backups.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#confirm-smb-and-set-up-two-destinations">Confirm SMB and set up two destinations</a></li>
+                        <li><a href="#prove-the-basic-connection-before-backing-up">Prove the basic connection before backing up</a></li>
+                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">Fix a share you can browse but can’t write to</a></li>
+                        <li><a href="#keep-the-connection-predictable">Keep the connection predictable</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="confirm-smb-and-set-up-two-destinations">Confirm SMB and set up two destinations</h2>
+                <p>QTS calls SMB <strong>Microsoft Networking</strong>. Look under Control Panel’s network and file services for that service and enable file sharing there. The exact grouping varies with QTS and the installed SMB Service version. Check the guide for your release if you can’t find the option.</p>
+                <p>If the same NAS keeps a family archive and new phone uploads, consider two shares. For example, give the phone read-only access to <code>FamilyArchive</code> and read/write access to <code>PhoneImports</code>. That keeps a new batch easy to find and reduces the chance of changing the archive when selecting an upload destination.</p>
+                <h2 id="prove-the-basic-connection-before-backing-up">Prove the basic connection before backing up</h2>
+                <ol>
+                <li>From the iPhone on your local Wi-Fi, use Apple Files to connect to the NAS address as a registered user. Use the QNAP account you intend to enter in TorchPhoto.</li>
+                <li>Open the share and read a photo you recognize. For <code>PhoneImports</code>, try copying one small, disposable file into the exact target folder.</li>
+                <li>In TorchPhoto, add an <strong>SMB</strong> server with the NAS address and the same login. Enter the root path beginning with the QTS share name, such as <code>PhoneImports/Alex-iPhone</code>.</li>
+                <li>Open the destination in TorchPhoto, upload a sample and check it in QNAP File Station. Then download or open the original to make sure the same account can read the copy.</li>
+                </ol>
+                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">Fix a share you can browse but can’t write to</h2>
+                <p>In QTS, review the account’s permissions for the share and any rules on the destination subfolder. Group membership can affect the effective permission. Test with the phone’s own account: a successful operation in File Station with an administrator account tells you very little about the permissions that the iPhone receives.</p>
+                <p>If writing one folder succeeds and another fails, check the second folder’s permissions and confirm that TorchPhoto is pointing to the folder you tested. If all writes fail, verify the share is writable for that user and the volume has free space before retrying a large photo batch.</p>
+                <h2 id="keep-the-connection-predictable">Keep the connection predictable</h2>
+                <p>Save the share names and account purpose in your backup notes. If your router regularly reassigns the NAS address, consider a router-side address reservation or a hostname you have verified from the iPhone. Test again after moving the NAS to a new network or renaming a share.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="https://docs.qnap.com/operating-system/qts/5.1.x/en-us/configuring-samba-microsoft-networking-settings-7447174D.html">QNAP’s Microsoft Networking setup</a></li>
+                    <li><a href="https://docs.qnap.com/operating-system/qts/5.2.x/en-us/shared-folder-permissions-52AE082A.html">QNAP’s shared folder permission guide</a></li>
+                    <li><a href="../../guide.html#add-a-server">TorchPhoto server setup</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone can’t connect to your NAS? Find where it fails</a></h3>
+                    <p>Diagnose an iPhone-to-NAS timeout, rejected login, empty SMB share or failed upload with a step-by-step checklist and a second-client test.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">How to back up iPhone photos to a NAS</a></h3>
+                    <p>Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?</a></h3>
+                    <p>Compare TorchPhoto’s five supported protocols by home-network use, encryption and setup. Choose the endpoint that fits how you browse and back up photos.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

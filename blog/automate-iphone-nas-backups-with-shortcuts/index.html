@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Automate iPhone photo backups to a NAS with Shortcuts | TorchPhoto</title>
+    <meta name="description" content="Set up TorchPhoto PRO’s date-based backup in iOS Shortcuts, verify the destination and upload logs, and recover a missed day.">
+    <link rel="canonical" href="https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Automate iPhone photo backups to a NAS with Shortcuts | TorchPhoto">
+    <meta property="og:description" content="Set up TorchPhoto PRO’s date-based backup in iOS Shortcuts, verify the destination and upload logs, and recover a missed day.">
+    <meta property="og:url" content="https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../../blog/blog.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Automate iPhone photo backups to a NAS with Shortcuts",
+          "description": "Set up TorchPhoto PRO’s date-based backup in iOS Shortcuts, verify the destination and upload logs, and recover a missed day.",
+          "url": "https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/"
+          },
+          "inLanguage": "en",
+          "articleSection": "Backup",
+          "author": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "TorchPhoto",
+            "url": "https://torchphoto.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://torchphoto.com/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://torchphoto.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://torchphoto.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Automate iPhone photo backups to a NAS with Shortcuts",
+              "item": "https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../../#features">Features</a>
+                <a href="../../#screenshots">Screenshots</a>
+                <a href="../../#pro">PRO</a>
+                <a href="../../#support">Support</a>
+                <a href="../../blog/" aria-current="location">Blog</a>
+            </nav>
+            <a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">Download<span class="visually-hidden"> on the App Store</span></a>
+        </div>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Back up &amp; restore</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Automate iPhone photo backups to a NAS with Shortcuts</h1>
+                    <p class="article-lead">Run TorchPhoto PRO’s Back Up Today’s Items shortcut manually once, check the NAS folder, then schedule it in Shortcuts. Keep a way to backfill specific dates for nights when your phone can’t reach the server.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#configure-the-upload-before-scheduling-it">Configure the upload before scheduling it</a></li>
+                        <li><a href="#schedule-when-the-nas-is-usually-awake">Schedule when the NAS is usually awake</a></li>
+                        <li><a href="#recover-a-missed-day">Recover a missed day</a></li>
+                        <li><a href="#choose-the-action-that-fits-the-job">Choose the action that fits the job</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="configure-the-upload-before-scheduling-it">Configure the upload before scheduling it</h2>
+                <ol>
+                <li>In TorchPhoto, register the NAS and upload a single photo manually to the folder you plan to use. Resolve any write permission issue before opening Shortcuts.</li>
+                <li>On the Upload page, review saved options for Live Photo video, JPEG conversion and any other media you want included. Grant Photos access in iOS. Limited access restricts which items the date-based action can see.</li>
+                <li>Open <strong>Settings → Set Up Shortcut</strong>, choose <strong>Back Up Today’s Items</strong> and select the saved server and folder. Use a dedicated folder per phone if several devices upload to one NAS.</li>
+                <li>Run it once from Shortcuts. Check <strong>Upload Logs</strong> in TorchPhoto and open at least one original from the destination. Review skipped and failed entries as well as successes.</li>
+                </ol>
+                <h2 id="schedule-when-the-nas-is-usually-awake">Schedule when the NAS is usually awake</h2>
+                <p>In Shortcuts, create a <strong>Personal Automation</strong> with a trigger such as <em>Time of Day</em>. Set it to run the saved shortcut. Choose the automatic run option if your trigger and iOS version offer it. Pick a time when the phone is normally on your network and the NAS is reachable. A run shortly before bedtime leaves time to check whether the transfer started and still covers most of that day’s captures.</p>
+                <p>Verify the first scheduled run with the phone in its usual state. A manual test confirms the destination and permissions. The scheduled test checks the trigger, device conditions and network at the time you’ll actually use it.</p>
+                <aside class="note"><strong>Wi-Fi behavior</strong><p>TorchPhoto’s <em>Upload over Wi-Fi only</em> setting applies to uploads from the manual Upload screen. Shortcuts uploads have a separate execution path. Choose a trigger and network setup appropriate to the connection you want to use.</p></aside>
+                <h2 id="recover-a-missed-day">Recover a missed day</h2>
+                <p>If the NAS was off on Tuesday, Wednesday’s Today shortcut targets Wednesday. Open <strong>Upload by Date</strong> with Tuesday as both start and end, or use a date range for several missed days. The start and end dates are both included. Check the results for skipped duplicates and failed items. If a transfer was interrupted, open TorchPhoto’s Upload page to see whether a saved upload can be resumed.</p>
+                <h2 id="choose-the-action-that-fits-the-job">Choose the action that fits the job</h2>
+                <p><strong>Upload by Date</strong> selects items from the permitted photo library and can run on a schedule. <strong>Upload Files</strong> works with files passed by earlier steps. The preset <strong>Back Up Selected Items</strong> uses a picker and is best for manual runs, such as choosing images from a trip. Keep the date-based preset for a recurring camera-roll backup.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../shortcutsetting.html">TorchPhoto shortcut setup</a></li>
+                    <li><a href="../../shortcuts.html#automation-triggers">TorchPhoto automation guide</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/shortcuts/apd602971e63/ios">Apple’s personal automation guide</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">How to back up and restore Live Photos from a NAS</a></h3>
+                    <p>Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">How to access NAS photos away from home on iPhone</a></h3>
+                    <p>Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">How to verify a NAS photo backup and restore it to iPhone</a></h3>
+                    <p>Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
