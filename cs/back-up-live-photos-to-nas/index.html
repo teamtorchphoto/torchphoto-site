@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="cs"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Jak zálohovat a obnovit Live Photos z NAS | TorchPhoto</title>
+    <meta name="description" content="Udržujte stálý obrázek a MOV na vašem NAS, párejte je v TorchPhoto PRO a ověřte obnovené Live Photo v Apple Photos.">
+    <link rel="canonical" href="https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="cs_CZ">
+    <meta property="og:title" content="Jak zálohovat a obnovit Live Photos z NAS | TorchPhoto">
+    <meta property="og:description" content="Udržujte stálý obrázek a MOV na vašem NAS, párejte je v TorchPhoto PRO a ověřte obnovené Live Photo v Apple Photos.">
+    <meta property="og:url" content="https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Jak zálohovat a obnovit Live Photos z NAS",
+      "description": "Udržujte stálý obrázek a MOV na vašem NAS, párejte je v TorchPhoto PRO a ověřte obnovené Live Photo v Apple Photos.",
+      "url": "https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/"
+      },
+      "inLanguage": "cs",
+      "articleSection": "zálohování",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      },
+      "image": "https://torchphoto.com/blog/assets/live-photo-pair.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Domů",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/cs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jak zálohovat a obnovit Live Photos z NAS",
+          "item": "https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skok do obsahu</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Hlavní navigace">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">Funkce</a></li>
+                <li><a href="../../../#screenshots">Scénář</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">Podpora</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Stáhnout z App Store">Download</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Jazyk: Čeština"><span class="blog-current-language">Čeština</span></summary><div class="blog-language-menu"><a href="../../back-up-live-photos-to-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/back-up-live-photos-to-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/back-up-live-photos-to-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="./" hreflang="cs" lang="cs" dir="auto" aria-current="page">Čeština</a><a href="../../da/back-up-live-photos-to-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/back-up-live-photos-to-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/back-up-live-photos-to-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/back-up-live-photos-to-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/back-up-live-photos-to-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/back-up-live-photos-to-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/back-up-live-photos-to-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/back-up-live-photos-to-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/back-up-live-photos-to-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/back-up-live-photos-to-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/back-up-live-photos-to-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/back-up-live-photos-to-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/back-up-live-photos-to-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/back-up-live-photos-to-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/back-up-live-photos-to-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/back-up-live-photos-to-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/back-up-live-photos-to-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/back-up-live-photos-to-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/back-up-live-photos-to-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/back-up-live-photos-to-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/back-up-live-photos-to-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/back-up-live-photos-to-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/back-up-live-photos-to-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/back-up-live-photos-to-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/back-up-live-photos-to-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/back-up-live-photos-to-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/back-up-live-photos-to-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/back-up-live-photos-to-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Otevřené menu" data-open-label="Otevřené menu" data-close-label="Blízké menu"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadkrumb">
+                        <ol>
+                            <li><a href="../../../">Domů</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Zpět a obnovit</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Jak zálohovat a obnovit Live Photos z NAS</h1>
+                    <p class="article-lead">Udržujte obě části každého Live Photo ve stejné složce NAS, s odpovídajícími jmény před rozšířením. s JPEG konverzí je povolen, pár může být IMG_4821.JPG a IMG_4821.MOV. TorchPhoto PRO může pářit kompatibilní soubory a uložit platný pár zpět do Apple Photos.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">Na této stránce</h2>
+                        <ul>
+                        <li><a href="#save-both-files-from-the-same-capture">Zachraňte oba soubory z stejného zachycení</a></li>
+                        <li><a href="#pair-and-restore-the-files-in-torchphoto-pro">Sdílení a obnovení souborů v TorchPhoto PRO</a></li>
+                        <li><a href="#troubleshoot-a-still-that-won-t-move">Zrušit stálý, který se nebude pohybovat</a></li>
+                        <li><a href="#use-the-right-shortcut-or-mac-export">Použijte správný krátký nebo Mac export</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="save-both-files-from-the-same-capture">Zachraňte oba soubory z stejného zachycení</h2>
+                <p>Na stránce Upload TorchPhoto, povolte uploadu Live Photo Video. Vyberte známý Live Photo a kopírujte ho do testovací složky. Pokud je konvertovat HEIC → JPG, zkontrolujte JPG a odpovídající MOV. S tím odem, může stále udržet svůj zdrojový formát, jako je HEIC. Pokud potřebujete nezměněnou archivní kopii, použijte nezměněný originální export a testujte tento tok práce samostatně.</p>
+                <pre><code>Family/2026/08/
+  IMG_4821.JPG
+  IMG_4821.MOV</code></pre>
+                <p>Udržujte původní pohybový klip se svým vlastním stálým. Přizpůsobení názvů souborů pomáhá divákům najít kamarády. Renaming neoddělitelného videa, aby se foto vyrovnalo, mu nedává vlastnosti platné Live Photo. Přeneste oba kamarády spolu, pokud se přemístíte do složky nebo změňte její jmenovací schéma.</p>
+                <figure class="article-figure figure-pair">
+                    <div class="figure-images">
+                        <img src="../../assets/live-photo-files.webp" alt="TorchPhoto složka zobrazující oddělené stále obrázky a MOV soubory" width="450" height="976" loading="lazy" decoding="async">
+                        <img src="../../assets/live-photo-pair.webp" alt="Stejný složka s soubory společníků zobrazených jako papírové položky" width="450" height="976" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption>Oddělené fotografie a video soubory v složce TorchPhoto, následovaly skupinové zobrazení s aktivací Párování videa.</figcaption>
+                </figure>
+                <h2 id="pair-and-restore-the-files-in-torchphoto-pro">Sdílení a obnovení souborů v TorchPhoto PRO</h2>
+                <ol>
+                <li>Připojte se k NAS a potvrďte, že účet může přečíst oba původní soubory.</li>
+                <li>V TorchPhoto PRO klepněte na Nastavení → Nastavení médií → Párování videa. Otevřete stálý a klepněte na párovou kontrolu v prohlížeči.</li>
+                <li>Stiskněte a držte video, které se hraje, a pak vyberte možnost Uložit živou fotku.</li>
+                <li>Otevřete uložený položku v aplikace Apple Photos a stiskněte ji a držte ji. Zkontrolujte, zda hraje očekávaný pohyb. Udělejte to jednou za každý vývoz nebo nahrávku pracovního toku, který plánujete použít.</li>
+                </ol>
+                <h2 id="troubleshoot-a-still-that-won-t-move">Zrušit stálý, který se nebude pohybovat</h2>
+                <p>Pokud MOV chybí z serveru, zkontrolujte možnost nahrávání Live Photo a kopírujte obě části z knihovny. Pokud existují oba soubory, ale kontrola páření není k dispozici, porovnejte jejich základní jména a mateřské složky. Po páření je aktivováno, může být odpovídající MOV dosaženo prostřednictvím foto prohlížeče namísto toho, aby se objevil jako druhý položka v síti.</p>
+                <p>Pokud párová kontrola funguje, ale úspora selže, zkontrolujte, že server je přístupný, oba soubory jsou čitelné a TorchPhoto může uložit do Fotografie.</p>
+                <h2 id="use-the-right-shortcut-or-mac-export">Použijte správný krátký nebo Mac export</h2>
+                <p>Nahrát podle data čte povolené položky z vaší fotografické knihovny a následuje uloženou možnost Live Photo video. Nahrát soubory dostává jakékoli předchozí akce nabídky. To může skupinové shromažďování stále a pohybové soubory, když oba jsou přenášeny a video možnost je aktivována. Pokud dostane pouze stálý, není žádný pohybový soubor k uploadu. Na Mac, Photos’ Export Unmodified Original exportuje Live Photo jako oddělené stálé a video soubory. Testovat obnovu při přidání souborů z nového zdroje.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Dokumentace</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#Live-Photo-Pairing">TorchPhoto Live Photo Pairing Guide - Připravte si</a></li>
+                    <li><a href="../../../guide.html#Save-Live-Photo">TorchPhoto Save Live Fotografie průvodce</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/photos/pht6e157c5f/mac">Apple Photo Export Guide - Vývozní průvodce</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">související průvodce</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min čtení</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">Jak zálohovat fotky z iPhonu na NAS</a></h3>
+                    <p>Kopírujte fotografie a videa iPhonu do NAS, vyberte bezpečnou destinaci, ověřte nahrávání a obnovte malý vzorek před spoléhat na zálohování.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min čtení</p>
+                    <h3><a href="../automate-iphone-nas-backups-with-shortcuts/">Automatizujte zálohování fotografií iPhone na NAS s krátkými úpravami</a></h3>
+                    <p>Nastavení datové zálohy společnosti TorchPhoto PRO v iOS Shortcuts, ověření cílového cíle a nahrávání záznamů a obnovení ztraceného dne.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min čtení</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">Jak ověřit zálohování fotografie NAS a obnovit ji na iPhone</a></h3>
+                    <p>Zkuste si vyzkoušet zálohování fotografie NAS obnovením stacionárního, videa a živého obrázku na iPhone. Zjistěte, co nahrávat záznamy a miniatury skutečně ověřují.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Přehrávejte všechny průvodce</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="nohy">
+                <a href="../../../#support">Podpora</a>
+                <a href="../../../guide.html">Uživatelský průvodce</a>
+                <a href="../../../privacy-policy.html">soukromí</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>
