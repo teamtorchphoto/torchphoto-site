@@ -3,14 +3,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>なぜNAS写真はコピー後に間違った日付を表示するのか | TorchPhoto</title>
-    <meta name="description" content="タイムラインが写真の内蔵撮影日かNAS変更日かを使用しているかどうかを確認します。既存のTorchPhotoトミュージアムをスキャンし、欠けている日付のファイルを処理します。">
+    <title>NASにコピーした写真の日付がずれる理由 | TorchPhoto</title>
+    <meta name="description" content="写真に記録された撮影日とNAS上のファイル更新日時を見比べ、TorchPhotoで作成済みのサムネイルの情報を更新する方法です。">
     <link rel="canonical" href="https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ja_JP">
-    <meta property="og:title" content="なぜNAS写真はコピー後に間違った日付を表示するのか | TorchPhoto">
-    <meta property="og:description" content="タイムラインが写真の内蔵撮影日かNAS変更日かを使用しているかどうかを確認します。既存のTorchPhotoトミュージアムをスキャンし、欠けている日付のファイルを処理します。">
+    <meta property="og:title" content="NASにコピーした写真の日付がずれる理由 | TorchPhoto">
+    <meta property="og:description" content="写真に記録された撮影日とNAS上のファイル更新日時を見比べ、TorchPhotoで作成済みのサムネイルの情報を更新する方法です。">
     <meta property="og:url" content="https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,15 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "なぜNAS写真はコピー後に間違った日付を表示するのか",
-      "description": "タイムラインが写真の内蔵撮影日かNAS変更日かを使用しているかどうかを確認します。既存のTorchPhotoトミュージアムをスキャンし、欠けている日付のファイルを処理します。",
+      "headline": "NASにコピーした写真の日付がずれる理由",
+      "description": "写真に記録された撮影日とNAS上のファイル更新日時を見比べ、TorchPhotoで作成済みのサムネイルの情報を更新する方法です。",
       "url": "https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/"
       },
       "inLanguage": "ja",
-      "articleSection": "トラブル解決",
+      "articleSection": "トラブルシューティング",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -53,7 +53,7 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "ホーム >",
+          "name": "ホーム",
           "item": "https://torchphoto.com/"
         },
         {
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "なぜNAS写真はコピー後に間違った日付を表示するのか",
+          "name": "NASにコピーした写真の日付がずれる理由",
           "item": "https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/"
         }
       ]
@@ -75,12 +75,12 @@
 </script>
 <link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/fix-wrong-photo-dates-on-nas/"></head>
 <body class="article-page">
-    <a class="skip-link" href="#main-content">コンテンツへのスキー</a>
+    <a class="skip-link" href="#main-content">本文へ移動</a>
     <header class="site-header">
-        <nav class="site-header-inner" aria-label="主な航海">
+        <nav class="site-header-inner" aria-label="メインメニュー">
             <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
             <ul class="site-nav" id="blog-menu">
-                <li><a href="../../../#features">特徴</a></li>
+                <li><a href="../../../#features">機能</a></li>
                 <li><a href="../../../#screenshots">スクリーンショット</a></li>
                 <li><a href="../../../#pro">PRO</a></li>
                 <li><a href="../../../#support">サポート</a></li>
@@ -95,48 +95,48 @@
         <article>
             <header class="article-header">
                 <div class="wrap">
-                    <nav class="breadcrumbs" aria-label="ブレイク">
+                    <nav class="breadcrumbs" aria-label="パンくずリスト">
                         <ol>
-                            <li><a href="../../../">ホーム &gt;</a></li>
+                            <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#troubleshooting">問題解決</a></li>
+                            <li><a href="../#troubleshooting">問題を解決する</a></li>
                         </ol>
                     </nav>
                     <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>なぜNAS写真はコピー後に間違った日付を表示するのか</h1>
-                    <p class="article-lead">NAS ファイルには、その内蔵撮影日が変わらない場合でも、変更の新しい日付が表示されます。TorchPhoto のタイムラインビューヤーは、利用可能なときに確認された内蔵撮影日付を使用し、ファイルの変更時間に戻ります。</p>
+                    <h1>NASにコピーした写真の日付がずれる理由</h1>
+                    <p class="article-lead">NASに写真をコピーすると、写真に記録された撮影日はそのままでも、ファイルの更新日時が変わることがあります。TorchPhotoのタイムラインビューアは、確認できた撮影日時を優先し、確認できないときはファイルの更新日時を使います。まとめて修正する前に、元の写真を1枚開いて両方の日付を確認してください。</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">目次</h2>
+                        <h2 id="contents-heading">この記事の内容</h2>
                         <ul>
-                        <li><a href="#compare-capture-time-and-file-time">ファイル時間とキャプチャ時間の比較</a></li>
-                        <li><a href="#refresh-dates-for-existing-thumbnails">既存のタンパク質の更新日</a></li>
-                        <li><a href="#decide-how-to-handle-a-missing-timestamp">欠けているタイムストンプを処理する方法</a></li>
+                        <li><a href="#compare-capture-time-and-file-time">撮影日時とファイルの更新日時を確認する</a></li>
+                        <li><a href="#refresh-dates-for-existing-thumbnails">作成済みのサムネイルの日付情報を更新する</a></li>
+                        <li><a href="#decide-how-to-handle-a-missing-timestamp">撮影日時がわからない場合</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="compare-capture-time-and-file-time">ファイル時間とキャプチャ時間の比較</h2>
-                <p>ドライブ移行後、この月のタイムラインに着陸する2018年の写真を想像してください. オリジナルを開いてメタデータビューで撮影情報をチェックします. NASが報告した変更日と比較してください. 新しい変更時間を持つ無限の2018年の撮影日は、メタデータを削除した輸出と異なるケースです。</p>
-                <p>スクリーンショット、スキャン、ダウンロード、編集されたエクスポートはカメラのオリジナルと異なる日付フィールドを持つことができます. カメラから実際の間違ったタイムストンプを持ち、時計が間違っていることもできます. 同じイベントからよく知られている良い参照を保持して、あなたがどのような問題を見ているかを知ることができます。</p>
-                <h2 id="refresh-dates-for-existing-thumbnails">既存のタンパク質の更新日</h2>
+                <h2 id="compare-capture-time-and-file-time">撮影日時とファイルの更新日時を確認する</h2>
+                <p>ドライブの移行後、2018年に撮った写真が今月のタイムラインに表示されたとします。元の写真を開いて、メタデータビューアで撮影日時を確認し、NAS上のファイル更新日時と比べてください。撮影日が2018年のままで更新日時だけが変わった場合と、書き出し時に撮影情報が失われた場合では、対処方法が異なります。</p>
+                <p>スクリーンショットやスキャン、ダウンロードした画像、編集後に書き出した写真には、カメラの元データと異なる日付が入っていることがあります。カメラの時計がずれていると、写真に記録された撮影日時そのものが正しくありません。同じイベントで撮影日時が正確な写真を1枚用意すると、原因を切り分けやすくなります。</p>
+                <h2 id="refresh-dates-for-existing-thumbnails">作成済みのサムネイルの日付情報を更新する</h2>
                 <ol>
-                <li>NAS に接続してオリジナルのオープンを確認します. メディアが作成されたトンネルを持っていない場合は、最初に1つを生成してタイムラインに表示できます。</li>
-                <li>TorchPhoto サーバーリストでは、タイムライン ビューヤーボタンを長く押してメタデータスキャンを開きます。</li>
-                <li>年または月の表示で代表的な項目を再度チェックします 古い準備された小説は、スキャン後に利用可能な撮影とGPSデータを得ることができます。</li>
+                <li>NASに接続し、元の写真が開くか確認します。サムネイルをまだ作成していない場合は、タイムラインに表示できるよう先に作成してください。</li>
+                <li>TorchPhotoのサーバー一覧でタイムラインビューアのボタンを長押しし、メタデータスキャンを開きます。完了後に、撮影日時や位置情報を確認できた件数と、確認できなかった件数をチェックしてください。</li>
+                <li>年または月の表示で、先ほどの写真をもう一度確認します。古いサムネイルにも、スキャンによって取得できた撮影日時やGPS情報が反映されます。</li>
                 </ol>
-                <p>メタデータスキャンは、すでにトンネルを持っている項目に必要なようにオリジナルを読み取ります. いくつかのビデオは、メタデータを確認するために一時的な完全な読み取る必要があります. サーバーとネットワークが利用可能なときに大きなスキャンを実行し、作業が完了するまでスキャンスクリーンを開く。</p>
-                <h2 id="decide-how-to-handle-a-missing-timestamp">欠けているタイムストンプを処理する方法</h2>
-                <p>ソースが信頼できる撮影日付がない場合は、検索の手助けとして知られているイベントフォルダーまたはファイル名を使用します. スキャンは利用可能な情報を記録します. 別々のメタデータを編集するには、コピーを最初に作業し、触れていないソースを保存します. 編集ツールが静止とビデオの両方を処理する方法を確認して、図書館にアプリケーションする前に、特にファイルがライブ写真カップルである場合。</p>
-                <p>同じ理由は、失われた地図ピンにも適用されます. オリジナルとスキャン結果のGPSをチェックします. 使用可能な日付を持つファイルは、コードが提供されていない場合でも、時間的に表示することができます。</p>
+                <p>メタデータスキャンは、すでにサムネイルがある項目の元ファイルを必要に応じて読み取ります。一部の動画では、メタデータを確認するためにファイル全体を一時的に読み込むことがあります。多数の項目をスキャンするときは、サーバーとネットワークが安定している時間を選び、完了までスキャン画面を開いておいてください。</p>
+                <h2 id="decide-how-to-handle-a-missing-timestamp">撮影日時がわからない場合</h2>
+                <p>元ファイルから正確な撮影日時を確認できない場合は、イベント別のフォルダや日付入りのファイル名を手がかりに探してください。スキャンで記録できるのは、元ファイルから取得できた情報です。別のツールでメタデータを編集する場合は、まずコピーで試し、元ファイルを保管してください。Live Photoのペアを扱うときは、静止画と動画の両方がどう処理されるかを事前に確認してください。</p>
+                <p>地図にピンが出ないときも、元ファイルとスキャン結果のGPS情報を確認してください。位置情報がなくても、有効な日付があれば日付順の表示で写真を探せます。</p>
                     <section class="sources" aria-labelledby="sources-heading">
-                        <h2 id="sources-heading">ドキュメンタリー</h2>
+                        <h2 id="sources-heading">参考資料</h2>
                         <ul>
-                    <li><a href="../../../guide.html#timeline-viewer">タイムラインビューガイドTorchPhoto Timeline Viewer Guide</a></li>
-                    <li><a href="../../../guide.html#metadata-scan">トークフォトメタデータスキャンガイド</a></li>
+                    <li><a href="../../../guide.html#timeline-viewer">TorchPhotoのタイムラインビューアの使い方</a></li>
+                    <li><a href="../../../guide.html#metadata-scan">TorchPhotoでメタデータをスキャンする方法</a></li>
                         </ul>
                     </section>
                 </div>
@@ -147,27 +147,27 @@
             <div class="card-grid">
                 <article class="guide-card">
                     <p class="card-meta">約2分</p>
-                    <h3><a href="../nas-photo-timeline-viewer-iphone/">タイムラインビューアで NAS の写真を日付や場所別に見る</a></h3>
-                    <p>TorchPhoto PRO のタイムラインビューバーを使用してサーバーを介して年、月、日、地図でブラウジングします。</p>
+                    <h3><a href="../nas-photo-timeline-viewer-iphone/">タイムラインビューアでNASの写真を日付や場所別に見る</a></h3>
+                    <p>TorchPhoto PROのタイムラインビューを使用して、年・月・日順またはサーバー間マップで写真を閲覧できます。サムネイル、撮影日、GPSが表示内容に与える影響について確認してください。</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">約2分</p>
-                    <h3><a href="../organize-nas-photo-folders/">iPhoneの写真のための実用的なNASフォルダー構造</a></h3>
+                    <h3><a href="../organize-nas-photo-folders/">iPhoneの写真を整理しやすいNASのフォルダ構成</a></h3>
                     <p>デバイスごとにインボックス、日付ベースのフォルダー、ライブ写真の静けさとビデオを組み合わせるファイル名を含む共有NAS写真アーカイブを組織します。</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">約2分</p>
-                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone で NAS の写真のサムネイルが表示されないとき</a></h3>
-                    <p>TorchPhoto で白い、欠けている、または混乱する予測を修正します. オリジナル、小型の生成、オフラインキャッシュおよび知られているフォルダーのパスワード変更をチェックします。</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhoneでNASの写真のサムネイルが表示されないとき</a></h3>
+                    <p>TorchPhotoにおける空白、欠落、またはぼやけたプレビューを修正してください。オリジナルファイル、サムネイル生成処理、オフラインキャッシュ、および既知のフォルダ内のパス変更を確認してください。</p>
                 </article>
             </div>
-            <a class="back-to-blog" href="../">すべてのガイドを閲覧</a>
+            <a class="back-to-blog" href="../">すべてのガイドを見る</a>
         </section>
     </main>
     <footer class="site-footer">
         <div class="wrap footer-inner">
             <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
-            <nav aria-label="足">
+            <nav aria-label="フッター">
                 <a href="../../../#support">サポート</a>
                 <a href="../../../guide.html">ユーザーガイド</a>
                 <a href="../../../privacy-policy.html">プライバシー</a>

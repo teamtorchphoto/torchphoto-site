@@ -3,14 +3,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>NAS 사진 썸네일을 iPhone 홈 화면 위젯에 표시하기 | TorchPhoto</title>
-    <meta name="description" content="TorchPhoto PRO 윈도우를 적합한 폴더와 문제 해결이 빈 또는 오래된 NAS 사진 예보로 설정합니다.">
+    <title>iPhone 홈 화면 위젯에 NAS 사진 띄우기 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto PRO의 위젯에 NAS 사진 폴더를 연결하고, 사진이 비어 있거나 예전 사진만 보일 때 확인할 설정을 알아봅니다.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/use-nas-photo-widget-on-iphone/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:title" content="NAS 사진 썸네일을 iPhone 홈 화면 위젯에 표시하기 | TorchPhoto">
-    <meta property="og:description" content="TorchPhoto PRO 윈도우를 적합한 폴더와 문제 해결이 빈 또는 오래된 NAS 사진 예보로 설정합니다.">
+    <meta property="og:title" content="iPhone 홈 화면 위젯에 NAS 사진 띄우기 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto PRO의 위젯에 NAS 사진 폴더를 연결하고, 사진이 비어 있거나 예전 사진만 보일 때 확인할 설정을 알아봅니다.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/use-nas-photo-widget-on-iphone/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,8 +23,8 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "NAS 사진 썸네일을 iPhone 홈 화면 위젯에 표시하기",
-      "description": "TorchPhoto PRO 윈도우를 적합한 폴더와 문제 해결이 빈 또는 오래된 NAS 사진 예보로 설정합니다.",
+      "headline": "iPhone 홈 화면 위젯에 NAS 사진 띄우기",
+      "description": "TorchPhoto PRO의 위젯에 NAS 사진 폴더를 연결하고, 사진이 비어 있거나 예전 사진만 보일 때 확인할 설정을 알아봅니다.",
       "url": "https://torchphoto.com/blog/ko/use-nas-photo-widget-on-iphone/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "NAS 사진 썸네일을 iPhone 홈 화면 위젯에 표시하기",
+          "name": "iPhone 홈 화면 위젯에 NAS 사진 띄우기",
           "item": "https://torchphoto.com/blog/ko/use-nas-photo-widget-on-iphone/"
         }
       ]
@@ -103,34 +103,34 @@
                         </ol>
                     </nav>
                     <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>NAS 사진 썸네일을 iPhone 홈 화면 위젯에 표시하기</h1>
-                    <p class="article-lead">먼저 사진 썸네일을 생성한 다음 TorchPhoto PRO의 위젯 설정를 사용하여 서버와 폴더를 선택합니다. widget은 현지 캐시에서 준비된 이미지를 사용하여 NAS에 접근할 수 없을 때에도 그 폴더에서 사진을 표시할 수 있습니다.</p>
+                    <h1>iPhone 홈 화면 위젯에 NAS 사진 띄우기</h1>
+                    <p class="article-lead">먼저 NAS 사진의 썸네일을 만든 뒤 TorchPhoto PRO의 위젯 설정에서 서버와 폴더를 선택하세요. 위젯은 iPhone에 저장된 썸네일을 이용하므로 NAS에 접속할 수 없을 때도 해당 폴더의 사진을 보여줄 수 있습니다.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
-                        <li><a href="#prepare-a-small-folder-for-the-home-screen">홈 화면에 작은 폴더를 준비하십시오.</a></li>
-                        <li><a href="#check-the-exact-server-and-folder">정확한 서버 및 폴더를 확인하십시오.</a></li>
-                        <li><a href="#know-when-the-original-is-needed">원본이 언제 필요할지 알아보세요.</a></li>
+                        <li><a href="#prepare-a-small-folder-for-the-home-screen">홈 화면에 표시할 사진 폴더 준비하기</a></li>
+                        <li><a href="#check-the-exact-server-and-folder">위젯에 지정한 서버와 폴더 확인하기</a></li>
+                        <li><a href="#know-when-the-original-is-needed">원본이 필요한 경우</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="prepare-a-small-folder-for-the-home-screen">홈 화면에 작은 폴더를 준비하십시오.</h2>
-                <p>장치의 홈 스크린에서 편안하게 볼 수 있는 사진을 가진 폴더를 선택합니다. NAS가 접근할 수 있는 동안 폴더를 열고 몇 가지 사진에 대한 썸네일을 생성합니다. 더 명확하게 생성된 사전 보기는 화면의 더 큰 부분을 채우는 위젯에 좋은 선택입니다.</p>
-                <p>TorchPhoto에서 위젯 설정를 열고 서버를 선택하고 예정된 폴더를 선택합니다.TorchPhoto 폴더를 iPhone 홈 스크린의 폴더 피커를 통해 추가합니다.TorchPhoto를 다시 열어 선택한 폴더가 이미지를 준비한 것을 확인합니다.</p>
-                <h2 id="check-the-exact-server-and-folder">정확한 서버 및 폴더를 확인하십시오.</h2>
-                <p>비즈그가 흰색으로 남아 있다면 선택을 다시 확인합니다. 다른 서버에 비슷한 이름의 폴더는 다른 캐시를 사용합니다. 폴더 이름 또는 이동은 또한 비즈그 선택을 업데이트하고 새로운 경로에서 썸네일을 생성해야 할 수도 있습니다.</p>
-                <p>실제 생성 된 사진 예보를 확인하는 대신 폴더 커버 또는 파일 스토리지. 몇 가지 인식 가능한 사진을 추가하고 그 작은 것을 준비하고 iOS가 그것을 새롭게 할 시간이있을 때 다시 위젯을 확인합니다.</p>
-                <h2 id="know-when-the-original-is-needed">원본이 언제 필요할지 알아보세요.</h2>
-                <p>위젯은 준비된 미니일 이미지를 볼 수 있는 방법입니다.더 자세한 내용을 확인하거나 완전 해상도 이미지를 보내려면 작동하는 NAS 연결을 통해 원본을 열거나 사전에 전화에 저장한 복사본을 사용합니다.</p>
+                <h2 id="prepare-a-small-folder-for-the-home-screen">홈 화면에 표시할 사진 폴더 준비하기</h2>
+                <p>iPhone 홈 화면에 표시해도 괜찮은 사진이 담긴 폴더를 고르세요. NAS에 접속할 수 있을 때 폴더를 열고 몇 장의 썸네일을 만들어 보세요. 큰 위젯을 쓸 때는 더 선명한 썸네일이 잘 보입니다.</p>
+                <p>TorchPhoto의 위젯 설정에서 서버와 폴더를 선택하세요. 그런 다음 iPhone 홈 화면의 위젯 목록에서 TorchPhoto를 추가합니다. 앱을 다시 열고 선택한 폴더에 썸네일이 준비됐는지 확인하세요.</p>
+                <h2 id="check-the-exact-server-and-folder">위젯에 지정한 서버와 폴더 확인하기</h2>
+                <p>위젯이 비어 있다면 선택한 서버와 폴더를 다시 확인하세요. 이름이 같아도 다른 서버의 폴더는 별도의 썸네일 캐시를 사용합니다. 폴더 이름이나 위치를 바꿨다면 위젯 설정에서 새 경로를 지정하고 썸네일을 다시 만들어야 할 수 있습니다.</p>
+                <p>폴더 표지나 파일 아이콘 대신 실제 사진 썸네일이 있는지 확인하세요. 알아보기 쉬운 사진을 몇 장 추가해 썸네일을 만들고, iOS가 위젯을 새로고침할 시간을 준 뒤 다시 확인해 보세요.</p>
+                <h2 id="know-when-the-original-is-needed">원본이 필요한 경우</h2>
+                <p>위젯에 표시되는 이미지는 미리 만들어 둔 썸네일입니다. 확대해 세부 내용을 확인하거나 원본 크기로 보내려면 NAS에서 원본을 열거나 iPhone에 미리 저장해 둔 복사본을 사용하세요.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>
-                    <li><a href="../../../guide.html#thumbnails-widget">토크사진 튜브나일 위젯 가이드</a></li>
+                    <li><a href="../../../guide.html#thumbnails-widget">TorchPhoto 썸네일 위젯 가이드</a></li>
                     <li><a href="../../../guide.html#generate-thumbnails">TorchPhoto 썸네일 생성 가이드</a></li>
                         </ul>
                     </section>
@@ -148,7 +148,7 @@
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone에서 NAS 사진 썸네일이 보이지 않을 때</a></h3>
-                    <p>TorchPhoto에서 빈, 실종 또는 혼란스러운 예보를 고치십시오. 원본, 작은 생성, 오프라인 캐시 및 알려진 폴더의 경로 변경을 확인합니다.</p>
+                    <p>TorchPhoto의 빈, 누락된 또는 흐릿한 미리보기를 수정하세요. 원본, 썸네일 생성 과정, 오프라인 캐시 및 알려진 폴더 내 경로 변경 사항을 확인하세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>

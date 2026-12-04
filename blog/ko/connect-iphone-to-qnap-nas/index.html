@@ -3,13 +3,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기 | TorchPhoto</title>
+    <title>iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기 | TorchPhoto</title>
     <meta name="description" content="TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:title" content="iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기 | TorchPhoto">
+    <meta property="og:title" content="iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기 | TorchPhoto">
     <meta property="og:description" content="TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기",
+      "headline": "iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기",
       "description": "TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.",
       "url": "https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/",
       "mainEntityOfPage": {
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기",
+          "name": "iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기",
           "item": "https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/"
         }
       ]
@@ -103,18 +103,18 @@
                         </ol>
                     </nav>
                     <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기</h1>
+                    <h1>iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기</h1>
                     <p class="article-lead">QNAP에서 Microsoft 네트워크를 활성화하고, 정확한 공유에 액세스할 수 있는 NAS 계정으로 iPhone에서 연결합니다.보기 위해 읽기만 하는 계정을 사용하거나 전화 백업을 위한 별도의 글쓰기 목적지를 사용하십시오.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
                         <li><a href="#confirm-smb-and-set-up-two-destinations">SMB를 확인하고 두 개의 목적지를 설정합니다.</a></li>
                         <li><a href="#prove-the-basic-connection-before-backing-up">지원하기 전에 기본 연결을 확인하십시오.</a></li>
-                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">탐색할 수 있지만 글을 쓰지 못하는 부분을 고정하십시오.</a></li>
+                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">탐색은 가능하지만 쓰기에는 불가능한 공유를 수정하세요</a></li>
                         <li><a href="#keep-the-connection-predictable">연결을 예측할 수 있게 유지하십시오.</a></li>
                         </ul>
                     </nav>
@@ -127,10 +127,10 @@
                 <ol>
                 <li>현지 Wi-Fi에 있는 iPhone에서 사용하시면 Apple 파일을 사용하여 등록된 사용자로서 NAS 주소로 연결하십시오.TorchPhoto에 로그인하려는 QNAP 계정을 사용하세요.</li>
                 <li>Share를 열고 당신이 인식하는 사진을 읽으십시오.PhoneImports에서는 작은, 사용할 수 있는 파일을 정확한 대상 폴더로 복사하십시오.</li>
-                <li>TorchPhoto에서 NAS 주소와 동일한 로그인과 함께 SMB 서버를 추가합니다. QTS 파트너 이름으로 시작하는 뿌리 경로를 입력하십시오.</li>
+                <li>TorchPhoto에서 NAS 주소와 동일한 로그인 정보를 사용하는 SMB 서버를 추가하세요. QTS 공유 이름으로 시작하는 루트 경로를 입력하세요. 예: PhoneImports/Alex-iPhone.</li>
                 <li>TorchPhoto에서 목적지를 열고, 샘플을 업로드하고 QNAP 파일 스테이션에서 확인합니다.그 다음 원본을 다운로드하거나 열어 동일한 계정이 복사본을 읽을 수 있도록 합니다.</li>
                 </ol>
-                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">탐색할 수 있지만 글을 쓰지 못하는 부분을 고정하십시오.</h2>
+                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">탐색은 가능하지만 쓰기에는 불가능한 공유를 수정하세요</h2>
                 <p>QTS에서는 계정의 공유 허가를 검토하고 목적지 하위 파일에 대한 모든 규칙을 검토합니다.그룹 회원권은 효과적인 허가에 영향을 미칠 수 있습니다.전화 자체 계정으로 테스트하십시오: 관리자 계정이있는 파일 스테이션에서 성공적인 작동은 iPhone이받는 허가에 대해 아주 적게 말합니다.</p>
                 <p>하나의 폴더를 작성하는 것이 성공하고 다른 폴더가 실패하면 두 번째 폴더의 허가를 확인하고 TorchPhoto가 테스트 한 폴더를 지적한다는 것을 확인합니다. 모든 글이 실패하면 해당 사용자에게 쓰일 수 있는 폴더를 확인하고 볼륨은 큰 사진 패치를 인출하기 전에 무료 공간을 가지고 있습니다.</p>
                 <h2 id="keep-the-connection-predictable">연결을 예측할 수 있게 유지하십시오.</h2>
@@ -151,17 +151,17 @@
             <div class="card-grid">
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
-                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결할 수 없을 때 확인할 것</a></h3>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결되지 않을 때 확인할 것</a></h3>
                     <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone 사진을 NAS에 백업하는 방법</a></h3>
-                    <p>iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.</p>
+                    <p>iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
-                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?</a></h3>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS</a></h3>
                     <p>NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.</p>
                 </article>
             </div>

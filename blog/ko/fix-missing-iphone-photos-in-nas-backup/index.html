@@ -3,14 +3,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>일부 iPhone 사진이 NAS에 업로드되지 않았을 때 | TorchPhoto</title>
-    <meta name="description" content="사진 액세스, 선택한 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하여 부분적인 백업을 실행하기 전에.">
+    <title>iPhone 사진 일부가 NAS에 올라가지 않았을 때 | TorchPhoto</title>
+    <meta name="description" content="부분 백업을 다시 실행하기 전에 사진 접근 권한, 선택된 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/fix-missing-iphone-photos-in-nas-backup/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:title" content="일부 iPhone 사진이 NAS에 업로드되지 않았을 때 | TorchPhoto">
-    <meta property="og:description" content="사진 액세스, 선택한 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하여 부분적인 백업을 실행하기 전에.">
+    <meta property="og:title" content="iPhone 사진 일부가 NAS에 올라가지 않았을 때 | TorchPhoto">
+    <meta property="og:description" content="부분 백업을 다시 실행하기 전에 사진 접근 권한, 선택된 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/fix-missing-iphone-photos-in-nas-backup/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,8 +23,8 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "일부 iPhone 사진이 NAS에 업로드되지 않았을 때",
-      "description": "사진 액세스, 선택한 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하여 부분적인 백업을 실행하기 전에.",
+      "headline": "iPhone 사진 일부가 NAS에 올라가지 않았을 때",
+      "description": "부분 백업을 다시 실행하기 전에 사진 접근 권한, 선택된 날짜 범위, 미디어 옵션 및 TorchPhoto 업로드 로그를 확인하세요.",
       "url": "https://torchphoto.com/blog/ko/fix-missing-iphone-photos-in-nas-backup/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "일부 iPhone 사진이 NAS에 업로드되지 않았을 때",
+          "name": "iPhone 사진 일부가 NAS에 올라가지 않았을 때",
           "item": "https://torchphoto.com/blog/ko/fix-missing-iphone-photos-in-nas-backup/"
         }
       ]
@@ -103,33 +103,33 @@
                         </ol>
                     </nav>
                     <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>일부 iPhone 사진이 NAS에 업로드되지 않았을 때</h1>
+                    <h1>iPhone 사진 일부가 NAS에 올라가지 않았을 때</h1>
                     <p class="article-lead">TorchPhoto가 배치를 전송하기 전에 어떤 사진을 볼 수 있는지 확인하십시오.iOS는 선택한 사진 세트에 앱 액세스를 제공할 수 있습니다.일정 범위, 업로드 옵션 또는 스카이프드 복제본은 예상 파일이 목적지에 나타나지 않는 이유를 설명할 수 있습니다.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
-                        <li><a href="#pick-one-missing-item-and-one-that-arrived">1개의 실종된 물건을 선택하고 도착한 물건을 선택합니다.</a></li>
+                        <li><a href="#pick-one-missing-item-and-one-that-arrived">빠져나간 항목 하나와 도착한 항목 하나를 선택하세요.</a></li>
                         <li><a href="#check-access-dates-and-saved-upload-options">액세스, 날짜 및 저장된 업로드 옵션을 확인합니다.</a></li>
-                        <li><a href="#review-the-log-and-retry-only-the-affected-items">로그를 검토하고 영향을받는 항목만 철회합니다.</a></li>
+                        <li><a href="#review-the-log-and-retry-only-the-affected-items">로그를 검토한 후 영향을 받은 항목만 다시 시도하세요.</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="pick-one-missing-item-and-one-that-arrived">1개의 실종된 물건을 선택하고 도착한 물건을 선택합니다.</h2>
+                <h2 id="pick-one-missing-item-and-one-that-arrived">빠져나간 항목 하나와 도착한 항목 하나를 선택하세요.</h2>
                 <p>사진에서 둘 다 찾고 그 날짜와 미디어 유형을 기록하십시오.TorchPhoto가 놓친 사진을 볼 수 있는지 확인하고 검사하는 목적지가 업로드와 일치하는지 확인하십시오.만 하나의 장치 폴더가 영향을받는 경우 전체 아카이브를 낭비하는 대신 거기에서 시작하십시오.</p>
                 <h2 id="check-access-dates-and-saved-upload-options">액세스, 날짜 및 저장된 업로드 옵션을 확인합니다.</h2>
-                <ul><li>사진 액세스: 날짜 기반 행동은 허용된 도서관을 읽습니다.제한된 액세스를 제공한 경우, 실종된 항목이 TorchPhoto와 공유한 세트에 있는지 여부를 확인합니다.</li><li>날짜 범위: 선택한 날짜를 확인합니다.오늘까지 설정된 짧은 시간은 자동으로 놓친 날짜를 복구하지 않습니다.특정 이전 날짜에 대한 날짜로 업로드하는 것을 사용합니다.</li><li>미디어 옵션: 저장된 업로드 설정을 확인합니다. Live Photo의 실종된 파일이 MOV 동반자라면 Live Photo Video 업로드를 확인합니다.</li></ul>
-                <h2 id="review-the-log-and-retry-only-the-affected-items">로그를 검토하고 영향을받는 항목만 철회합니다.</h2>
-                <p>스키 또는 실패를 위해 업로드 로그를 확인합니다. 스키드 복제가 이미 목적지에 존재할 수 있습니다. 그것을 열고 리트리로 결정하기 전에 파일을 비교하십시오. Wi-Fi 모드만 활성화되었을 때 매뉴얼 업로드가 중단되면 다시 연결하고 업로드 페이지에 갱신된 실행이 있는지 확인합니다.</p>
-                <p>해당 변경 사항을 수행 한 후에 하나의 실종 된 이미지를 다시 업로드한 다음 NAS에서 원본을 열어 성공적인 샘플은 나머지 날짜를위한 올바른 날짜 범주 또는 수동 선택을 쉽게 선택할 수 있습니다.</p>
+                <ul><li>사진 접근: 날짜 기반 동작은 허용된 라이브러리를 읽습니다. 제한된 접근 권한을 부여했다면, 빠져나간 항목이 TorchPhoto와 공유한 집합에 포함되어 있는지 확인하세요.</li><li>날짜 범위: 선택한 날짜를 확인합니다.오늘까지 설정된 짧은 시간은 자동으로 놓친 날짜를 복구하지 않습니다.특정 이전 날짜에 대한 날짜로 업로드하는 것을 사용합니다.</li><li>미디어 옵션: 저장된 업로드 설정을 확인하세요. Live Photo의 빠진 파일이 MOV 동반 파일이라면 Live Photo 영상 업로드를 확인하세요.</li></ul>
+                <h2 id="review-the-log-and-retry-only-the-affected-items">로그를 검토한 후 영향을 받은 항목만 다시 시도하세요.</h2>
+                <p>업로드 로그에서 건너뛴 사항이나 실패 사례를 확인하세요. 건너뛰어진 중복 파일은 이미 대상에 존재할 수 있습니다. 열어서 다시 시도하기 전에 파일을 비교하세요. Wi-Fi 전용 모드가 활성화된 동안 수동 업로드가 중단되었다면 재연결하여 업로드 페이지에서 진행 중인 작업이 있는지 확인하세요.</p>
+                <p>관련 변경을 마친 후 빠진 이미지를 다시 업로드한 뒤, NAS에서 원본을 열어보세요. 성공적으로 업로드된 샘플은 나머지에 적절한 날짜 범위를 선택하거나 수동 선택하기가 더 쉬워집니다.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>
-                    <li><a href="../../../guide.html#upload-backup">토크포토 업로드 가이드</a></li>
+                    <li><a href="../../../guide.html#upload-backup">TorchPhoto 업로드 가이드</a></li>
                     <li><a href="../../../shortcuts.html#shortcut-upload-history">TorchPhoto shortcut 업로드 로그 가이드</a></li>
                         </ul>
                     </section>
@@ -142,7 +142,7 @@
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone 사진을 NAS에 백업하는 방법</a></h3>
-                    <p>iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.</p>
+                    <p>iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>

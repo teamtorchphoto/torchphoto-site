@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>iPhone 사진을 NAS에 백업하는 방법 | TorchPhoto</title>
-    <meta name="description" content="iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.">
+    <meta name="description" content="iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/back-up-iphone-photos-to-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="iPhone 사진을 NAS에 백업하는 방법 | TorchPhoto">
-    <meta property="og:description" content="iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.">
+    <meta property="og:description" content="iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/back-up-iphone-photos-to-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -24,7 +24,7 @@
     {
       "@type": "BlogPosting",
       "headline": "iPhone 사진을 NAS에 백업하는 방법",
-      "description": "iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.",
+      "description": "iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.",
       "url": "https://torchphoto.com/blog/ko/back-up-iphone-photos-to-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -104,41 +104,41 @@
                     </nav>
                     <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
                     <h1>iPhone 사진을 NAS에 백업하는 방법</h1>
-                    <p class="article-lead">NAS에 작성 가능한 폴더에 연결하고, 아이폰에서 작은 패치를 업로드 한 다음 목적지에서 몇 가지 파일을 열고 복구합니다.</p>
+                    <p class="article-lead">NAS의 쓰기 가능한 폴더에 연결하여 iPhone에서 소량의 파일을 업로드한 뒤, 목적지에서 몇 개의 파일을 열어 복원하세요. 양방향으로 작동하는 모습을 확인한 후에는 정기 백업을 신뢰하기가 훨씬 쉬워집니다.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
-                        <li><a href="#give-uploads-their-own-folder">자신의 폴더를 업로드하십시오</a></li>
-                        <li><a href="#upload-a-batch-small-enough-to-check">확인하기에 충분히 작은 배치를 업로드합니다.</a></li>
-                        <li><a href="#open-a-copy-from-the-destination">목적지에서 복사본을 열어보세요.</a></li>
-                        <li><a href="#set-a-routine-you-can-check">확인할 수 있는 룰렛을 설정합니다.</a></li>
+                        <li><a href="#give-uploads-their-own-folder">업로드용 폴더를 따로 만들기</a></li>
+                        <li><a href="#upload-a-batch-small-enough-to-check">확인할 수 있을 만큼 소량의 파일을 업로드하세요</a></li>
+                        <li><a href="#open-a-copy-from-the-destination">목적지에서 복사본을 열기</a></li>
+                        <li><a href="#set-a-routine-you-can-check">결과를 확인할 수 있는 시간에 예약하기</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="give-uploads-their-own-folder">자신의 폴더를 업로드하십시오</h2>
-                <p>사진/오는/알렉스-iPhone과 같은 목적지 만들기. 별도의 폴더는 가족 아카이브에서 새로운 업로드를 멀리 유지하고 어떤 파일이 어느 전화에서 온지 명확하게합니다. 계정 읽고 이 폴더에 액세스하십시오. 주요 아카이브만 볼 수 있는 가족 구성원은 다른 계정을 사용할 수 있습니다.</p>
-                <p>홈 Wi-Fi에서 이미 NAS가 제공하는 프로토콜을 사용하여 TorchPhoto에 서버를 추가합니다.일반적인 SMB 설정에서는 NAS 주소, 계정 인증서 및 파트 이름, 원하는 모든 하위 폴더가 출발점으로 필요합니다.목적을 열고 전송을 시작하기 전에 콘텐츠를 볼 수 있음을 확인합니다.</p>
-                <h2 id="upload-a-batch-small-enough-to-check">확인하기에 충분히 작은 배치를 업로드합니다.</h2>
+                <h2 id="give-uploads-their-own-folder">업로드용 폴더를 따로 만들기</h2>
+                <p>Photos/Incoming/Alex-iPhone과 같은 목적지를 생성하세요. 별도 폴더를 사용하면 새 업로드된 파일이 가족 아카이브와 격리되며, 어떤 휴대폰에서 온 파일인지 명확하게 구분할 수 있습니다. 이 폴더에는 계정의 읽기 및 쓰기 권한을 부여하세요. 가족 구성원은 주 아카이브만 볼 수 있는 경우, 그곳에 읽기 권한이 있는 다른 계정을 사용할 수 있습니다.</p>
+                <p>집 Wi-Fi에서 TorchPhoto 서버를 NAS가 이미 제공하는 프로토콜로 추가하세요. 일반적인 SMB 설정의 경우 NAS 주소, 계정 정보 및 공유 이름, 그리고 시작점으로 사용할 원하는 하위 폴더가 필요합니다. 목적지를 열고 전송을 시작하기 전에 그 내용을 확인할 수 있는지 확인하세요.</p>
+                <h2 id="upload-a-batch-small-enough-to-check">확인할 수 있을 만큼 소량의 파일을 업로드하세요</h2>
                 <ol>
-                <li>3 개의 다른 항목을 선택합니다. 최근 사진, 소리와 동영상과 라이브 사진은 3 개의 다른 복구 사례를 커버합니다.</li>
-                <li>업로드 화면을 열어. NAS, 목적지 및 테스트 항목을 선택합니다. 미디어 옵션을 검토합니다. 동작 구성 요소를 원하는 경우 라이브 사진 비디오를 업로드 할 수 있습니다. 업로드하기 전에 HEIC → JPG 변환을 검토하십시오. 원하는 경우 원본 파일 형식을 유지하십시오.</li>
-                <li>안정적인 Wi-Fi에서 시작하십시오.TorchPhoto를 큰 수동 전송을 위해 앞면에 유지하십시오.Wi-Fi가 떨어지면 수동 업로드를 멈추고 싶다면 업로드 화면의 Wi-Fi 설정만 사용하십시오.</li>
-                <li>업로드 로그 및 NAS 폴더를 검토합니다. 녹음된 파일은 이미 존재하는 것을 빠르게 볼 수 있도록 요청합니다. 라이브 사진을 위해, 둘 다 요청했을 때 두 개의 구성 요소를 기대하십시오.</li>
+                <li>세 가지 서로 다른 항목을 선택하세요. 최근 사진, 음성이 포함된 동영상, Live Photo 하나로 세 가지 다른 복원 시나리오를 구성하세요. 식별할 수 있고 안전하게 테스트에 사용할 수 있는 파일을 선택하세요.</li>
+                <li>업로드 화면을 열고 NAS, 목적지, 테스트 항목을 선택하세요. 미디어 옵션을 확인하세요. 움직임이 포함된 Live Photo를 원하면 Live Photo 영상 업로드를 활성화하세요. 원본 파일 형식을 유지하고 싶다면 업로드 전에 HEIC → JPG 변환를 확인하세요.</li>
+                <li>안정적인 Wi-Fi에서 시작하세요. 대량의 수동 전송을 진행할 때 TorchPhoto를 전면에 유지하세요. Wi-Fi 연결이 끊길 때 수동 업로드가 중단되도록 하고 싶다면 업로드 화면의 Wi-Fi 전용 설정을 사용하세요.</li>
+                <li>업로드 로그와 NAS 폴더를 확인하세요. 건너뛴 파일은 이미 존재하는 내용을 빠르게 살펴보는 것이 좋습니다. Live Photo의 경우 두 가지 구성 요소가 필요한 경우를 기대하세요.</li>
                 </ol>
-                <h2 id="open-a-copy-from-the-destination">목적지에서 복사본을 열어보세요.</h2>
-                <p>완전 해상도 사진을 열고 NAS에서 소리로 비디오를 재생, 우선 두 번째 장치에서. 사진의 차원을 확인하고 예상에 맞서 날짜를 캡처합니다. 다음으로, 당신이 의존 할 작업 흐름을 사용하여 사진으로 다시 샘플을 저장합니다. TorchPhoto 썸네일은 항목을 찾는 데 도움이 될 수 있습니다. 복구는 원본 파일이 읽을 수있는 것에 달려 있습니다.</p>
-                <aside class="note"><strong>공간을 청소하기 전에</strong><p>NAS 원본을 확인하고 교체 할 수없는 파일의 두 번째 독립적 인 복사본을 만들기 전까지 아이폰 복사본을 유지합니다. iCloud 사진이 활성화되면 사진에서 항목을 삭제하면 도서관을 사용하여 다른 장치로 삭제를 동기화합니다.</p></aside>
-                <h2 id="set-a-routine-you-can-check">확인할 수 있는 룰렛을 설정합니다.</h2>
-                <p>샘플이 지나면, 이전 달을 배치로 전송하고 이동하기 전에 각 배치를 검토합니다. 진행 중인 캡처를 위해, 매뉴얼 날짜 라인을 사용하거나 TorchPhoto PRO로 날짜 기반 짧은 시간을 계획하십시오. 목적지와 마지막 날짜를 확인하여 실종된 실행을 쉽게 회복할 수 있습니다.</p>
+                <h2 id="open-a-copy-from-the-destination">목적지에서 복사본을 열기</h2>
+                <p>풀레졸루션 사진을 열고 NAS에서 음성과 함께 영상을 재생하세요. 가능하다면 다른 기기에서 재생하는 것이 좋습니다. 사진의 크기와 촬영 날짜를 예상했던 것과 비교해 보세요. 그다음, 계획에 따라 사용할 워크플로우를 사용해 샘플을 Photos로 저장하세요. TorchPhoto 썸네일은 해당 항목을 찾는 데 도움이 될 수 있습니다. 복구는 원본 파일이 읽을 수 있는지 여부에 달려 있습니다.</p>
+                <aside class="note"><strong>공간을 비우기 전에</strong><p>NAS의 원본을 확인하고, 대체 불가능한 파일에 대해 두 번째 독립적인 복사본을 만든 후까지 iPhone 복사본을 유지하세요. iCloud Photos가 활성화되어 있다면, Photos에서 항목을 삭제해도 라이브러리를 사용해 해당 삭제 내용이 다른 기기에도 동기화됩니다.</p></aside>
+                <h2 id="set-a-routine-you-can-check">결과를 확인할 수 있는 시간에 예약하기</h2>
+                <p>샘플 검증이 통과되면, 더 오래된 달의 사진들을 배치로 옮기고 각 배치를 확인한 뒤 다음 단계로 넘어가세요. 지속적으로 촬영되는 경우, 수동 날짜 범위를 사용하거나 TorchPhoto PRO를 이용해 날짜 기반 바로 가기를 예약하세요. 목적지와 마지막으로 검증한 날짜를 기록해 두면, 실수로 실행이 누락된 경우 쉽게 복구할 수 있습니다.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>
-                    <li><a href="../../../guide.html#upload-backup">토크포토 업로드 가이드</a></li>
+                    <li><a href="../../../guide.html#upload-backup">TorchPhoto 업로드 가이드</a></li>
                         </ul>
                     </section>
                 </div>
@@ -150,7 +150,7 @@
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../restore-iphone-photos-from-nas/">NAS 사진 백업을 확인하고 iPhone에 복원하는 방법</a></h3>
-                    <p>NAS 사진 백업을 iPhone에 멈추고, 비디오와 라이브 사진을 복구함으로써 테스트하십시오. 업로드 로그 및 썸네일이 실제로 확인하는 것을 배우십시오.</p>
+                    <p>NAS 사진 백업을 확인하려면 정지 이미지, 동영상, Live Photo를 iPhone으로 복원해 보세요. 업로드 로그와 썸네일이 실제로 무엇을 검증하는지 알아보세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
@@ -159,8 +159,8 @@
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
-                    <h3><a href="../connect-iphone-to-synology-nas/">iPhone을 Synology NAS 사진 폴더에 SMB로 연결하기</a></h3>
-                    <p>iPhone용 Synology SMB 사진 공유를 설정합니다. 첫 업로드하기 전에 공유 이름, DSM 허가 및 TorchPhoto 뿌리 경로를 확인하십시오.</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기</a></h3>
+                    <p>Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

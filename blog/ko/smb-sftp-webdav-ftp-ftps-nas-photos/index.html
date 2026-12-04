@@ -3,13 +3,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까? | TorchPhoto</title>
+    <title>NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS | TorchPhoto</title>
     <meta name="description" content="NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/smb-sftp-webdav-ftp-ftps-nas-photos/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:title" content="NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까? | TorchPhoto">
+    <meta property="og:title" content="NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS | TorchPhoto">
     <meta property="og:description" content="NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/smb-sftp-webdav-ftp-ftps-nas-photos/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?",
+      "headline": "NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS",
       "description": "NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.",
       "url": "https://torchphoto.com/blog/ko/smb-sftp-webdav-ftp-ftps-nas-photos/",
       "mainEntityOfPage": {
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?",
+          "name": "NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS",
           "item": "https://torchphoto.com/blog/ko/smb-sftp-webdav-ftp-ftps-nas-photos/"
         }
       ]
@@ -103,14 +103,14 @@
                         </ol>
                     </nav>
                     <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?</h1>
-                    <p class="article-lead">TorchPhoto에서 연결할 수 있는 프로토콜은 SMB, SFTP, WebDAV, 일반 FTP입니다. NAS에서 FTPS만 열어둔 경우 FTPS를 지원하는 별도 앱을 사용하거나, NAS에서 SFTP 또는 HTTPS WebDAV처럼 TorchPhoto가 지원하는 서비스를 켜세요.</p>
+                    <h1>NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS</h1>
+                    <p class="article-lead">가정 네트워크의 NAS 공유를 위해 SMB부터 시작하세요. 이미 SSH 파일 전송 엔드포인트가 있다면 SFTP를 사용하거나, 서버에서 제공하는 HTTPS WebDAV를 사용하세요. TorchPhoto는 SMB, SFTP, WebDAV 및 일반 FTP를 지원합니다. FTPS만 제공하는 엔드포인트는 서버에서 다른 클라이언트나 다른 서비스가 필요합니다.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
                         <li><a href="#choose-by-network-and-server-setup">네트워크와 서버에 맞게 선택하기</a></li>
                         <li><a href="#make-each-comparison-with-the-same-files">같은 파일로 비교하기</a></li>
@@ -131,7 +131,7 @@
                 <p>NAS에서 여러 프로토콜을 제공한다면 같은 폴더를 열고 작은 사진, 긴 동영상, 테스트 폴더로의 업로드를 각각 시험해 보세요. 집 Wi-Fi, VPN, 원격 HTTPS는 같은 저장소에 접속해도 결과가 다를 수 있습니다. 실제로 사용하는 환경과 파일을 기준으로 비교하는 편이 정확합니다.</p>
                 <h2 id="keep-the-path-tied-to-the-protocol">프로토콜에 맞는 경로 사용하기</h2>
                 <p>SMB에서는 FamilyPhotos/Trips로 표시되는 파일이 SFTP에서는 /archive/trips에 있거나 별도의 WebDAV 주소 아래에 있을 수 있습니다. 서버 설정에서 해당 서비스의 주소와 경로를 확인하세요. 연결을 바꾸기 전에 폴더가 올바르게 보이는지, 원본 한 개를 읽을 수 있는지, 백업 폴더에 파일을 쓸 수 있는지 확인하세요.</p>
-                <aside class="note"><strong>기존 연결을 변경하는 방법</strong><p>기존 서버를 목록에서 지우기 전에 썸네일과 앱 설정이 기존 연결 및 경로에 어떻게 연결돼 있는지 확인하세요. 새 연결로 원본을 열 수 있을 때까지 기존 연결을 보관해 두는 편이 좋습니다.</p></aside>
+                <aside class="note"><strong>기존 연결 변경</strong><p>기존 서버를 목록에서 지우기 전에 썸네일과 앱 설정이 기존 연결 및 경로에 어떻게 연결돼 있는지 확인하세요. 새 연결로 원본을 열 수 있을 때까지 기존 연결을 보관해 두는 편이 좋습니다.</p></aside>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>
@@ -149,18 +149,18 @@
             <div class="card-grid">
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
-                    <h3><a href="../connect-iphone-to-synology-nas/">iPhone을 Synology NAS 사진 폴더에 SMB로 연결하기</a></h3>
-                    <p>iPhone용 Synology SMB 사진 공유를 설정합니다. 첫 업로드하기 전에 공유 이름, DSM 허가 및 TorchPhoto 뿌리 경로를 확인하십시오.</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기</a></h3>
+                    <p>Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
-                    <h3><a href="../connect-iphone-to-qnap-nas/">iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기</a></h3>
+                    <h3><a href="../connect-iphone-to-qnap-nas/">iPhone에서 SMB로 QNAP NAS 공유 사진 폴더에 연결하기</a></h3>
                     <p>TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">외출 중 iPhone에서 NAS 사진을 보는 방법</a></h3>
-                    <p>신뢰할 수 있는 VPN을 사용하여 iPhone에서 개인 NAS 주식을 얻고, 모바일에서 테스트하고, NAS가 사용할 수 없을 때까지 오프라인 썸네일을 준비합니다.</p>
+                    <p>iPhone에서 믿을 수 있는 VPN을 사용해 개인 NAS 공유에 접근하고, 셀룰러 네트워크에서 테스트한 뒤 NAS가 이용할 수 없는 상황을 대비해 오프라인 썸네일을 준비하세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

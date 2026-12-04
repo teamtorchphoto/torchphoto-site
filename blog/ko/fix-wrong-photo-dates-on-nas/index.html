@@ -3,14 +3,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>복사한 NAS 사진의 날짜가 다르게 보이는 이유 | TorchPhoto</title>
-    <meta name="description" content="시간표가 사진의 내장된 촬영 날짜 또는 NAS 수정 날짜를 사용하는지 확인하십시오.존재한 TorchPhoto 썸네일을 스캔하고 실종된 날짜와 함께 파일을 처리합니다.">
+    <title>NAS에 복사한 사진의 날짜가 다르게 표시되는 이유 | TorchPhoto</title>
+    <meta name="description" content="NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:title" content="복사한 NAS 사진의 날짜가 다르게 보이는 이유 | TorchPhoto">
-    <meta property="og:description" content="시간표가 사진의 내장된 촬영 날짜 또는 NAS 수정 날짜를 사용하는지 확인하십시오.존재한 TorchPhoto 썸네일을 스캔하고 실종된 날짜와 함께 파일을 처리합니다.">
+    <meta property="og:title" content="NAS에 복사한 사진의 날짜가 다르게 표시되는 이유 | TorchPhoto">
+    <meta property="og:description" content="NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,8 +23,8 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "복사한 NAS 사진의 날짜가 다르게 보이는 이유",
-      "description": "시간표가 사진의 내장된 촬영 날짜 또는 NAS 수정 날짜를 사용하는지 확인하십시오.존재한 TorchPhoto 썸네일을 스캔하고 실종된 날짜와 함께 파일을 처리합니다.",
+      "headline": "NAS에 복사한 사진의 날짜가 다르게 표시되는 이유",
+      "description": "NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.",
       "url": "https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -65,7 +65,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "복사한 NAS 사진의 날짜가 다르게 보이는 이유",
+          "name": "NAS에 복사한 사진의 날짜가 다르게 표시되는 이유",
           "item": "https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/"
         }
       ]
@@ -103,40 +103,40 @@
                         </ol>
                     </nav>
                     <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>복사한 NAS 사진의 날짜가 다르게 보이는 이유</h1>
-                    <p class="article-lead">NAS 파일은 내장된 캡처 날짜가 변하지 않은 경우에도 새 수정 날짜를 가질 수 있습니다.TorchPhoto의 Timeline Viewer는 사용할 때 확인된 내장된 캡처 날짜를 사용하고 파일 수정 시간으로 돌아갑니다.</p>
+                    <h1>NAS에 복사한 사진의 날짜가 다르게 표시되는 이유</h1>
+                    <p class="article-lead">NAS에 파일을 복사하면 사진에 기록된 촬영 날짜는 그대로인데 파일 수정 날짜는 달라질 수 있습니다. TorchPhoto의 타임라인 뷰어는 촬영 날짜를 확인할 수 있으면 그 날짜를, 없으면 파일 수정 날짜를 사용합니다. 파일 여러 개를 고치기 전에 원본 하나에서 두 날짜를 비교해 보세요.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
                 <aside class="contents-sidebar">
                     <nav class="contents" aria-labelledby="contents-heading">
-                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
-                        <li><a href="#compare-capture-time-and-file-time">캡처 시간과 파일 시간을 비교합니다.</a></li>
-                        <li><a href="#refresh-dates-for-existing-thumbnails">기존 썸네일에 대한 날짜를 새롭게</a></li>
-                        <li><a href="#decide-how-to-handle-a-missing-timestamp">실종된 시간표를 처리하는 방법을 결정하십시오.</a></li>
+                        <li><a href="#compare-capture-time-and-file-time">촬영 날짜와 파일 수정 날짜 비교하기</a></li>
+                        <li><a href="#refresh-dates-for-existing-thumbnails">기존 썸네일의 날짜 정보 갱신하기</a></li>
+                        <li><a href="#decide-how-to-handle-a-missing-timestamp">촬영 날짜를 확인할 수 없을 때</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="compare-capture-time-and-file-time">캡처 시간과 파일 시간을 비교합니다.</h2>
-                <p>드라이브 이주 후 이번 달의 시간표에 내려가는 2018 사진을 상상해보십시오. 원본을 열고 메타데이터 시청기에서 캡처 정보를 확인하십시오. NAS에 의해보고된 수정 날짜와 비교하십시오. 새 수정 시간을 가진 2018 캡처 날짜는 메타데이터를 삭제 한 수출과는 다른 경우입니다.</p>
-                <p>스크린 촬영, 스캔, 다운로드 및 편집된 수출은 카메라 원본과 다른 날짜 필드를 가질 수 있습니다. 사진은 카메라에서 실제하지만 잘못된 시간표를 가져올 수 있으며 시계 설정이 잘못되었습니다. 같은 이벤트에서 잘 알려진 참조를 유지하여 어떤 문제를 찾고 있는지 알 수 있습니다.</p>
-                <h2 id="refresh-dates-for-existing-thumbnails">기존 썸네일에 대한 날짜를 새롭게</h2>
+                <h2 id="compare-capture-time-and-file-time">촬영 날짜와 파일 수정 날짜 비교하기</h2>
+                <p>드라이브를 옮긴 뒤 2018년에 찍은 사진이 이번 달 타임라인에 나타났다면, 원본을 열어 메타데이터 뷰어의 촬영 날짜와 NAS의 파일 수정 날짜를 비교하세요. 촬영 날짜가 2018년으로 남아 있는데 수정 날짜만 바뀐 경우와, 내보내는 과정에서 촬영 정보가 사라진 경우는 해결 방법이 다릅니다.</p>
+                <p>스크린샷, 스캔본, 다운로드한 파일, 편집 후 내보낸 파일의 날짜 정보는 카메라 원본과 다를 수 있습니다. 카메라 시계가 틀렸다면 기록된 촬영 날짜 자체가 잘못됐을 수 있습니다. 같은 행사에서 정확한 날짜가 기록된 사진 하나를 골라 비교해 보세요.</p>
+                <h2 id="refresh-dates-for-existing-thumbnails">기존 썸네일의 날짜 정보 갱신하기</h2>
                 <ol>
-                <li>NAS에 연결하고 원래 열기를 확인합니다.미디어가 생성된 미니일이 없다면, 첫 번째 미니일을 생성하여 타임 라인에 나타날 수 있습니다.</li>
-                <li>TorchPhoto 서버 목록에서, 시간 라인 뷰어 버튼을 오픈 하려면 오랫동안 누르십시오. 메타데아 스캔을 열고 캡처 날짜, 위치 및 확인할 수 없는 항목에 대한 계산을 검토 하십시오.</li>
-                <li>연도 또는 달 보기에서 대표 항목을 다시 확인합니다.오래된 준비된 썸네일은 스캔 후에 사용 가능한 캡처 및 GPS 세부 사항을 얻을 수 있습니다.</li>
+                <li>NAS에 접속해 원본이 열리는지 확인하세요. 썸네일을 아직 만들지 않았다면 먼저 생성해야 항목이 타임라인에 표시될 수 있습니다.</li>
+                <li>TorchPhoto 서버 목록에서 타임라인 뷰어 버튼을 길게 눌러 메타데이터 스캔을 여세요. 완료되면 촬영 날짜와 위치를 확인한 항목 수, 확인하지 못한 항목 수를 살펴보세요.</li>
+                <li>연도 또는 월 보기에서 앞서 확인한 사진을 다시 찾아보세요. 기존 썸네일에도 스캔을 통해 원본에서 읽을 수 있는 촬영 날짜와 GPS 정보가 추가될 수 있습니다.</li>
                 </ol>
-                <p>메타데이터 스캔은 이미 짧은 항목을 가지고있는 항목에 필요한대로 원본을 읽습니다.일부 비디오는 메타데이터를 확인하기 위해 일시적인 전체 읽기를 필요로 할 수 있습니다.서버와 네트워크가 사용할 때 큰 스캔을 실행하고 작업이 완료 될 때까지 스캔 화면을 열어 두십시오.</p>
-                <h2 id="decide-how-to-handle-a-missing-timestamp">실종된 시간표를 처리하는 방법을 결정하십시오.</h2>
-                <p>소스가 신뢰할 수 있는 캡처 날짜가 없다면, 데이트를 찾는 데 도움이 되는 알려진 이벤트 폴더 또는 파일 이름을 사용합니다. 스캔은 사용 가능한 정보를 기록합니다. 별도의 메타 데이터 편집을 위해 먼저 복사본을 작업하고 터치되지 않은 소스를 보존합니다. 편집 도구가 라이브 사진 커플이 있는 경우 특히 라이브 사진에 적용하기 전에 스캔과 비디오를 어떻게 처리하는지 확인합니다.</p>
-                <p>동일한 이유는 실종된 지도 핀에 적용됩니다. 원본과 스캔 결과에서 GPS를 확인합니다. 사용 가능한 날짜가있는 파일은 코디네이트가 없을 때조차도 시간적으로 나타날 수 있습니다.</p>
+                <p>메타데이터 스캔은 이미 썸네일이 있는 항목의 원본을 필요에 따라 읽습니다. 일부 동영상은 메타데이터를 확인하기 위해 파일 전체를 일시적으로 읽어야 할 수 있습니다. 스캔할 파일이 많다면 서버와 연결이 안정적일 때 실행하고, 끝날 때까지 스캔 화면을 열어 두세요.</p>
+                <h2 id="decide-how-to-handle-a-missing-timestamp">촬영 날짜를 확인할 수 없을 때</h2>
+                <p>원본에 믿을 만한 촬영 날짜가 없다면 행사 폴더나 날짜가 포함된 파일명으로 사진을 찾아보세요. 스캔은 파일에서 확인할 수 있는 정보를 기록합니다. 별도 편집 도구로 메타데이터를 바꿀 때는 먼저 복사본에서 시험하고 원본을 보관하세요. 특히 Live Photo 사진과 동영상 두 파일을 편집 도구가 어떻게 처리하는지 먼저 확인하세요.</p>
+                <p>사진이 지도에 나타나지 않을 때도 원본과 스캔 결과에서 GPS 정보를 확인하세요. 좌표가 없어도 사용할 수 있는 날짜가 있다면 날짜순으로 볼 수 있습니다.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>
-                    <li><a href="../../../guide.html#timeline-viewer">토크사진 시간표 보기 가이드</a></li>
-                    <li><a href="../../../guide.html#metadata-scan">토크사진 메타데이터 스캔 가이드</a></li>
+                    <li><a href="../../../guide.html#timeline-viewer">TorchPhoto 타임라인 뷰어 가이드</a></li>
+                    <li><a href="../../../guide.html#metadata-scan">TorchPhoto 메타데이터 스캔 가이드</a></li>
                         </ul>
                     </section>
                 </div>
@@ -148,7 +148,7 @@
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">타임라인 뷰어로 NAS 사진을 날짜나 장소별로 보기</a></h3>
-                    <p>TorchPhoto PRO의 타임 라인 뷰어를 사용하여 서버를 통해 1년, 달, 날 또는 지도로 탐색하십시오.이 튜브, 캡처 날짜 및 GPS가 시청에 영향을 미치는 방법을 알아보십시오.</p>
+                    <p>TorchPhoto PRO의 타임라인 뷰어에서 여러 서버의 사진과 동영상을 날짜나 지도에서 찾는 방법입니다. 썸네일, 촬영 날짜, GPS 정보가 어떻게 쓰이는지 확인하세요.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
@@ -158,7 +158,7 @@
                 <article class="guide-card">
                     <p class="card-meta">약 2분</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone에서 NAS 사진 썸네일이 보이지 않을 때</a></h3>
-                    <p>TorchPhoto에서 빈, 실종 또는 혼란스러운 예보를 고치십시오. 원본, 작은 생성, 오프라인 캐시 및 알려진 폴더의 경로 변경을 확인합니다.</p>
+                    <p>TorchPhoto의 빈, 누락된 또는 흐릿한 미리보기를 수정하세요. 원본, 썸네일 생성 과정, 오프라인 캐시 및 알려진 폴더 내 경로 변경 사항을 확인하세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>
