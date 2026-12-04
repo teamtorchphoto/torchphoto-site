@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>How to back up and restore Live Photos from a NAS | TorchPhoto</title>
+    <meta name="description" content="Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.">
+    <link rel="canonical" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to back up and restore Live Photos from a NAS | TorchPhoto">
+    <meta property="og:description" content="Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.">
+    <meta property="og:url" content="https://torchphoto.com/blog/back-up-live-photos-to-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../blog.css">
+    <script src="../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to back up and restore Live Photos from a NAS",
+      "description": "Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.",
+      "url": "https://torchphoto.com/blog/back-up-live-photos-to-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/back-up-live-photos-to-nas/"
+      },
+      "inLanguage": "en",
+      "articleSection": "Backup",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      },
+      "image": "https://torchphoto.com/blog/assets/live-photo-pair.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to back up and restore Live Photos from a NAS",
+          "item": "https://torchphoto.com/blog/back-up-live-photos-to-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Main navigation">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../#features">Features</a></li>
+                <li><a href="../../#screenshots">Screenshots</a></li>
+                <li><a href="../../#pro">PRO</a></li>
+                <li><a href="../../#support">Support</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Download on the App Store">Download</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Language: English"><span class="blog-current-language">English</span></summary><div class="blog-language-menu"><a href="./" hreflang="en" lang="en" dir="auto" aria-current="page">English</a><a href="../ar/back-up-live-photos-to-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../bn/back-up-live-photos-to-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../cs/back-up-live-photos-to-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../da/back-up-live-photos-to-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../de/back-up-live-photos-to-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../el/back-up-live-photos-to-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../es-419/back-up-live-photos-to-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../fi/back-up-live-photos-to-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../fr/back-up-live-photos-to-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../he/back-up-live-photos-to-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../hi/back-up-live-photos-to-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../hu/back-up-live-photos-to-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../id/back-up-live-photos-to-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../it/back-up-live-photos-to-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../ja/back-up-live-photos-to-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../ko/back-up-live-photos-to-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../ms/back-up-live-photos-to-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../nb/back-up-live-photos-to-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../nl/back-up-live-photos-to-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../pl/back-up-live-photos-to-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../pt-br/back-up-live-photos-to-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../ro/back-up-live-photos-to-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../ru/back-up-live-photos-to-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../sv/back-up-live-photos-to-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../th/back-up-live-photos-to-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../tr/back-up-live-photos-to-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../uk/back-up-live-photos-to-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../ur/back-up-live-photos-to-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../vi/back-up-live-photos-to-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../zh-hans/back-up-live-photos-to-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../zh-hant/back-up-live-photos-to-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close menu"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Back up and restore</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>How to back up and restore Live Photos from a NAS</h1>
+                    <p class="article-lead">Keep both parts of each Live Photo in the same NAS folder, with matching names before the extension. With JPEG conversion enabled, a pair might be IMG_4821.JPG and IMG_4821.MOV. TorchPhoto PRO can pair compatible files and save a valid pair back to Apple Photos.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">On this page</h2>
+                        <ul>
+                        <li><a href="#save-both-files-from-the-same-capture">Save both files from the same capture</a></li>
+                        <li><a href="#pair-and-restore-the-files-in-torchphoto-pro">Pair and restore the files in TorchPhoto PRO</a></li>
+                        <li><a href="#troubleshoot-a-still-that-won-t-move">Troubleshoot a still that won’t move</a></li>
+                        <li><a href="#use-the-right-shortcut-or-mac-export">Use the right shortcut or Mac export</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="save-both-files-from-the-same-capture">Save both files from the same capture</h2>
+                <p>On TorchPhoto’s Upload page, enable <strong>Upload Live Photo Video</strong>. Select a known Live Photo and copy it to a test folder. If <strong>Convert HEIC → JPG</strong> is on, check for the JPG and matching MOV. With it off, the still can keep its source format, such as HEIC. If you need an unmodified archival copy, use an unmodified-original export and test that workflow separately.</p>
+                <pre><code>Family/2026/08/
+  IMG_4821.JPG
+  IMG_4821.MOV</code></pre>
+                <p>Keep the original motion clip with its own still. Matching filenames help the viewer find companions. Renaming an unrelated video to match a photo does not give it the properties of a valid Live Photo. Carry both companions together if you move the folder or change its naming scheme.</p>
+                <figure class="article-figure figure-pair">
+                    <div class="figure-images">
+                        <img src="../assets/live-photo-files.webp" alt="TorchPhoto folder showing separate still images and MOV files" width="450" height="976" loading="lazy" decoding="async">
+                        <img src="../assets/live-photo-pair.webp" alt="The same folder with companion files shown as paired items" width="450" height="976" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption>Separate photo and video files in a TorchPhoto folder, followed by the grouped view with Video Pairing enabled.</figcaption>
+                </figure>
+                <h2 id="pair-and-restore-the-files-in-torchphoto-pro">Pair and restore the files in TorchPhoto PRO</h2>
+                <ol>
+                <li>Connect to the NAS and confirm the account can read both original files.</li>
+                <li>Turn on <strong>Settings → Media Settings → Video Pairing</strong> in TorchPhoto PRO. Open the still and tap the pairing control in the viewer.</li>
+                <li>Press and hold the playing paired video, then choose <strong>Save Live Photo</strong>. Allow Photos access if prompted.</li>
+                <li>Open the saved item in Apple Photos and press and hold it. Check that it plays the motion you expected. Do this once for each export or upload workflow you plan to use.</li>
+                </ol>
+                <h2 id="troubleshoot-a-still-that-won-t-move">Troubleshoot a still that won’t move</h2>
+                <p>If the MOV is missing from the server, check the Live Photo upload option and recopy both parts from the library. If both files exist but the pairing control is absent, compare their base names and parent folders. After pairing is enabled, the matching MOV may be reached through the photo viewer instead of appearing as a second item in the grid.</p>
+                <p>If the pairing control works but saving fails, check that the server is reachable, both files are readable and TorchPhoto can save to Photos. Cached thumbnails can help you find the still while the server is down. Restoring it needs the two accessible originals.</p>
+                <h2 id="use-the-right-shortcut-or-mac-export">Use the right shortcut or Mac export</h2>
+                <p><strong>Upload by Date</strong> reads permitted items from your photo library and follows the saved Live Photo video option. <strong>Upload Files</strong> receives whatever earlier actions supply. It can group matching still and motion files when both are passed in and the video option is enabled. If it receives only a still, there is no motion file to upload. On a Mac, Photos’ <em>Export Unmodified Original</em> exports a Live Photo as separate still and video files. Test a restore when adding files from a new source.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentation</h2>
+                        <ul>
+                    <li><a href="../../guide.html#Live-Photo-Pairing">TorchPhoto Live Photo pairing guide</a></li>
+                    <li><a href="../../guide.html#Save-Live-Photo">TorchPhoto Save Live Photo guide</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/photos/pht6e157c5f/mac">Apple’s Photos export guide</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Related guides</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">How to back up iPhone photos to a NAS</a></h3>
+                    <p>Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../automate-iphone-nas-backups-with-shortcuts/">Automate iPhone photo backups to a NAS with Shortcuts</a></h3>
+                    <p>Set up TorchPhoto PRO’s date-based backup in iOS Shortcuts, verify the destination and upload logs, and recover a missed day.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min read</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">How to verify a NAS photo backup and restore it to iPhone</a></h3>
+                    <p>Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Browse all guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Footer">
+                <a href="../../#support">Support</a>
+                <a href="../../guide.html">User guide</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>
