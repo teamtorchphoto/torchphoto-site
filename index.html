@@ -1,380 +1,830 @@
-<!doctype html>
-<html lang="en"><head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f6f8fd">
-    <title>iPhone and NAS photo guides | TorchPhoto</title>
-    <meta name="description" content="TorchPhoto guides for browsing NAS photos offline, generating thumbnails, connecting iPhone to a NAS and backing up Live Photos.">
-    <link rel="canonical" href="https://torchphoto.com/blog/">
+<!DOCTYPE html>
+<html lang="en" class="home-page-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="naver-site-verification" content="f983e1720e6569206aa90cad79870dd0d7ba3f1a" />
+    <title>TorchPhoto - NAS &amp; Server Gallery</title>
+    <meta name="description" content="Browse, back up, and share photos and videos stored on your NAS or personal server with TorchPhoto for iPhone and iPad. Supports FTP, SFTP, SMB, and WebDAV.">
+    <link rel="canonical" href="https://torchphoto.com/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="TorchPhoto">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="iPhone and NAS photo guides | TorchPhoto">
-    <meta property="og:description" content="TorchPhoto guides for browsing NAS photos offline, generating thumbnails, connecting iPhone to a NAS and backing up Live Photos.">
-    <meta property="og:url" content="https://torchphoto.com/blog/">
-    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
-    <meta name="twitter:card" content="summary">
-    <link rel="icon" type="image/png" href="../logo.png">
-    <link rel="stylesheet" href="blog.css">
-    <script src="blog-nav.js" defer></script>
+    <meta property="og:title" content="TorchPhoto - NAS &amp; Server Gallery">
+    <meta property="og:description" content="Browse, back up, and share photos and videos stored on your NAS or personal server with TorchPhoto for iPhone and iPad.">
+    <meta property="og:image" content="https://torchphoto.com/main.jpg">
+    <meta property="og:url" content="https://torchphoto.com/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TorchPhoto - NAS &amp; Server Gallery">
+    <meta name="twitter:description" content="Browse, back up, and share photos and videos stored on your NAS or personal server with TorchPhoto for iPhone and iPad.">
+    <meta name="twitter:image" content="https://torchphoto.com/main.jpg">
+    <link rel="stylesheet" href="style.css?v=hero-soft-reveal">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="icon" type="image/png" href="logo.png">
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "CollectionPage",
-      "url": "https://torchphoto.com/blog/",
-      "name": "The TorchPhoto Blog",
-      "description": "TorchPhoto guides for browsing NAS photos offline, generating thumbnails, connecting iPhone to a NAS and backing up Live Photos.",
-      "inLanguage": "en",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "url": "https://torchphoto.com/blog/back-up-iphone-photos-to-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "url": "https://torchphoto.com/blog/back-up-live-photos-to-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "url": "https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "url": "https://torchphoto.com/blog/icloud-photos-nas-backup/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "url": "https://torchphoto.com/blog/restore-iphone-photos-from-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "url": "https://torchphoto.com/blog/connect-iphone-to-synology-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "url": "https://torchphoto.com/blog/connect-iphone-to-qnap-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "url": "https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "url": "https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "url": "https://torchphoto.com/blog/fix-iphone-nas-connection-problems/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 11,
-            "url": "https://torchphoto.com/blog/browse-nas-photos-offline-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 12,
-            "url": "https://torchphoto.com/blog/nas-photo-timeline-viewer-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 13,
-            "url": "https://torchphoto.com/blog/organize-nas-photo-folders/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 14,
-            "url": "https://torchphoto.com/blog/fix-wrong-photo-dates-on-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 15,
-            "url": "https://torchphoto.com/blog/fix-missing-nas-photo-thumbnails-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 16,
-            "url": "https://torchphoto.com/blog/connect-iphone-to-webdav-nas/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 17,
-            "url": "https://torchphoto.com/blog/connect-iphone-to-sftp-nas-with-private-key/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 18,
-            "url": "https://torchphoto.com/blog/share-nas-photos-wifi-gallery-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 19,
-            "url": "https://torchphoto.com/blog/move-torchphoto-thumbnail-cache-to-new-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 20,
-            "url": "https://torchphoto.com/blog/use-nas-photo-widget-on-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 21,
-            "url": "https://torchphoto.com/blog/prevent-mobile-data-downloads-nas-iphone/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 22,
-            "url": "https://torchphoto.com/blog/share-nas-photo-thumbnail-zip/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 23,
-            "url": "https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 24,
-            "url": "https://torchphoto.com/blog/fix-missing-iphone-photos-in-nas-backup/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 25,
-            "url": "https://torchphoto.com/blog/share-torchphoto-server-settings-with-qr/"
-          }
-        ]
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://torchphoto.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://torchphoto.com/blog/"
-        }
-      ]
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "TorchPhoto",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "PhotographyApplication",
+      "description": "A private NAS and server gallery for browsing, backing up, and sharing photos and videos through FTP, SFTP, SMB, and WebDAV.",
+      "url": "https://torchphoto.com/",
+      "downloadUrl": "https://apps.apple.com/app/id6757838041"
     }
-  ]
-}
-</script>
-<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/"></head>
-<body class="blog-page">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <nav class="site-header-inner" aria-label="Main navigation">
-            <a class="brand" href="../"><img src="../logo.png" alt="" width="34" height="34">TorchPhoto</a>
-            <ul class="site-nav" id="blog-menu">
-                <li><a href="../#features">Features</a></li>
-                <li><a href="../#screenshots">Screenshots</a></li>
-                <li><a href="../#pro">PRO</a></li>
-                <li><a href="../#support">Support</a></li>
-                <li><a href="./" aria-current="page">Blog</a></li>
-                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Download on the App Store">Download</a></li>
-            </ul>
-            <details class="blog-languages"><summary aria-label="Language: English"><span class="blog-current-language">English</span></summary><div class="blog-language-menu"><a href="./" hreflang="en" lang="en" dir="auto" aria-current="page">English</a><a href="ar/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="bn/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="cs/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="da/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="de/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="el/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="es-419/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="fi/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="fr/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="he/" hreflang="he" lang="he" dir="auto">עברית</a><a href="hi/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="hu/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="id/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="it/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="ja/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="ko/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="ms/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="nb/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="nl/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="pl/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="pt-br/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="ro/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="ru/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="sv/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="th/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="tr/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="uk/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="ur/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="vi/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
-            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close menu"><span aria-hidden="true"></span></button>
-        </nav>
+    </script>
+</head>
+<body class="home-page-body">
+    <nav>
+    <div class="container">
+        <div class="logo">
+            <img src="logo.png" alt="TorchPhoto Logo">
+            <span class="logo-text">TorchPhoto</span>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="site-menu">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#pro">PRO</a></li>
+            <li><a href="#support">Support</a></li>
+            <li><a href="blog/">Blog</a></li>
+            <li><a href="https://apps.apple.com/app/id6757838041" class="btn-download-small">Download</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>NAS &amp; Server Gallery<span class="hero-title-brand">TorchPhoto</span></h1>
+                <p><b>TorchPhoto supports FTP, SFTP, SMB, and WebDAV so your NAS or personal server can stay where photos and videos are backed up.<br>Instead of digging through folders or waiting through long thumbnail loading every time, browse those backed-up memories in a smooth gallery with prepared thumbnails, originals, uploads, and moments easy to revisit.</b><br><br>Built by a developer who uses TorchPhoto every day, it keeps improving through real backup, browsing, and sharing workflows.<br></p>
+                <div class="hero-btns">
+                    <a href="https://apps.apple.com/app/id6757838041" class="btn-appstore">
+                        <i class="fab fa-apple"></i>
+                        <span>Download on the <strong>App Store</strong></span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-slider">
+                    <img src="main.jpg" alt="TorchPhoto App Mockup" class="mockup mockup-main">
+                    <img src="main2.jpg" alt="TorchPhoto App Mockup Alternate" class="mockup mockup-alt">
+                </div>
+            </div>
+        </div>
     </header>
-    <main id="main-content">
-        <div class="wrap">
-            <section class="blog-hero" aria-labelledby="blog-title">
-                <div class="hero-copy">
-                    <p class="eyebrow">The TorchPhoto Blog</p>
-                    <h1 id="blog-title">iPhone &amp; NAS<br class="hero-break"> photo guides</h1>
-                    <p>Generate thumbnails for your NAS photos and browse them on your iPhone, even when the server is off.</p>
-                    <a class="hero-link" href="browse-nas-photos-offline-iphone/">Browse NAS photos offline</a>
-                </div>
-                <div class="hero-art">
-                    <img class="hero-folders" src="assets/photo-folders.webp" width="540" height="1174" alt="">
-                    <img class="hero-timeline" src="assets/timeline.webp" width="540" height="1174" alt="">
-                </div>
-            </section>
-            <nav class="topic-nav" aria-label="Guide topics">
-                <a href="#backup">Back up and restore</a>
-                <a href="#connections">Connect your NAS</a>
-                <a href="#browsing">Browse your library</a>
-                <a href="#troubleshooting">Fix a problem</a>
-            </nav>
+
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="feature-grid">
+                <button class="feature-card feature-trigger" type="button" data-title="Optimized for Photos &amp; Videos" data-image="Features1.jpg" data-description="TorchPhoto presents photos and videos in a media-first gallery instead of making you browse them through a generic file list. Folder thumbnails, visual grids, quick previews, and familiar viewer gestures make large server libraries easier to explore on iPhone and iPad.||A generated thumbnail can appear first for speed, followed by the original when it is available. You can move naturally from browsing to favorites, metadata, downloading, or sharing without changing the folder structure on your server.">
+                    <i class="fas fa-image"></i>
+                    <h3>Optimized for Photos &amp; Videos</h3>
+                    <p>Browse media with a viewing experience focused on photos and videos instead of general file management.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Fast Thumbnail Generation" data-image="Features2.jpg" data-description="Instant Low and Instant High can create lightweight previews quickly by reading only part of a supported original when possible. This reduces the time and network data needed to fill a large folder with recognizable thumbnails.||Instant thumbnails prioritize speed and storage efficiency, so they may look softer than TorchPhoto's standard high-quality thumbnails. You can later select the important items and generate clearer thumbnails only where the extra detail is useful.||Generated thumbnails are cached separately from the originals. Creating or improving a thumbnail does not modify the file stored on your server.">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Thumbnail Generation</h3>
+                    <p>Create instant low-data thumbnails first, then improve selected items into high-quality TorchPhoto thumbnails when needed.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Offline Mode" data-image="Features3.jpg" data-description="TorchPhoto keeps generated thumbnails and remembered folder information in its local cache. If your server becomes unavailable or the network is unstable, you can still revisit prepared folders and recognize the media they contain.||Offline browsing uses cached previews, so it does not mean every full-resolution original is stored on the device. Opening or sharing an original still requires the server unless that original was downloaded separately.||The Free plan provides up to 100 MB of thumbnail cache, while PRO removes the app-level thumbnail cache limit.">
+                    <i class="fas fa-box-archive"></i>
+                    <h3>Offline Mode</h3>
+                    <p>Keep generated thumbnails in cache so you can continue browsing even without internet or with an unstable server connection.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Download &amp; Share" data-image="Features4.jpg" data-description="Download a photo or video from your server when you need the original on your iPhone or iPad. From the viewer, you can save supported media or pass it to the iOS share sheet for use in other apps.||Thumbnail previews and original downloads are handled separately. This lets you browse quickly with lightweight previews and request the larger original only when you decide to save, inspect, or share it.||Browsing, downloading, and sharing do not rewrite or recompress the original file stored on your server.">
+                    <i class="fas fa-download"></i>
+                    <h3>Download &amp; Share</h3>
+                    <p>Save server photos and videos to your device or share them quickly when you need to send something fast.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Upload &amp; Backup" data-image="Features5.jpg" data-description="Select photos and videos from your iPhone or iPad, choose a destination folder, and upload them directly to a server registered through FTP, SFTP, SMB, or WebDAV. Your existing server folders remain the basis of the backup structure.||Upload options let you build a workflow that matches the media you want to preserve. The Free plan can upload up to 50 items at a time, while PRO removes that item limit and provides additional upload options.||With TorchPhoto PRO, choose a shortcut for today’s captures or selected items in Settings → Set Up Shortcut. The Upload by Date action can run from a Personal Automation; Upload Files backs up files supplied by earlier shortcut steps. Both follow your saved Upload options.">
+                    <i class="fas fa-upload"></i>
+                    <h3>Upload &amp; Backup</h3>
+                    <p>Upload photos and videos from iPhone to a server you add with FTP, SFTP, SMB, or WebDAV and build a simple personal backup workflow.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Metadata Viewer" data-image="Features6.jpg" data-description="Inspect the information embedded in a photo or video while you view it. Depending on what the original file contains, TorchPhoto can show details such as capture date and time, dimensions, camera and lens information, exposure values, and location data.||Metadata is presented as read-only context so you can understand when, where, and how an item was captured. TorchPhoto does not rewrite the embedded metadata or alter the original media file.||When valid capture time and GPS information are available, the same metadata can also support the richer TimeMapStamp display.">
+                    <i class="fas fa-circle-info"></i>
+                    <h3>Metadata Viewer</h3>
+                    <p>Check capture time, location, and metadata more easily so you can find the moment you want more accurately.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Widgets &amp; Slideshow" data-image="Features7.jpg" data-description="Choose a registered server and folder for a TorchPhoto widget, then let generated thumbnails bring that collection onto your Home Screen. Only prepared thumbnails that match the selected location can be used, so generating the previews you want first provides the best result.||Slideshows turn a server folder into a hands-free viewing experience and can include background music. Because the viewer works from your existing folder organization, you do not need to build a separate album just for playback.||Server slideshow playback is a PRO feature. Widget and slideshow results depend on supported media and available generated thumbnails.">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Widgets &amp; Slideshow</h3>
+                    <p>Use server thumbnails in widgets and slideshows for a faster and more enjoyable viewing experience.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Folder-Based Browsing" data-image="Features8.jpg" data-description="TorchPhoto follows the folders that already exist on your NAS or server and presents their supported media in a gallery-style layout. There is no separate cloud library to import and no requirement to reorganize your originals.||Folder previews help you recognize a directory before opening it, while favorites, tags, search, sorting, and media filters make a large hierarchy easier to revisit. Media-Only Mode can simplify the view when you want to focus on photos and videos.||Folder names and paths remain on your own server. TorchPhoto uses them as the structure for browsing, uploads, thumbnail sharing, and backup workflows.">
+                    <i class="fas fa-folder-open"></i>
+                    <h3>Folder-Based Browsing</h3>
+                    <p>Keep your existing server folder structure while browsing it in a fast gallery-style layout.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="NAS &amp; Server Protocol Support" data-image="Features9.jpg" data-description="Register self-managed storage through FTP, SFTP, SMB, or WebDAV and browse it from one media-focused app. TorchPhoto can work with a NAS, home server, hosted server, or another compatible storage endpoint that you control.||Connections go directly between your iPhone or iPad and the server you configure. PixelBrick does not receive your server credentials, folder list, photos, or videos.||For access outside your local network, use a secure configuration appropriate for your server. FTP and SMB are generally safer behind a trusted VPN than exposed directly to the public internet.">
+                    <i class="fas fa-heart"></i>
+                    <h3>NAS &amp; Server Protocol Support</h3>
+                    <p>Made for people who want to browse self-managed media more comfortably from servers connected through FTP, SFTP, SMB, or WebDAV on iPhone and iPad.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="QR Share" data-image="Features10.jpg" data-description="Turn a TorchPhoto server configuration into a QR code so another TorchPhoto installation can register the connection without manually entering every field. This is useful when setting up your own additional device or helping a trusted person connect.||The receiving user can scan the code and continue the registration flow inside TorchPhoto. It reduces typing errors in addresses, ports, protocols, and folder paths.||Treat a server QR code as private connection information. Share it only with people and devices you trust, and review the imported settings before connecting.">
+                    <i class="fas fa-qrcode"></i>
+                    <h3>QR Share</h3>
+                    <p>Share a QR code for faster server registration in TorchPhoto.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Thumbnail Sharing" data-image="Features11.jpg" data-description="Export generated thumbnails as lightweight sample images without transferring the full-resolution originals. The shared package can preserve the corresponding folder path structure, making a large review set easier to understand.||This is useful when another person needs to choose scenes or confirm content before the much larger originals are transferred. Thumbnail sharing does not modify the originals or expose files that were not included in the generated preview set.||PRO provides unlimited thumbnail sharing. Free use may be subject to the sharing interval shown in the app.">
+                    <i class="fas fa-share-nodes"></i>
+                    <h3>Thumbnail Sharing</h3>
+                    <p>Share generated thumbnails with folder paths preserved to provide lightweight sample images.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="TimeMapStamp" data-image="Features12.jpg" data-description="TimeMapStamp turns available capture metadata into a compact information card in the media viewer. It can show the original capture date and time, location details, and a mini map when the file contains usable GPS coordinates.||Optional Sunrise &amp; Sunset information adds the daylight times for the captured place and date. Moon Phase can show the lunar phase for the same moment, and elevation can be displayed when valid altitude information is available. Each optional section appears only when the required metadata or calculated data can be resolved.||TimeMapStamp is read-only. It adds context while you browse but does not rewrite the capture date, GPS coordinates, altitude, or any other metadata in the original photo or video.">
+                    <i class="fas fa-map-location-dot"></i>
+                    <h3>TimeMapStamp</h3>
+                    <p>View capture date, time, and location from original metadata in a compact mini-map style.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Timeline Viewer" data-image="Features13.jpg" data-description="Timeline Viewer brings generated thumbnails from all registered servers into one chronological screen. Browse photos and videos by year, month, or day, or switch to the location view to explore media with usable GPS metadata on a map.||Items from FTP, SFTP, SMB, and WebDAV servers can appear together even when the originals are stored in completely different locations. Each item remains linked to its original server and protocol, so opening the full file still uses the correct connection automatically.||Generate thumbnails first to prepare items for the timeline. A connection to the matching server may still be required when you open, save, or share an original that is not already stored on the device.">
+                    <i class="fas fa-calendar"></i>
+                    <h3>Timeline Viewer</h3>
+                    <p>Browse photos and videos from registered servers together by date or location in one unified view.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Custom Popup" data-image="Features14.jpg" data-description="Custom Popup displays the metadata fields you choose directly over the media viewer. Select from available EXIF, IPTC, file, date, and location information so the details that matter to you remain visible while you browse.||Choose the fields and their order, customize their display titles and font sizes, and adjust the popup's position, duration, background transparency, and text shadow. You can lock it to a corner or place it freely in the viewer.||The popup is a read-only viewing tool. Changing its layout or visible fields does not rewrite EXIF or IPTC metadata and does not modify the original photo or video on your server.">
+                    <i class="fas fa-comment-dots"></i>
+                    <h3>Custom Popup</h3>
+                    <p>Display selected EXIF, IPTC, and other metadata in a customizable popup placed where you want it.</p>
+                </button>
+                <button class="feature-card feature-trigger" type="button" data-title="Backup &amp; Restore" data-image="Features15.jpg" data-description="Backup &amp; Restore packages supported TorchPhoto settings and generated thumbnails so they can be moved between devices or shared with family members who use the same server library. This makes it easier to keep a prepared browsing environment consistent across an iPhone and iPad.||You can generate thumbnails in advance, store the backup on your server, and restore it only when you want to browse that library. For example, thumbnails prepared on an iPhone can be restored on an iPad without generating the same preview set again.||A TorchPhoto backup contains app data and generated thumbnails, not the original photos and videos themselves. The matching server identity and folder paths should remain available so restored thumbnails can reconnect to the correct originals when needed.">
+                    <i class="fas fa-database"></i>
+                    <h3>Backup &amp; Restore</h3>
+                    <p>Move settings and generated thumbnails between devices or restore prepared previews only when you need them.</p>
+                </button>
+                <a class="feature-card shortcuts-feature-card" href="shortcuts.html" aria-label="Open TorchPhoto Shortcuts guide">
+                    <i class="fas fa-cloud-arrow-up"></i>
+                    <h3>Shortcuts Auto Backup</h3>
+                    <p>With PRO, automatically back up today’s captures or back up the items you select using iOS Shortcuts.</p>
+                </a>
+            </div>
         </div>
-        <div class="wrap topics">
-        <section class="topic" id="backup" aria-labelledby="backup-heading">
-            <h2 id="backup-heading">Back up and restore</h2>
-            <div class="card-grid">
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="back-up-iphone-photos-to-nas/">How to back up iPhone photos to a NAS</a></h3>
-                    <p>Copy iPhone photos and videos to a NAS, choose a safe destination, verify the upload, and restore a small sample before relying on your backup.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="back-up-live-photos-to-nas/">How to back up and restore Live Photos from a NAS</a></h3>
-                    <p>Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="automate-iphone-nas-backups-with-shortcuts/">Automate iPhone photo backups to a NAS with Shortcuts</a></h3>
-                    <p>Set up TorchPhoto PRO’s date-based backup in iOS Shortcuts, verify the destination and upload logs, and recover a missed day.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="icloud-photos-nas-backup/">How to back up iCloud Photos originals to a NAS</a></h3>
-                    <p>Keep iCloud Photos syncing while you copy full-resolution originals to a NAS, including optimized iPhone libraries and paired Live Photos.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="restore-iphone-photos-from-nas/">How to verify a NAS photo backup and restore it to iPhone</a></h3>
-                    <p>Test your NAS photo backup by restoring a still, a video and a Live Photo to an iPhone. Learn what upload logs and thumbnails actually verify.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="move-torchphoto-thumbnail-cache-to-new-iphone/">Move your TorchPhoto thumbnail cache to a new iPhone or iPad</a></h3>
-                    <p>Use TorchPhoto PRO Backup &amp; Restore to move prepared thumbnails and supported settings. Verify the NAS connection separately on the new device.</p>
-                </article>
+    </section>
+
+    <section id="offline" class="offline-section">
+        <div class="container offline-grid">
+            <div class="offline-media">
+                <img src="offline.jpg" alt="TorchPhoto Offline Mode">
             </div>
-        </section>
-        <section class="topic" id="connections" aria-labelledby="connections-heading">
-            <h2 id="connections-heading">Connect your NAS</h2>
-            <div class="card-grid">
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="connect-iphone-to-synology-nas/">Connect an iPhone to a Synology NAS photo folder over SMB</a></h3>
-                    <p>Set up a Synology SMB photo share for iPhone. Verify the share name, DSM permissions and TorchPhoto root path before your first upload.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="connect-iphone-to-qnap-nas/">Connect an iPhone to a QNAP NAS photo share over SMB</a></h3>
-                    <p>Connect TorchPhoto to a QNAP QTS photo share, with a small read/write test and a practical fix for accounts that can browse but cannot upload.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP or FTPS for NAS photos?</a></h3>
-                    <p>Compare SMB, SFTP, HTTPS WebDAV, FTP and FTPS. See which protocols TorchPhoto can use to browse and back up NAS photos.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="access-nas-photos-away-from-home-iphone/">How to access NAS photos away from home on iPhone</a></h3>
-                    <p>Use a trusted VPN to reach a private NAS share from iPhone, test it on cellular, and prepare offline thumbnails for times when the NAS is unavailable.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="connect-iphone-to-webdav-nas/">Connect TorchPhoto to a NAS over HTTPS WebDAV</a></h3>
-                    <p>Find the WebDAV endpoint, connect to it from iPhone, and distinguish certificate, sign-in and folder path errors.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="connect-iphone-to-sftp-nas-with-private-key/">Connect an iPhone to an SFTP photo archive with a private key</a></h3>
-                    <p>Set up SFTP key authentication in TorchPhoto and diagnose the difference between a rejected key and a wrong archive path.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="share-torchphoto-server-settings-with-qr/">Set up TorchPhoto on another device with a server QR code</a></h3>
-                    <p>Copy a TorchPhoto server configuration by QR, choose whether to include sign-in details, and verify that the receiving device can reach the NAS.</p>
-                </article>
+            <div class="offline-copy">
+                <span class="offline-pill"><i class="fas fa-ban"></i> Offline Mode</span>
+                <h2>Keep browsing, even when the connection stops.</h2>
+                <p>When your iOS device loses internet access or your server connection becomes unstable, TorchPhoto can still let you explore compressed cached images that were already prepared.</p>
+                <p>It also remembers the folder path you were browsing, so offline mode feels less like starting over and more like returning to the same place in your private gallery.</p>
             </div>
-        </section>
-        <section class="topic" id="browsing" aria-labelledby="browsing-heading">
-            <h2 id="browsing-heading">Browse your library</h2>
-            <div class="card-grid">
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="browse-nas-photos-offline-iphone/">How to browse NAS photos offline on iPhone</a></h3>
-                    <p>Prepare TorchPhoto thumbnails while your NAS is online, then browse saved previews after shutdown. Know when you need a downloaded original.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="nas-photo-timeline-viewer-iphone/">Browse NAS photos by date or location with Timeline Viewer</a></h3>
-                    <p>Use TorchPhoto PRO’s Timeline Viewer to browse by year, month, day or map across servers. Learn how thumbnails, capture dates and GPS affect the view.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="organize-nas-photo-folders/">A practical NAS folder structure for iPhone photos</a></h3>
-                    <p>Organize a shared NAS photo archive with per-device inboxes, date-based folders and file names that keep Live Photo stills and videos together.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="share-nas-photos-wifi-gallery-iphone/">Share a NAS photo gallery on your local Wi-Fi</a></h3>
-                    <p>Open a temporary TorchPhoto gallery in a browser using a local link or QR code, set a PIN, and fix a gallery that won’t open.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="use-nas-photo-widget-on-iphone/">Put NAS photo thumbnails in an iPhone Home Screen widget</a></h3>
-                    <p>Set up the TorchPhoto PRO widget with an eligible folder and troubleshoot blank or outdated NAS photo previews.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="share-nas-photo-thumbnail-zip/">Share a lightweight ZIP of NAS photo previews from iPhone</a></h3>
-                    <p>Use TorchPhoto’s Thumbnail Share to send lightweight previews with their folder structure, then deliver only the originals a recipient selects.</p>
-                </article>
-            </div>
-        </section>
-        <section class="topic" id="troubleshooting" aria-labelledby="troubleshooting-heading">
-            <h2 id="troubleshooting-heading">Fix a problem</h2>
-            <div class="card-grid">
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="fix-iphone-nas-connection-problems/">iPhone can’t connect to your NAS? Find where it fails</a></h3>
-                    <p>Diagnose an iPhone-to-NAS timeout, rejected login, empty SMB share or failed upload with a step-by-step checklist and a second-client test.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="fix-wrong-photo-dates-on-nas/">Why NAS photos show the wrong date after copying</a></h3>
-                    <p>Find out whether the timeline is using a photo’s embedded capture date or the NAS modification date. Scan existing TorchPhoto thumbnails and handle files with missing dates.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="fix-missing-nas-photo-thumbnails-iphone/">NAS photo thumbnails missing on iPhone? Check these first</a></h3>
-                    <p>Fix blank, missing or blurry previews in TorchPhoto. Check the original, thumbnail generation, offline cache and path changes in a known folder.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="prevent-mobile-data-downloads-nas-iphone/">Reduce mobile data use when browsing NAS photos on iPhone</a></h3>
-                    <p>Use TorchPhoto’s Auto-Load Original and Allow Mobile Data settings to avoid automatic original downloads on cellular.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="generate-thumbnails-for-large-nas-videos/">Why a large NAS video shows an icon instead of a thumbnail</a></h3>
-                    <p>Check TorchPhoto’s video thumbnail size limit and distinguish a skipped preview from a video that will not open.</p>
-                </article>
-                <article class="guide-card">
-                    <p class="card-meta">2 min read</p>
-                    <h3><a href="fix-missing-iphone-photos-in-nas-backup/">Why some iPhone photos did not upload to your NAS</a></h3>
-                    <p>Check Photos access, the selected date range, media options and TorchPhoto Upload Logs before rerunning a partial backup.</p>
-                </article>
-            </div>
-        </section>
         </div>
-    </main>
-    <footer class="site-footer">
-        <div class="wrap footer-inner">
-            <a class="brand" href="../"><img src="../logo.png" alt="" width="30" height="30">TorchPhoto</a>
-            <nav aria-label="Footer">
-                <a href="../#support">Support</a>
-                <a href="../guide.html">User guide</a>
-                <a href="../privacy-policy.html">Privacy</a>
-            </nav>
+    </section>
+
+    <section id="live-photo" class="live-photo-section">
+        <div class="container live-photo-grid">
+            <div class="live-photo-copy">
+                <span class="live-photo-pill"><i class="fas fa-circle-play"></i> Live Photo</span>
+                <h2>Two backup files, shown like one Live Photo.</h2>
+                <p>TorchPhoto can treat one photo file and one video file as a single Live Photo style item, so backed up pairs feel more natural to browse.</p>
+                <p>Even though the original backup is stored as two separate files, the viewer presents them together like one Live Photo for a cleaner and more familiar viewing experience.</p>
+            </div>
+            <div class="live-photo-media">
+                <div class="live-photo-visual">
+                    <img class="live-photo-source" src="live1.jpg" alt="Separate photo and video backup files">
+                    <span class="live-photo-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                    <img class="live-photo-result" src="live2.jpg" alt="Displayed as a single Live Photo style item">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="wifi-gallery" class="wifi-gallery-section">
+        <div class="container wifi-gallery-grid">
+            <div class="wifi-gallery-copy">
+                <span class="wifi-gallery-pill"><i class="fas fa-wifi"></i> Wi-Fi Gallery</span>
+                <h2>Share your server gallery in a browser.</h2>
+                <p>With Wi-Fi Gallery Share, devices on the same Wi-Fi network can open your TorchPhoto gallery through a browser such as Safari or Chrome.</p>
+                <p>It loads thumbnails generated on your iOS device first, then naturally switches to the original image for clearer viewing.</p>
+            </div>
+            <div class="wifi-gallery-media">
+                <div class="wifi-gallery-visual">
+                    <img class="wifi-gallery-phone" src="WiFiGallery1.jpg" alt="TorchPhoto Wi-Fi Gallery on iPhone">
+                    <span class="wifi-gallery-signal" aria-hidden="true"><i class="fas fa-wifi"></i></span>
+                    <img class="wifi-gallery-browser" src="WiFiGallery2.jpg" alt="TorchPhoto Wi-Fi Gallery in a web browser">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="workflow">
+        <div class="container">
+            <span class="section-eyebrow">Simple Workflow</span>
+            <h2 class="section-title">From Server Setup to Gallery Browsing</h2>
+            <p class="section-subtitle">Register a server using FTP, SFTP, SMB, or WebDAV, generate thumbnails, and start exploring your media in a smoother gallery-style flow.</p>
+            <div class="workflow-steps">
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <span class="workflow-badge">Step 1</span>
+                    <h3>Add Your Server</h3>
+                    <p>Connect your server once and keep your existing folder structure ready for browsing.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <span class="workflow-badge">Step 2</span>
+                    <h3>Generate Thumbnails</h3>
+                    <p>Create lightweight thumbnails for folders so large photo and video collections feel faster to open.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <span class="workflow-badge">Step 3</span>
+                    <h3>Browse in the Viewer</h3>
+                    <p>Explore your media like a gallery with quick previews, smooth scrolling, and easier revisiting.</p>
+                </div>
+            </div>
+
+            <div class="privacy-inline">
+                <div class="privacy-inline-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <div class="privacy-inline-copy">
+                    <span class="section-eyebrow section-eyebrow-left">Privacy</span>
+                    <h3>Your media stays between your device and your server.</h3>
+                    <p>TorchPhoto does not send your photos, videos, or server credentials to PixelBrick servers. Media transfers occur directly between your iPhone or iPad and the server you configure. Thumbnails, favorites, captions, and cache data are stored locally on your device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="screenshots" class="screenshots screenshots-compact">
+        <div class="container">
+            <h2 class="section-title">Screenshots</h2>
+            <div class="screenshot-gallery">
+                <button class="screenshot-card" type="button" data-screenshot-index="0" aria-label="Open Server Library screenshot">
+                    <img src="flow1.jpg" alt="TorchPhoto server library with folders, tags, and search">
+                </button>
+                <button class="screenshot-card" type="button" data-screenshot-index="1" aria-label="Open Gallery Browsing screenshot">
+                    <img src="flow2.jpg" alt="TorchPhoto photo gallery in a server folder">
+                </button>
+                <button class="screenshot-card" type="button" data-screenshot-index="2" aria-label="Open Photos and Videos screenshot">
+                    <img src="flow3.jpg" alt="TorchPhoto gallery containing photos and playable videos">
+                </button>
+                <button class="screenshot-card" type="button" data-screenshot-index="3" aria-label="Open Flexible Uploads screenshot">
+                    <img src="flow4.jpg" alt="TorchPhoto upload destination and media options">
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pro" class="plan-comparison">
+        <div class="container">
+            <span class="section-eyebrow">Plans</span>
+            <h2 class="section-title">Free vs Pro</h2>
+            <p class="section-subtitle">See the key differences at a glance and choose the experience that fits your workflow.</p>
+            <div class="plan-matrix">
+                <div class="plan-matrix-head">
+                    <span>Feature</span>
+                    <span>FREE</span>
+                    <span>PRO</span>
+                </div>
+			
+                <div class="plan-row">
+                    <span class="plan-feature">Registered servers</span>
+                    <span class="plan-value limited">1 server</span>
+                    <span class="plan-value unlocked">Unlimited</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Shortcuts auto backup</span>
+                    <span class="plan-value limited">Not included</span>
+                    <span class="plan-value unlocked">Included</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Timeline Viewer</span>
+                    <span class="plan-value limited">Not included</span>
+                    <span class="plan-value unlocked">Included</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Thumbnail cache</span>
+                    <span class="plan-value limited">Up to 100MB</span>
+                    <span class="plan-value unlocked">Unlimited</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Server-level generation</span>
+                    <span class="plan-value limited">Not included</span>
+                    <span class="plan-value unlocked">Included</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Video thumbnail generation</span>
+                    <span class="plan-value limited">Under 50MB only</span>
+                    <span class="plan-value unlocked">Adjustable skip settings</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Server Live Photos</span>
+                    <span class="plan-value limited">Shown separately</span>
+                    <span class="plan-value unlocked">Paired photo &amp; video</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Server slideshow</span>
+                    <span class="plan-value limited">Not included</span>
+                    <span class="plan-value unlocked">Included</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Upload limit</span>
+                    <span class="plan-value limited">50 items at a time</span>
+                    <span class="plan-value unlocked">No item limit</span>
+                </div>
+                <div class="plan-row">
+                    <span class="plan-feature">Thumbnail backup &amp; restore</span>
+                    <span class="plan-value limited">Not included</span>
+                    <span class="plan-value unlocked">Included</span>
+                </div>
+            </div>
+            <a class="pro-details-cta" href="pro.html">
+                <span>
+                    <strong>Explore all PRO features</strong>
+                    <small>See the complete feature comparison and find the plan that fits your workflow.</small>
+                </span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer id="support">
+        <div class="container">
+            <div class="support-panel">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <span class="support-eyebrow"><i class="fas fa-life-ring" aria-hidden="true"></i> Support</span>
+                        <h2>Make every moment easier to find.</h2>
+                        <p>Browse the guides and answers, check what is new, or contact us directly whenever you need a hand with TorchPhoto.</p>
+                        <a class="support-email-card" href="mailto:teamtorchphoto@gmail.com">
+                            <span class="support-email-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                            <span class="support-email-copy">
+                                <strong>Contact support</strong>
+                                <small>teamtorchphoto@gmail.com</small>
+                            </span>
+                            <i class="fas fa-arrow-right support-email-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div class="footer-contact">
+                        <p class="footer-links-label">Explore support</p>
+                        <div class="footer-links">
+                            <a href="guide.html"><i class="fas fa-book-open" aria-hidden="true"></i> Guide</a>
+                            <a href="shortcuts.html"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i> Shortcuts</a>
+                            <a href="update.html"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i> Update</a>
+                            <a href="qa.html"><i class="fas fa-circle-question" aria-hidden="true"></i> Q&amp;A</a>
+                            <a href="privacy-policy.html"><i class="fas fa-lock" aria-hidden="true"></i> Privacy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>TorchPhoto · NAS &amp; Server Gallery</span>
+                    <span>&copy; 2026 PixelBrick. All rights reserved.</span>
+                </div>
+            </div>
         </div>
     </footer>
 
+    <div class="screenshot-modal" id="screenshotModal" aria-hidden="true">
+        <div class="screenshot-modal-backdrop" data-close-screenshot></div>
+        <div class="screenshot-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="screenshotModalTitle" aria-describedby="screenshotModalDescription">
+            <button class="screenshot-modal-close" type="button" data-close-screenshot aria-label="Close screenshot viewer">
+                <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+            <button class="screenshot-modal-nav screenshot-modal-prev" type="button" data-screenshot-prev aria-label="Previous screenshot">
+                <i class="fas fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="screenshot-modal-media">
+                <img id="screenshotModalImage" src="flow1.jpg" alt="">
+            </div>
+            <div class="screenshot-modal-copy">
+                <span class="screenshot-modal-count" id="screenshotModalCount">Screenshot 1 of 4</span>
+                <h3 id="screenshotModalTitle">Server Library</h3>
+                <p id="screenshotModalDescription">Keep multiple server folders organized with visual covers, searchable names, paths, tags, and quick upload access.</p>
+                <span class="screenshot-modal-hint"><i class="fas fa-arrow-left" aria-hidden="true"></i><i class="fas fa-arrow-right" aria-hidden="true"></i> Use arrow keys to explore</span>
+            </div>
+            <button class="screenshot-modal-nav screenshot-modal-next" type="button" data-screenshot-next aria-label="Next screenshot">
+                <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
 
-</body></html>
+    <div class="feature-modal" id="featureModal" aria-hidden="true">
+        <div class="feature-modal-backdrop" data-close-modal></div>
+        <div class="feature-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="featureModalTitle">
+            <button class="feature-modal-close" type="button" data-close-modal aria-label="Close">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <div class="feature-modal-loading" aria-hidden="true">
+                <div class="feature-modal-spinner"></div>
+            </div>
+            <div class="feature-modal-media">
+                <img id="featureModalImage" src="main.jpg" alt="Feature preview">
+            </div>
+            <div class="feature-modal-copy">
+                <span class="feature-modal-label">Feature</span>
+                <h3 id="featureModalTitle">Feature Title</h3>
+                <div id="featureModalDescription" class="feature-modal-description"><p>Feature description.</p></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const navLinkItems = document.querySelectorAll('.nav-links a');
+
+    if (navToggle && navLinks) {
+        const navIcon = navToggle.querySelector('i');
+
+        const closeMenu = () => {
+            navLinks.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Open menu');
+            if (navIcon) {
+                navIcon.classList.remove('fa-xmark');
+                navIcon.classList.add('fa-bars');
+            }
+        };
+
+        const openMenu = () => {
+            navLinks.classList.add('is-open');
+            navToggle.setAttribute('aria-expanded', 'true');
+            navToggle.setAttribute('aria-label', 'Close menu');
+            if (navIcon) {
+                navIcon.classList.remove('fa-bars');
+                navIcon.classList.add('fa-xmark');
+            }
+        };
+
+        navToggle.addEventListener('click', () => {
+            if (navLinks.classList.contains('is-open')) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        navLinkItems.forEach((link) => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!navToggle.contains(event.target) && !navLinks.contains(event.target)) {
+                closeMenu();
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                closeMenu();
+            }
+        });
+    }
+
+    const nav = document.querySelector('nav');
+
+    function updateNavShadow() {
+        if (!nav) return;
+        nav.classList.toggle('nav-scrolled', window.scrollY > 12);
+    }
+
+    updateNavShadow();
+    window.addEventListener('scroll', updateNavShadow, { passive: true });
+
+
+    const heroSlider = document.querySelector('.hero-image-slider');
+    const heroMockupBase = document.querySelector('.mockup-main');
+    const heroMockupOverlay = document.querySelector('.mockup-alt');
+    const heroMockupImages = ['main.jpg', 'main2.jpg', 'main3.jpg', 'main4.jpg', 'main5.jpg'];
+    const heroMockupInterval = 3000;
+    const heroMockupTransition = 1280;
+    let heroMockupIndex = 0;
+    let heroMockupBusy = false;
+
+    function showNextHeroMockup() {
+        if (!heroSlider || !heroMockupBase || !heroMockupOverlay || heroMockupBusy) return;
+
+        heroMockupBusy = true;
+        const nextIndex = (heroMockupIndex + 1) % heroMockupImages.length;
+        const nextSrc = heroMockupImages[nextIndex];
+
+        const revealOverlay = () => {
+            heroMockupOverlay.onload = null;
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    heroSlider.classList.add('is-transitioning');
+                    heroMockupOverlay.classList.add('is-visible');
+                });
+            });
+        };
+
+        heroMockupOverlay.classList.remove('is-visible');
+        heroMockupOverlay.onload = revealOverlay;
+        heroMockupOverlay.src = nextSrc;
+
+        if (heroMockupOverlay.complete) {
+            revealOverlay();
+        }
+
+        window.setTimeout(() => {
+            heroMockupBase.src = nextSrc;
+            heroMockupOverlay.classList.remove('is-visible');
+            heroSlider.classList.remove('is-transitioning');
+            heroMockupIndex = nextIndex;
+            heroMockupBusy = false;
+        }, heroMockupTransition);
+    }
+
+    if (heroSlider && heroMockupBase && heroMockupOverlay && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        heroMockupImages.forEach((src) => {
+            const preloadImage = new Image();
+            preloadImage.src = src;
+        });
+
+        window.setInterval(showNextHeroMockup, heroMockupInterval);
+    }
+
+    const revealTargets = document.querySelectorAll('.hero-text, .hero-image, .offline-section, .offline-media, .offline-copy, .live-photo-section, .live-photo-media, .live-photo-copy, .wifi-gallery-section, .wifi-gallery-media, .wifi-gallery-copy, .section-eyebrow, .section-title, .section-subtitle, .feature-card, .workflow, .workflow-step, .privacy-inline, .plan-card, .footer-info, .footer-contact');
+
+    revealTargets.forEach((element, index) => {
+        element.classList.add('scroll-reveal');
+        element.style.setProperty('--reveal-delay', `${Math.min(index % 6, 5) * 70}ms`);
+    });
+
+    if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: '0px 0px -8% 0px'
+        });
+
+        revealTargets.forEach((element) => revealObserver.observe(element));
+    } else {
+        revealTargets.forEach((element) => element.classList.add('is-visible'));
+    }
+
+
+    const screenshotData = [
+        {
+            image: 'flow1.jpg',
+            title: 'Server Library',
+            description: 'Keep multiple server folders organized with visual covers, searchable names, paths, tags, and quick upload access.',
+            alt: 'TorchPhoto server library with folders, tags, and search'
+        },
+        {
+            image: 'flow2.jpg',
+            title: 'Gallery Browsing',
+            description: 'Move between folders and browse a large collection as a clean, fast thumbnail grid.',
+            alt: 'TorchPhoto photo gallery in a server folder'
+        },
+        {
+            image: 'flow3.jpg',
+            title: 'Photos & Videos Together',
+            description: 'View photos and playable video thumbnails side by side in the same server gallery.',
+            alt: 'TorchPhoto gallery containing photos and playable videos'
+        },
+        {
+            image: 'flow4.jpg',
+            title: 'Flexible Uploads',
+            description: 'Choose a server and destination folder, then control how Live Photos, HEIC, Portrait, RAW, Burst, and screenshots are uploaded.',
+            alt: 'TorchPhoto upload destination and media options'
+        }
+    ];
+    const screenshotModal = document.getElementById('screenshotModal');
+    const screenshotModalImage = document.getElementById('screenshotModalImage');
+    const screenshotModalTitle = document.getElementById('screenshotModalTitle');
+    const screenshotModalDescription = document.getElementById('screenshotModalDescription');
+    const screenshotModalCount = document.getElementById('screenshotModalCount');
+    const screenshotModalClose = screenshotModal?.querySelector('.screenshot-modal-close');
+    const screenshotTriggers = document.querySelectorAll('[data-screenshot-index]');
+    let activeScreenshotIndex = 0;
+    let screenshotPreviousFocus = null;
+
+    function renderScreenshot(index) {
+        activeScreenshotIndex = (index + screenshotData.length) % screenshotData.length;
+        const item = screenshotData[activeScreenshotIndex];
+        screenshotModalImage.src = item.image;
+        screenshotModalImage.alt = item.alt;
+        screenshotModalTitle.textContent = item.title;
+        screenshotModalDescription.textContent = item.description;
+        screenshotModalCount.textContent = `Screenshot ${activeScreenshotIndex + 1} of ${screenshotData.length}`;
+    }
+
+    function openScreenshot(index, trigger) {
+        screenshotPreviousFocus = trigger;
+        renderScreenshot(index);
+        screenshotModal.classList.add('is-open');
+        screenshotModal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        window.setTimeout(() => screenshotModalClose?.focus(), 80);
+    }
+
+    function closeScreenshot() {
+        screenshotModal.classList.remove('is-open');
+        screenshotModal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        screenshotPreviousFocus?.focus();
+    }
+
+    screenshotTriggers.forEach((trigger) => {
+        trigger.addEventListener('click', () => openScreenshot(Number(trigger.dataset.screenshotIndex), trigger));
+    });
+
+    screenshotTriggers.forEach((card, index) => {
+        card.classList.add('screenshot-reveal');
+        card.style.setProperty('--screenshot-reveal-delay', `${index * 150}ms`);
+    });
+
+    const screenshotGallery = document.querySelector('.screenshots-compact .screenshot-gallery');
+
+    if ('IntersectionObserver' in window && screenshotGallery) {
+        const screenshotRevealObserver = new IntersectionObserver((entries) => {
+            if (!entries.some((entry) => entry.isIntersecting)) return;
+
+            screenshotTriggers.forEach((card, index) => {
+                card.classList.add('is-visible');
+                window.setTimeout(() => {
+                    card.style.setProperty('--screenshot-reveal-delay', '0ms');
+                }, 900 + (index * 150));
+            });
+            screenshotRevealObserver.disconnect();
+        }, {
+            threshold: 0.18,
+            rootMargin: '0px 0px -6% 0px'
+        });
+
+        screenshotRevealObserver.observe(screenshotGallery);
+    } else {
+        screenshotTriggers.forEach((card) => card.classList.add('is-visible'));
+    }
+
+    screenshotModal?.querySelectorAll('[data-close-screenshot]').forEach((target) => {
+        target.addEventListener('click', closeScreenshot);
+    });
+    screenshotModal?.querySelector('[data-screenshot-prev]')?.addEventListener('click', () => renderScreenshot(activeScreenshotIndex - 1));
+    screenshotModal?.querySelector('[data-screenshot-next]')?.addEventListener('click', () => renderScreenshot(activeScreenshotIndex + 1));
+
+    document.addEventListener('keydown', (event) => {
+        if (!screenshotModal?.classList.contains('is-open')) return;
+
+        if (event.key === 'Escape') closeScreenshot();
+        if (event.key === 'ArrowLeft') renderScreenshot(activeScreenshotIndex - 1);
+        if (event.key === 'ArrowRight') renderScreenshot(activeScreenshotIndex + 1);
+
+        if (event.key === 'Tab') {
+            const focusableItems = Array.from(screenshotModal.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])'));
+            const firstItem = focusableItems[0];
+            const lastItem = focusableItems[focusableItems.length - 1];
+            if (event.shiftKey && document.activeElement === firstItem) {
+                event.preventDefault();
+                lastItem.focus();
+            } else if (!event.shiftKey && document.activeElement === lastItem) {
+                event.preventDefault();
+                firstItem.focus();
+            }
+        }
+    });
+
+    const planRows = document.querySelectorAll('.plan-matrix .plan-row');
+
+    planRows.forEach((row, index) => {
+        row.classList.add('plan-bang');
+        row.style.setProperty('--bang-delay', `${index * 135}ms`);
+    });
+
+    if ('IntersectionObserver' in window) {
+        const planBangObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    planRows.forEach((row) => row.classList.add('is-bang-visible'));
+                    planBangObserver.disconnect();
+                }
+            });
+        }, {
+            threshold: 0.28
+        });
+
+        const planMatrix = document.querySelector('.plan-matrix');
+        if (planMatrix) planBangObserver.observe(planMatrix);
+    } else {
+        planRows.forEach((row) => row.classList.add('is-bang-visible'));
+    }
+
+    const featureModal = document.getElementById('featureModal');
+    const featureModalTitle = document.getElementById('featureModalTitle');
+    const featureModalDescription = document.getElementById('featureModalDescription');
+    const featureModalImage = document.getElementById('featureModalImage');
+    const featureTriggers = document.querySelectorAll('.feature-trigger');
+    const modalCloseTargets = document.querySelectorAll('[data-close-modal]');
+    const featureModalClose = featureModal ? featureModal.querySelector('.feature-modal-close') : null;
+
+    let featureModalRequestId = 0;
+    let featureModalTimer = null;
+    let featureModalPreviousFocus = null;
+
+    function openFeatureModal(title, description, image) {
+        const requestId = ++featureModalRequestId;
+        const startedAt = Date.now();
+        clearTimeout(featureModalTimer);
+        featureModalPreviousFocus = document.activeElement;
+
+        featureModal.classList.add('is-open', 'is-loading');
+        featureModal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+
+        featureModalTitle.textContent = title;
+        const descriptionParagraphs = description
+            .split('||')
+            .map((paragraph) => paragraph.trim())
+            .filter(Boolean)
+            .map((paragraph) => {
+                const element = document.createElement('p');
+                element.textContent = paragraph;
+                return element;
+            });
+        featureModalDescription.replaceChildren(...descriptionParagraphs);
+        featureModalImage.alt = title;
+
+        const finish = () => {
+            if (requestId !== featureModalRequestId) return;
+            const delay = Math.max(0, 160 - (Date.now() - startedAt));
+            clearTimeout(featureModalTimer);
+            featureModalTimer = setTimeout(() => {
+                if (requestId === featureModalRequestId) {
+                    featureModal.classList.remove('is-loading');
+                }
+            }, delay);
+        };
+
+        featureModalImage.onload = finish;
+        featureModalImage.onerror = finish;
+        featureModalImage.src = image;
+
+        if (featureModalImage.complete && featureModalImage.naturalWidth > 0) {
+            finish();
+        } else {
+            featureModalTimer = setTimeout(finish, 700);
+        }
+
+        window.setTimeout(() => featureModalClose?.focus(), 80);
+    }
+
+    function closeFeatureModal() {
+        featureModalRequestId++;
+        clearTimeout(featureModalTimer);
+        featureModal.classList.remove('is-open', 'is-loading');
+        featureModal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        featureModalImage.onload = null;
+        featureModalImage.onerror = null;
+        featureModalPreviousFocus?.focus();
+    }
+
+    featureTriggers.forEach((button) => {
+        button.addEventListener('click', () => {
+            openFeatureModal(
+                button.dataset.title,
+                button.dataset.description,
+                button.dataset.image
+            );
+        });
+    });
+
+    modalCloseTargets.forEach((target) => {
+        target.addEventListener('click', closeFeatureModal);
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && featureModal.classList.contains('is-open')) {
+            closeFeatureModal();
+        }
+
+        if (event.key === 'Tab' && featureModal.classList.contains('is-open')) {
+            const focusableItems = Array.from(featureModal.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])'));
+            if (!focusableItems.length) return;
+            const firstItem = focusableItems[0];
+            const lastItem = focusableItems[focusableItems.length - 1];
+
+            if (event.shiftKey && document.activeElement === firstItem) {
+                event.preventDefault();
+                lastItem.focus();
+            } else if (!event.shiftKey && document.activeElement === lastItem) {
+                event.preventDefault();
+                firstItem.focus();
+            }
+        }
+    });
+</script>
+</body>
+</html>
