@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>なぜ一部のiPhone写真がNASにアップロードされなかったのか | TorchPhoto</title>
+    <meta name="description" content="写真のアクセス、選択した日付範囲、メディアオプション、TorchPhoto アップロードログ をチェックして、部分的なバックアップをリリースします。">
+    <link rel="canonical" href="https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="なぜ一部のiPhone写真がNASにアップロードされなかったのか | TorchPhoto">
+    <meta property="og:description" content="写真のアクセス、選択した日付範囲、メディアオプション、TorchPhoto アップロードログ をチェックして、部分的なバックアップをリリースします。">
+    <meta property="og:url" content="https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "なぜ一部のiPhone写真がNASにアップロードされなかったのか",
+      "description": "写真のアクセス、選択した日付範囲、メディアオプション、TorchPhoto アップロードログ をチェックして、部分的なバックアップをリリースします。",
+      "url": "https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/"
+      },
+      "inLanguage": "ja",
+      "articleSection": "トラブル解決",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム >",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://torchphoto.com/blog/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "なぜ一部のiPhone写真がNASにアップロードされなかったのか",
+          "item": "https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/fix-missing-iphone-photos-in-nas-backup/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/fix-missing-iphone-photos-in-nas-backup/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">コンテンツへのスキー</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主な航海">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特徴</a></li>
+                <li><a href="../../../#screenshots">スクリーンショット</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">サポート</a></li>
+                <li><a href="../" aria-current="location">ブログ</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Storeからダウンロード">ダウンロード</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="言語: 日本語"><span class="blog-current-language">日本語</span></summary><div class="blog-language-menu"><a href="../../fix-missing-iphone-photos-in-nas-backup/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/fix-missing-iphone-photos-in-nas-backup/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/fix-missing-iphone-photos-in-nas-backup/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/fix-missing-iphone-photos-in-nas-backup/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/fix-missing-iphone-photos-in-nas-backup/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/fix-missing-iphone-photos-in-nas-backup/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/fix-missing-iphone-photos-in-nas-backup/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/fix-missing-iphone-photos-in-nas-backup/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/fix-missing-iphone-photos-in-nas-backup/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/fix-missing-iphone-photos-in-nas-backup/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/fix-missing-iphone-photos-in-nas-backup/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/fix-missing-iphone-photos-in-nas-backup/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/fix-missing-iphone-photos-in-nas-backup/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/fix-missing-iphone-photos-in-nas-backup/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/fix-missing-iphone-photos-in-nas-backup/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="./" hreflang="ja" lang="ja" dir="auto" aria-current="page">日本語</a><a href="../../ko/fix-missing-iphone-photos-in-nas-backup/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/fix-missing-iphone-photos-in-nas-backup/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/fix-missing-iphone-photos-in-nas-backup/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/fix-missing-iphone-photos-in-nas-backup/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/fix-missing-iphone-photos-in-nas-backup/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/fix-missing-iphone-photos-in-nas-backup/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/fix-missing-iphone-photos-in-nas-backup/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/fix-missing-iphone-photos-in-nas-backup/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/fix-missing-iphone-photos-in-nas-backup/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/fix-missing-iphone-photos-in-nas-backup/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/fix-missing-iphone-photos-in-nas-backup/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/fix-missing-iphone-photos-in-nas-backup/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/fix-missing-iphone-photos-in-nas-backup/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/fix-missing-iphone-photos-in-nas-backup/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/fix-missing-iphone-photos-in-nas-backup/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/fix-missing-iphone-photos-in-nas-backup/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="メニューを開く" data-open-label="メニューを開く" data-close-label="メニューを閉じる"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="ブレイク">
+                        <ol>
+                            <li><a href="../../../">ホーム &gt;</a></li>
+                            <li><a href="../">ブログ</a></li>
+                            <li><a href="../#troubleshooting">問題解決</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>なぜ一部のiPhone写真がNASにアップロードされなかったのか</h1>
+                    <p class="article-lead">バッチを送る前に、TorchPhotoがどの写真を見ることができるかをチェックします. iOS はアプリに選択した写真のセットへのアクセスを提供することができます. 日付範囲、アップロードオプションまたはスカップされた複製も、予想されるファイルが目的地に表示されない理由を説明することができます。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目次</h2>
+                        <ul>
+                        <li><a href="#pick-one-missing-item-and-one-that-arrived">欠けている物件と到着した物件を1つ選びました。</a></li>
+                        <li><a href="#check-access-dates-and-saved-upload-options">アクセス、日付、保存されたアップロードオプションをチェック</a></li>
+                        <li><a href="#review-the-log-and-retry-only-the-affected-items">ログをチェックし、影響を受けた項目のみをリリースします。</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="pick-one-missing-item-and-one-that-arrived">欠けている物件と到着した物件を1つ選びました。</h2>
+                <p>写真の両方を見つけ、その日付やメディアタイプを記録します. TorchPhoto が欠けている写真を見ることができ、あなたが検査している目的地がアップロードに合致するかどうかを確認してください. デバイスフォルダーが1つしか影響を受けていない場合は、すべてのアーカイブをリリースする代わりにそこからスタートします。</p>
+                <h2 id="check-access-dates-and-saved-upload-options">アクセス、日付、保存されたアップロードオプションをチェック</h2>
+                <ul><li>写真アクセス:日付ベースのアクションは許可されたライブラリを読みます. 限定アクセスが与えられた場合は、行方不明のアイテムがTorchPhotoと共有したセットにありますか? を確認してください。</li><li>日付範囲: あなたが選択した日付を確認します. 今日の設定の短縮は、自動的に失われた日を回復しません. 特定の前の日付のために日付によってアップロードすることを使用します。</li><li>メディアオプション:保存されたアップロード設定をチェックします. Live Photo の欠けているファイルが MOV の同伴者である場合は、 Live Photo Video をアップロードすることを確認します。</li></ul>
+                <h2 id="review-the-log-and-retry-only-the-affected-items">ログをチェックし、影響を受けた項目のみをリリースします。</h2>
+                <p>スキーや失敗のためのアップロードログをチェックします. スキーされた複製はすでに目的地に存在する可能性があります. 開いて、リリースを決定する前にファイルを比較します. マニュアルアップロードが停止した場合、Wi-Fi モードのみがアクティブだったとき、再接続してアップロードページに延期の実行があるかどうかを確認します。</p>
+                <p>欠けている画像を再びアップロードして、関連する変更を行った後、NASからオリジナルを開きます。成功したサンプルは、残りのデータに適切な日程範囲または手動選択を選択することを容易にします。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">ドキュメンタリー</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#upload-backup">トークフォトアップロードガイド</a></li>
+                    <li><a href="../../../shortcuts.html#shortcut-upload-history">トークフォト ショートカットアップロードログガイド</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">関連ガイド</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">iPhone の写真を NAS にバックアップする方法</a></h3>
+                    <p>iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../automate-iphone-nas-backups-with-shortcuts/">自動 iPhone 写真のバックアップを短縮で NAS に</a></h3>
+                    <p>TorchPhoto PRO の日付ベースのバックアップを iOS ショートカットに設定し、目的地を確認し、ログをアップロードし、失われた日を復元します。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">Live Photos を NAS にバックアップして復元する方法</a></h3>
+                    <p>あなたのNASで静かな画像とMOVを組み合わせて、TorchPhoto PROでそれらをカップルし、Apple Photosでリセットされたライブ写真を確認します。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">すべてのガイドを閲覧</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="足">
+                <a href="../../../#support">サポート</a>
+                <a href="../../../guide.html">ユーザーガイド</a>
+                <a href="../../../privacy-policy.html">プライバシー</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ur" dir="rtl"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>کیوں ایک بڑا NAS ویڈیو ایک چھوٹا سا ٹکڑا کے بجائے ایک آیکون دکھاتا ہے | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto کے ویڈیو ٹینک سائز کی حد چیک کریں اور ایک ویڈیو سے ایک ہٹکاپڈ پریویو کو الگ کریں جو کھولنے کے لئے نہیں ہے.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ur_PK">
+    <meta property="og:title" content="کیوں ایک بڑا NAS ویڈیو ایک چھوٹا سا ٹکڑا کے بجائے ایک آیکون دکھاتا ہے | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto کے ویڈیو ٹینک سائز کی حد چیک کریں اور ایک ویڈیو سے ایک ہٹکاپڈ پریویو کو الگ کریں جو کھولنے کے لئے نہیں ہے.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "کیوں ایک بڑا NAS ویڈیو ایک چھوٹا سا ٹکڑا کے بجائے ایک آیکون دکھاتا ہے",
+      "description": "TorchPhoto کے ویڈیو ٹینک سائز کی حد چیک کریں اور ایک ویڈیو سے ایک ہٹکاپڈ پریویو کو الگ کریں جو کھولنے کے لئے نہیں ہے.",
+      "url": "https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/"
+      },
+      "inLanguage": "ur",
+      "articleSection": "مشکل حل",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "گھر",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "بلاگ",
+          "item": "https://torchphoto.com/blog/ur/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "کیوں ایک بڑا NAS ویڈیو ایک چھوٹا سا ٹکڑا کے بجائے ایک آیکون دکھاتا ہے",
+          "item": "https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">کھیلیں Content</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="بنیادی ناوبری">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">خصوصیات</a></li>
+                <li><a href="../../../#screenshots">اسکرین کی تصاویر</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">مدد کے</a></li>
+                <li><a href="../" aria-current="location">بلاگ</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store سے ڈاؤن لوڈ کریں">ڈاؤن لوڈ</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="زبانیں: اردو"><span class="blog-current-language">اردو</span></summary><div class="blog-language-menu"><a href="../../generate-thumbnails-for-large-nas-videos/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/generate-thumbnails-for-large-nas-videos/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/generate-thumbnails-for-large-nas-videos/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/generate-thumbnails-for-large-nas-videos/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/generate-thumbnails-for-large-nas-videos/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/generate-thumbnails-for-large-nas-videos/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/generate-thumbnails-for-large-nas-videos/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/generate-thumbnails-for-large-nas-videos/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/generate-thumbnails-for-large-nas-videos/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/generate-thumbnails-for-large-nas-videos/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/generate-thumbnails-for-large-nas-videos/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/generate-thumbnails-for-large-nas-videos/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/generate-thumbnails-for-large-nas-videos/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/generate-thumbnails-for-large-nas-videos/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/generate-thumbnails-for-large-nas-videos/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/generate-thumbnails-for-large-nas-videos/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/generate-thumbnails-for-large-nas-videos/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/generate-thumbnails-for-large-nas-videos/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/generate-thumbnails-for-large-nas-videos/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/generate-thumbnails-for-large-nas-videos/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/generate-thumbnails-for-large-nas-videos/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/generate-thumbnails-for-large-nas-videos/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/generate-thumbnails-for-large-nas-videos/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/generate-thumbnails-for-large-nas-videos/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/generate-thumbnails-for-large-nas-videos/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/generate-thumbnails-for-large-nas-videos/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/generate-thumbnails-for-large-nas-videos/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/generate-thumbnails-for-large-nas-videos/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="./" hreflang="ur" lang="ur" dir="auto" aria-current="page">اردو</a><a href="../../vi/generate-thumbnails-for-large-nas-videos/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="کھلے منی" data-open-label="کھلے منی" data-close-label="قریب مینو"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="بائیڈکروم">
+                        <ol>
+                            <li><a href="../../../">گھر</a></li>
+                            <li><a href="../">بلاگ</a></li>
+                            <li><a href="../#troubleshooting">ایک مسئلہ حل کریں</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>کیوں ایک بڑا NAS ویڈیو ایک چھوٹا سا ٹکڑا کے بجائے ایک آیکون دکھاتا ہے</h1>
+                    <p class="article-lead">ایک عام ویڈیو آئکن کا مطلب یہ ہے کہ TorchPhoto ایک بڑے فائل کے لئے خود کار ٹائملی کی پیداوار کو چھوڑ دیا گیا ہے۔ اصل کو چیک کرنے کے لئے کھولیں، پھر ویڈیو ٹائملی کی حد کو الگ کر دیں۔ ویڈیو صحیح طریقے سے ادا کر سکتی ہے یہاں تک کہ جب اس کے گیلری ٹیلی کے لئے کوئی فریم نہیں چھپایا گیا تھا۔</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">اس صفحے پر</h2>
+                        <ul>
+                        <li><a href="#start-with-one-small-video-and-one-large-video">ایک چھوٹا سا ویڈیو اور ایک بڑا ویڈیو کے ساتھ شروع کریں</a></li>
+                        <li><a href="#check-the-size-setting-and-retry-a-small-group">سائز کی ترتیب چیک کریں اور ایک چھوٹا سا گروپ واپس لیں</a></li>
+                        <li><a href="#recheck-with-the-nas-offline-if-that-is-your-goal">اگر یہ آپ کے مقصد ہے تو NAS کے ساتھ ریک کریں</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="start-with-one-small-video-and-one-large-video">ایک چھوٹا سا ویڈیو اور ایک بڑا ویڈیو کے ساتھ شروع کریں</h2>
+                <p>ایک ہی NAS فائل سے دونوں کلپوں کو قابل اعتماد وائی فائی پر کھولیں. اگر وہ دونوں کھیلتے ہیں تو، اس فائل کے لئے تھوڑا سا پیدا کریں اور نتائج کی موازنہ کریں. چھوٹے کلپ کے لئے ایک پیش نظارہ اور ایک ایک نقطہ کے لئے ایک آیکون آپ کو تھوڑا سا محدودیتوں کے بجائے فائل اجازت یا ایک ناکام سرور کنکشن کی طرف جاتا ہے.</p>
+                <h2 id="check-the-size-setting-and-retry-a-small-group">سائز کی ترتیب چیک کریں اور ایک چھوٹا سا گروپ واپس لیں</h2>
+                <p>مفت منصوبہ خود کار ویڈیو ٹیمبنیل کی پیداوار کے لئے 50 MB سائز کی حد کا استعمال کرتا ہے. PRO اس مقررہ مفت حد کو ہٹا دیتا ہے اور آپ کو ایک چاہتے ہیں تو سائز کی حد کا انتخاب کرنے کی اجازت دیتا ہے. ایک کاسپڈ بڑا ویڈیو ایک آیکون کے ساتھ عملدرآمد کے طور پر نشان کیا جا سکتا ہے لہذا اپلی کیشن صرف ایک پیش نظارہ کے لئے اسے بار بار نہیں پکڑتا.</p>
+                <p>مندرجہ ذیل ویڈیو ٹائم کے اختیارات پر نظر ڈالیں، پھر ایک نمائندہ کلپ کے لئے ایک ٹائم پیدا کرنے کی کوشش کریں۔ کچھ ویڈیوز کو جزوی پڑھنے کا استعمال کرتے ہوئے نمونہ بنایا جا سکتا ہے۔ دوسرے کلپوں کو ایک بڑا منتقلی کی ضرورت ہوسکتی ہے۔ ایک مستحکم لنک کا استعمال کریں اور پورے فولڈر کو تیار کرنے سے پہلے ایک خاص طور پر بڑی فائل کی کوشش کریں۔</p>
+                <h2 id="recheck-with-the-nas-offline-if-that-is-your-goal">اگر یہ آپ کے مقصد ہے تو NAS کے ساتھ ریک کریں</h2>
+                <p>انٹرویو کے بعد انٹرویو تیار ہو گیا ہے اور تیار کردہ فولڈر کھولیں. ایک محفوظ فریم ویڈیو کو شناخت کرنے میں مدد ملتی ہے جبکہ NAS غیر قابل رسائی ہے. اگر آپ سرور کے بغیر ریلیو کی ضرورت ہے تو اصل ویڈیو کو الگ کر دیں.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">دستاویزات</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#generate-thumbnails">TorchPhoto تھوڑا سا نسل گائیڈ</a></li>
+                    <li><a href="../../../pro.html#feature-07">TorchPhoto PRO ویڈیو ٹینکنگ کی حد</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">متعلقہ گائیڈز</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone پر NAS کی تصویروں کے تھمب نیل نظر نہیں آ رہے؟ یہ چیزیں چیک کریں</a></h3>
+                    <p>TorchPhoto میں خالی، گم یا غلط پیش نظروں کو درست کریں۔ اصل، تھوڑا سا پیداوار، غیر ملکی کیش اور راستے میں تبدیلیوں کو ایک مشہور فولڈر میں چیک کریں۔</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">iPhone پر NAS کی تصاویر آف لائن کیسے دیکھیں</a></h3>
+                    <p>تیار کریں TorchPhoto تھیمنائل جب آپ کے NAS آن لائن ہے، پھر بند کرنے کے بعد محفوظ پیش نظارہ براؤز کریں.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../prevent-mobile-data-downloads-nas-iphone/">موبائل ڈیٹا استعمال کو کم کریں جب آپ آئی فون پر NAS تصاویر کا جائزہ لیتے ہیں</a></h3>
+                    <p>TorchPhoto کے خود کار لوڈ اصل اور موبائل ڈیٹا کی اجازت کے ترتیبات کا استعمال کریں تاکہ آپ کو خود کار اصل ڈاؤن لوڈ کرنے سے بچنے کے لئے.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">تمام گائیڈز کا جائزہ لیں</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="پاؤں">
+                <a href="../../../#support">مدد کے</a>
+                <a href="../../../guide.html">صارف کا گائیڈ</a>
+                <a href="../../../privacy-policy.html">پرائیویسی</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

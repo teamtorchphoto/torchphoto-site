@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>TorchPhoto를 NAS에 HTTPS WebDAV로 연결하기 | TorchPhoto</title>
+    <meta name="description" content="WebDAV 끝점을 찾고, iPhone에서 연결하고, 인증서, 로그인 및 폴더 경로 오류를 구별합니다.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="TorchPhoto를 NAS에 HTTPS WebDAV로 연결하기 | TorchPhoto">
+    <meta property="og:description" content="WebDAV 끝점을 찾고, iPhone에서 연결하고, 인증서, 로그인 및 폴더 경로 오류를 구별합니다.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "TorchPhoto를 NAS에 HTTPS WebDAV로 연결하기",
+      "description": "WebDAV 끝점을 찾고, iPhone에서 연결하고, 인증서, 로그인 및 폴더 경로 오류를 구별합니다.",
+      "url": "https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/"
+      },
+      "inLanguage": "ko",
+      "articleSection": "연결",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://torchphoto.com/blog/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TorchPhoto를 NAS에 HTTPS WebDAV로 연결하기",
+          "item": "https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/connect-iphone-to-webdav-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/connect-iphone-to-webdav-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="주 메뉴">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">기능</a></li>
+                <li><a href="../../../#screenshots">스크린샷</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">지원</a></li>
+                <li><a href="../" aria-current="location">블로그</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store에서 다운로드">다운로드</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="언어 선택: 한국어"><span class="blog-current-language">한국어</span></summary><div class="blog-language-menu"><a href="../../connect-iphone-to-webdav-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/connect-iphone-to-webdav-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/connect-iphone-to-webdav-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/connect-iphone-to-webdav-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/connect-iphone-to-webdav-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/connect-iphone-to-webdav-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/connect-iphone-to-webdav-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/connect-iphone-to-webdav-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/connect-iphone-to-webdav-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/connect-iphone-to-webdav-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/connect-iphone-to-webdav-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/connect-iphone-to-webdav-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/connect-iphone-to-webdav-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/connect-iphone-to-webdav-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/connect-iphone-to-webdav-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/connect-iphone-to-webdav-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="./" hreflang="ko" lang="ko" dir="auto" aria-current="page">한국어</a><a href="../../ms/connect-iphone-to-webdav-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/connect-iphone-to-webdav-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/connect-iphone-to-webdav-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/connect-iphone-to-webdav-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/connect-iphone-to-webdav-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/connect-iphone-to-webdav-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/connect-iphone-to-webdav-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/connect-iphone-to-webdav-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/connect-iphone-to-webdav-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/connect-iphone-to-webdav-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/connect-iphone-to-webdav-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/connect-iphone-to-webdav-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/connect-iphone-to-webdav-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/connect-iphone-to-webdav-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/connect-iphone-to-webdav-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="메뉴 열기" data-open-label="메뉴 열기" data-close-label="메뉴 닫기"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="현재 위치">
+                        <ol>
+                            <li><a href="../../../">홈</a></li>
+                            <li><a href="../">블로그</a></li>
+                            <li><a href="../#connections">NAS 연결하기</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>TorchPhoto를 NAS에 HTTPS WebDAV로 연결하기</h1>
+                    <p class="article-lead">사용 하 여 HTTPS WebDAV 끝점 NAS 관리자가 제공 합니다. TorchPhoto에서, WebDAV 및 HTTPS를 선택 하 고 호스트, 포트, 계정 및 시작 폴더를 확인 하 여 그 끝점에 대 한. NAS 다이어트 URL 및 WebDAV 파일 서비스 URL 같은 보일 수 있습니다.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <ul>
+                        <li><a href="#get-the-webdav-address-from-the-server">서버에서 WebDAV 주소를 얻으십시오.</a></li>
+                        <li><a href="#test-the-path-with-one-original">원본으로 경로를 테스트하십시오.</a></li>
+                        <li><a href="#use-the-error-to-narrow-the-search">오류를 사용하여 검색을 좁히는 방법</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="get-the-webdav-address-from-the-server">서버에서 WebDAV 주소를 얻으십시오.</h2>
+                <p>NAS 파일 서비스 설정에서 최종 포인트를 복사합니다. 최종 포인트가 https://storage.example.com:8443/dav/photos/, 호스트는 storage.example.com, 포트는 8443이며 경로는 /dav/photos/. 예제 값은 위치 주인입니다.</p>
+                <p>HTTPS 인증서가 덮인 호스팅 이름을 사용합니다.개인 IP 주소가 같은 상자에 도달 할 수 있으며 여전히 인증서 확인이 실패합니다.NAS를 관리하는 경우 테스트 업로드 전에 인증서 또는 최종 포인트를 수정하십시오.</p>
+                <h2 id="test-the-path-with-one-original">원본으로 경로를 테스트하십시오.</h2>
+                <ol><li>TorchPhoto에서 WebDAV를 선택하고 HTTPS를 선택하고 호스트, 포트 및 출발 경로를 입력합니다.</li><li>목표 폴더를 읽을 수 있는 권한이 있는 계정으로 로그인합니다.</li><li>연결을 테스트하고, 예상 폴더를 열고, 당신이 인식하는 원본 하나를 업로드합니다.</li><li>이것이 백업 목적지 인 경우, 작게 작성 가능한 테스트 하위 파일에 하나의 작은 파일을 업로드하고 NAS에서 복사본을 열어보세요.</li></ol>
+                <h2 id="use-the-error-to-narrow-the-search">오류를 사용하여 검색을 좁히는 방법</h2>
+                <p>시간출은 네트워크, 호스트 또는 포트에 먼저 지정됩니다.증명서 오류는 호스트 이름 또는 인증서를 지정합니다.서비스가 계정을 받아들이지만 반환된 폴더가 비어있는 경우, 최종 포인트 경로를 확인하고 하위 포드에 액세스하십시오.웹 로그인 페이지에 도착하면 파일 서비스 최종 포인트를 관리자에게 요청하십시오.</p>
+                <p>귀하의 NAS가 홈 네트워크를 위해 고안된 경우 경로를 개인적으로 유지합니다.HTTPS는 운송을 보호하고 계정이 읽거나 변경할 수있는 폴더에 영향을 미치지 않습니다.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">참고 문서</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#add-a-server">TorchPhoto 서버 설정</a></li>
+                    <li><a href="https://www.rfc-editor.org/rfc/rfc4918">IETF WebDAV 사양</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">관련 가이드</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?</a></h3>
+                    <p>NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결할 수 없을 때 확인할 것</a></h3>
+                    <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">iPhone 사진을 NAS에 백업하는 방법</a></h3>
+                    <p>iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">모든 가이드 보기</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="하단 메뉴">
+                <a href="../../../#support">지원</a>
+                <a href="../../../guide.html">사용자 가이드</a>
+                <a href="../../../privacy-policy.html">개인정보 보호</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

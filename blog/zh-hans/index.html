@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone 和 NAS 照片指南 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto 提供非线浏览 NAS 照片的指南,创建小组,将 iPhone 连接到 NAS 并备份 Live Photos。">
+    <link rel="canonical" href="https://torchphoto.com/blog/zh-hans/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="iPhone 和 NAS 照片指南 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto 提供非线浏览 NAS 照片的指南,创建小组,将 iPhone 连接到 NAS 并备份 Live Photos。">
+    <meta property="og:url" content="https://torchphoto.com/blog/zh-hans/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="stylesheet" href="../blog.css">
+    <script src="../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "url": "https://torchphoto.com/blog/zh-hans/",
+      "name": "博客TorchPhoto",
+      "description": "TorchPhoto 提供非线浏览 NAS 照片的指南,创建小组,将 iPhone 连接到 NAS 并备份 Live Photos。",
+      "inLanguage": "zh-Hans",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://torchphoto.com/blog/zh-hans/back-up-iphone-photos-to-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://torchphoto.com/blog/zh-hans/back-up-live-photos-to-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://torchphoto.com/blog/zh-hans/automate-iphone-nas-backups-with-shortcuts/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://torchphoto.com/blog/zh-hans/icloud-photos-nas-backup/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://torchphoto.com/blog/zh-hans/connect-iphone-to-synology-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://torchphoto.com/blog/zh-hans/connect-iphone-to-qnap-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://torchphoto.com/blog/zh-hans/smb-sftp-webdav-ftp-ftps-nas-photos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://torchphoto.com/blog/zh-hans/access-nas-photos-away-from-home-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://torchphoto.com/blog/zh-hans/fix-iphone-nas-connection-problems/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "url": "https://torchphoto.com/blog/zh-hans/browse-nas-photos-offline-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "url": "https://torchphoto.com/blog/zh-hans/nas-photo-timeline-viewer-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "url": "https://torchphoto.com/blog/zh-hans/organize-nas-photo-folders/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "url": "https://torchphoto.com/blog/zh-hans/fix-wrong-photo-dates-on-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "url": "https://torchphoto.com/blog/zh-hans/fix-missing-nas-photo-thumbnails-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "url": "https://torchphoto.com/blog/zh-hans/connect-iphone-to-webdav-nas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "url": "https://torchphoto.com/blog/zh-hans/connect-iphone-to-sftp-nas-with-private-key/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "url": "https://torchphoto.com/blog/zh-hans/share-nas-photos-wifi-gallery-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "url": "https://torchphoto.com/blog/zh-hans/move-torchphoto-thumbnail-cache-to-new-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "url": "https://torchphoto.com/blog/zh-hans/use-nas-photo-widget-on-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "url": "https://torchphoto.com/blog/zh-hans/prevent-mobile-data-downloads-nas-iphone/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "url": "https://torchphoto.com/blog/zh-hans/share-nas-photo-thumbnail-zip/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "url": "https://torchphoto.com/blog/zh-hans/generate-thumbnails-for-large-nas-videos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "url": "https://torchphoto.com/blog/zh-hans/fix-missing-iphone-photos-in-nas-backup/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "url": "https://torchphoto.com/blog/zh-hans/share-torchphoto-server-settings-with-qr/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "家",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "博客",
+          "item": "https://torchphoto.com/blog/zh-hans/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/"></head>
+<body class="blog-page">
+    <a class="skip-link" href="#main-content">滑到内容</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主要航行">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../#features">特性</a></li>
+                <li><a href="../../#screenshots">屏幕截图</a></li>
+                <li><a href="../../#pro">PRO</a></li>
+                <li><a href="../../#support">支持</a></li>
+                <li><a href="./" aria-current="page">博客</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="下载在App Store">下载</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="语言: 简体中文"><span class="blog-current-language">简体中文</span></summary><div class="blog-language-menu"><a href="../" hreflang="en" lang="en" dir="auto">English</a><a href="../ar/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../bn/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../cs/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../da/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../de/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../el/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../es-419/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../fi/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../fr/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../he/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../hi/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../hu/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../id/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../it/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../ja/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../ko/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../ms/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../nb/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../nl/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../pl/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../ro/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../ru/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../sv/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../th/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../tr/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../uk/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../ur/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../vi/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="./" hreflang="zh-Hans" lang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="打开菜单" data-open-label="打开菜单" data-close-label="关闭菜单"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <div class="wrap">
+            <section class="blog-hero" aria-labelledby="blog-title">
+                <div class="hero-copy">
+                    <p class="eyebrow">博客TorchPhoto</p>
+                    <h1 id="blog-title">iPhone 和 NAS 照片指南</h1>
+                    <p>趁 NAS 在线时在 TorchPhoto 中生成缩略图。</p>
+                    <a class="hero-link" href="browse-nas-photos-offline-iphone/">离线浏览 NAS 照片</a>
+                </div>
+                <div class="hero-art">
+                    <img class="hero-folders" src="../assets/photo-folders.webp" width="540" height="1174" alt="">
+                    <img class="hero-timeline" src="../assets/timeline.webp" width="540" height="1174" alt="">
+                </div>
+            </section>
+            <nav class="topic-nav" aria-label="指南主题">
+                <a href="#backup">恢复和恢复</a>
+                <a href="#connections">连接你的NAS</a>
+                <a href="#browsing">浏览您的图书馆</a>
+                <a href="#troubleshooting">解决一个问题</a>
+            </nav>
+        </div>
+        <div class="wrap topics">
+        <section class="topic" id="backup" aria-labelledby="backup-heading">
+            <h2 id="backup-heading">恢复和恢复</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="back-up-iphone-photos-to-nas/">如何将 iPhone 照片备份到 NAS</a></h3>
+                    <p>将 iPhone 照片和视频复制到 NAS,选择安全目的地,验证上传,并在依靠您的备份之前恢复一个小样本。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="back-up-live-photos-to-nas/">如何将实况照片备份到 NAS 并恢复</a></h3>
+                    <p>保持在 NAS 上保持静态图像和MOV,将其配对到 TorchPhoto PRO 中,并在 Apple Photos 中验证恢复的Live Photo。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="automate-iphone-nas-backups-with-shortcuts/">自动将 iPhone 照片备份到 NAS 使用短片</a></h3>
+                    <p>在 iOS Shortcuts 中设置 TorchPhoto PRO 的基于日期的备份,检查目的地和上传日志,并恢复一个错过的日子。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="icloud-photos-nas-backup/">如何将原始 iCloud 照片备份到 NAS</a></h3>
+                    <p>保持 iCloud 照片同步,同时将全解像度原件复制到 NAS,包括优化 iPhone 图书馆和包装 Live Photos。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="restore-iphone-photos-from-nas/">如何验证NAS照片备份并将其恢复到iPhone</a></h3>
+                    <p>通过恢复一个静态,视频和现场照片到iPhone来测试您的NAS照片备份,了解上传日志和小说实际上确认什么。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="move-torchphoto-thumbnail-cache-to-new-iphone/">将您的 TorchPhoto 微型存储器移动到一个新的 iPhone 或 iPad</a></h3>
+                    <p>使用 TorchPhoto PRO Backup &amp; Restore 移动已准备的底部和支持的设置. 在新设备上单独检查 NAS 连接。</p>
+                </article>
+            </div>
+        </section>
+        <section class="topic" id="connections" aria-labelledby="connections-heading">
+            <h2 id="connections-heading">连接你的NAS</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="connect-iphone-to-synology-nas/">将 iPhone 连接到 Synology NAS 照片文件夹,通过 SMB</a></h3>
+                    <p>设置 iPhone 的 Synology SMB 照片共享. 在您的第一次上传之前,请检查股份名、 DSM 许可和 TorchPhoto 根路径。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="connect-iphone-to-qnap-nas/">将 iPhone 连接到 QNAP NAS 照片共享 SMB</a></h3>
+                    <p>将 TorchPhoto 连接到 QNAP QTS 照片共享,提供小阅读/写作测试和可浏览但无法上传的帐户的实用修复。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="smb-sftp-webdav-ftp-ftps-nas-photos/">SMB、SFTP、WebDAV、FTP 或 FTPS 为 NAS 照片?</a></h3>
+                    <p>比较 SMB、SFTP、HTTPS WebDAV、FTP 和 FTPS. 查看 TorchPhoto 可以使用哪些协议浏览和备份 NAS 照片。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="access-nas-photos-away-from-home-iphone/">如何在iPhone上远离家门的NAS照片</a></h3>
+                    <p>使用可靠的 VPN 访问 iPhone 的私人 NAS 股份,在手机上测试它,并为 NAS 无法访问的时刻准备非线小册子。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="connect-iphone-to-webdav-nas/">通过 HTTPS WebDAV 连接 TorchPhoto 到 NAS</a></h3>
+                    <p>查找 WebDAV 终点,从 iPhone 连接到它,并区分证书、登录和文件夹路线错误。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="connect-iphone-to-sftp-nas-with-private-key/">将 iPhone 连接到 SFTP 照片档案,使用私人密钥</a></h3>
+                    <p>在 TorchPhoto 中设置 SFTP 密钥验证,并诊断一个被拒绝的密钥和错误的档案路径之间的差异。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="share-torchphoto-server-settings-with-qr/">设置 TorchPhoto 在另一个设备上使用服务器 QR 代码</a></h3>
+                    <p>通过 QR 复制 TorchPhoto 服务器配置,选择是否包含登录详细信息,并确保接收设备可以到达 NAS。</p>
+                </article>
+            </div>
+        </section>
+        <section class="topic" id="browsing" aria-labelledby="browsing-heading">
+            <h2 id="browsing-heading">浏览您的图书馆</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="browse-nas-photos-offline-iphone/">如何在 iPhone 上离线浏览 NAS 照片</a></h3>
+                    <p>准备 TorchPhoto 短片,而您的 NAS 是在线的,然后浏览保存预览后关闭。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="nas-photo-timeline-viewer-iphone/">使用时间线浏览器按日期或地点浏览 NAS 照片</a></h3>
+                    <p>使用 TorchPhoto PRO 的时间线视图,以按年、月、日或地图浏览服务器。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="organize-nas-photo-folders/">实用的NAS文件夹结构为iPhone照片</a></h3>
+                    <p>组织共享 NAS 照片档案,包含每个设备的输入框、基于日期的文件夹和文件名,将 Live Photo 静态和视频结合在一起。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="share-nas-photos-wifi-gallery-iphone/">分享 NAS 照片画廊在您的本地 Wi-Fi</a></h3>
+                    <p>在浏览器中使用本地链接或QR代码打开临时TorchPhoto画廊,设置PIN,并修复不会打开的画廊。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="use-nas-photo-widget-on-iphone/">将 NAS 照片小组插入 iPhone Home Screen Widget</a></h3>
+                    <p>设置 TorchPhoto PRO 插件,配备可选文件夹和故障解决方案,或过时的 NAS 照片预览。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="share-nas-photo-thumbnail-zip/">分享轻量级的NAS照片预览ZIP从iPhone</a></h3>
+                    <p>使用 TorchPhoto 的 Thumbnail Share 以便与其文件夹结构发送轻重预览,然后仅提供原始的接收者选择。</p>
+                </article>
+            </div>
+        </section>
+        <section class="topic" id="troubleshooting" aria-labelledby="troubleshooting-heading">
+            <h2 id="troubleshooting-heading">解决一个问题</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="fix-iphone-nas-connection-problems/">iPhone 无法连接到 NAS? 找出它在哪里失败</a></h3>
+                    <p>诊断 iPhone-to-NAS 时间,拒绝登录,空的 SMB 共享或未成功上传,并通过步骤检查列表和第二客户端测试。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="fix-wrong-photo-dates-on-nas/">为什么NAS照片显示复制后错误的日期</a></h3>
+                    <p>查找时间表是否使用照片的内置拍摄日期或NAS修改日期。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="fix-missing-nas-photo-thumbnails-iphone/">iPhone 上看不到 NAS 照片缩略图？先检查这些设置</a></h3>
+                    <p>在 TorchPhoto 中修复白色、缺少或混乱的预览. 查看原始、小型、离线存储和路径变更在已知文件夹中。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="prevent-mobile-data-downloads-nas-iphone/">在浏览NAS照片时减少移动数据使用</a></h3>
+                    <p>使用 TorchPhoto 的自动加载原始和允许移动数据设置,以避免在手机上自动原始下载。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="generate-thumbnails-for-large-nas-videos/">為什麼大 NAS 視頻顯示一個圖標而不是小圖片</a></h3>
+                    <p>查看 TorchPhoto 的视频小尺寸限制,并区分一个被忽略的预览与未打开的视频。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="fix-missing-iphone-photos-in-nas-backup/">为什么有些iPhone照片没有上传到您的NAS</a></h3>
+                    <p>查看照片访问、选择日期范围、媒体选项和TorchPhoto上传记录,然后进行部分备份。</p>
+                </article>
+            </div>
+        </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../"><img src="../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="脚">
+                <a href="../../#support">支持</a>
+                <a href="../../guide.html">用户指南</a>
+                <a href="../../privacy-policy.html">隐私</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

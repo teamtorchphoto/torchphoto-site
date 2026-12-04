@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>如何验证NAS照片备份并将其恢复到iPhone | TorchPhoto</title>
+    <meta name="description" content="通过恢复一个静态,视频和现场照片到iPhone来测试您的NAS照片备份,了解上传日志和小说实际上确认什么。">
+    <link rel="canonical" href="https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="如何验证NAS照片备份并将其恢复到iPhone | TorchPhoto">
+    <meta property="og:description" content="通过恢复一个静态,视频和现场照片到iPhone来测试您的NAS照片备份,了解上传日志和小说实际上确认什么。">
+    <meta property="og:url" content="https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "如何验证NAS照片备份并将其恢复到iPhone",
+      "description": "通过恢复一个静态,视频和现场照片到iPhone来测试您的NAS照片备份,了解上传日志和小说实际上确认什么。",
+      "url": "https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/"
+      },
+      "inLanguage": "zh-Hans",
+      "articleSection": "备份",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "家",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "博客",
+          "item": "https://torchphoto.com/blog/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "如何验证NAS照片备份并将其恢复到iPhone",
+          "item": "https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/restore-iphone-photos-from-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/restore-iphone-photos-from-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">滑到内容</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主要航行">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特性</a></li>
+                <li><a href="../../../#screenshots">屏幕截图</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">支持</a></li>
+                <li><a href="../" aria-current="location">博客</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="下载在App Store">下载</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="语言: 简体中文"><span class="blog-current-language">简体中文</span></summary><div class="blog-language-menu"><a href="../../restore-iphone-photos-from-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/restore-iphone-photos-from-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/restore-iphone-photos-from-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/restore-iphone-photos-from-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/restore-iphone-photos-from-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/restore-iphone-photos-from-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/restore-iphone-photos-from-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/restore-iphone-photos-from-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/restore-iphone-photos-from-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/restore-iphone-photos-from-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/restore-iphone-photos-from-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/restore-iphone-photos-from-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/restore-iphone-photos-from-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/restore-iphone-photos-from-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/restore-iphone-photos-from-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/restore-iphone-photos-from-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/restore-iphone-photos-from-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/restore-iphone-photos-from-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/restore-iphone-photos-from-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/restore-iphone-photos-from-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/restore-iphone-photos-from-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/restore-iphone-photos-from-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/restore-iphone-photos-from-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/restore-iphone-photos-from-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/restore-iphone-photos-from-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/restore-iphone-photos-from-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/restore-iphone-photos-from-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/restore-iphone-photos-from-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/restore-iphone-photos-from-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/restore-iphone-photos-from-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="./" hreflang="zh-Hans" lang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="../../zh-hant/restore-iphone-photos-from-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="打开菜单" data-open-label="打开菜单" data-close-label="关闭菜单"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="布莱德克鲁姆">
+                        <ol>
+                            <li><a href="../../../">家</a></li>
+                            <li><a href="../">博客</a></li>
+                            <li><a href="../#backup">恢复和恢复</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>如何验证NAS照片备份并将其恢复到iPhone</h1>
+                    <p class="article-lead">选择最近的,更老的照片,视频与音频和NAS的Live Photo. 打开原件并将新版本保存到iPhone上. 你会知道是否帐户、文件和恢复工作流已经准备好,而你仍然有源图书馆。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目录</h2>
+                        <ul>
+                        <li><a href="#choose-a-sample-with-different-failure-modes">选择不同故障模式的样品</a></li>
+                        <li><a href="#restore-and-inspect-independent-copies">恢复和检查独立的副本</a></li>
+                        <li><a href="#read-the-result-at-the-right-level">阅读结果在正确的水平</a></li>
+                        <li><a href="#repeat-after-a-change-that-affects-recovery">重复后改变影响恢复的变化</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="choose-a-sample-with-different-failure-modes">选择不同故障模式的样品</h2>
+                <p>從一個以上的上傳日期或裝置文件夾中採取樣本. 最近的一個 JPEG 確認基本觀看工作. 一個舊的 iCloud 出口檢查您的歷史包. 一個視頻測試持續的接入和播放,而一個 Live Photo 需要兩個有效的原始。</p>
+                <p>使用您将在替代电话上拥有的帐户,包括您通常使用的任何阅读单权限。</p>
+                <h2 id="restore-and-inspect-independent-copies">恢复和检查独立的副本</h2>
+                <ol>
+                <li>检查服务器复制. 从手机或其他客户端打开 NAS 文件夹. 确认预期的文件存在并具有可靠的尺寸,然后阅读或播放每个原始文件。</li>
+                <li>在 TorchPhoto 中,打开每个原始,并使用其保存或下载选项。 保存后,在 Apple Photos 中检查新副本。</li>
+                <li>在 TorchPhoto PRO 中,使用视频配件和存储现场照片,并将原始文件都可访问。</li>
+                <li>查看拍摄日期在它们的意义上. 与已知拍摄相比较 照片或文件中的媒体日期。</li>
+                </ol>
+                <h2 id="read-the-result-at-the-right-level">阅读结果在正确的水平</h2>
+                <ul>
+                <li>登录日志:识别完成、失败和失败的工作,匹配输入到预期的包,并调查漏洞。</li>
+                <li>隐藏预览:显示某个点点准备了一张小提琴,试着打开原件来测试现在可用的内容。</li>
+                <li>样品恢复:证明已测试的文件和工作流工作;为移行,将图书馆的其他部分与文件夹存储或源组合相匹配;两个组件文件可以匹配一个 Live Photo 在源数中。</li>
+                </ul>
+                <h2 id="repeat-after-a-change-that-affects-recovery">重复后改变影响恢复的变化</h2>
+                <p>移动档案后,重新运行样本,更改认证或更换出口设置. 如果您还保留版本的USB或非网站副本,则定期从该副本直接阅读样本。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">文档</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#Save-Live-Photo">圖片來源:TorchPhoto 保存实况照片 Guide</a></li>
+                    <li><a href="../../../guide.html#upload-backup">TorchPhoto 加载和备份指南</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">相关指南</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">如何将 iPhone 照片备份到 NAS</a></h3>
+                    <p>将 iPhone 照片和视频复制到 NAS,选择安全目的地,验证上传,并在依靠您的备份之前恢复一个小样本。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">如何将实况照片备份到 NAS 并恢复</a></h3>
+                    <p>保持在 NAS 上保持静态图像和MOV,将其配对到 TorchPhoto PRO 中,并在 Apple Photos 中验证恢复的Live Photo。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">约 2 分钟</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">如何在 iPhone 上离线浏览 NAS 照片</a></h3>
+                    <p>准备 TorchPhoto 短片,而您的 NAS 是在线的,然后浏览保存预览后关闭。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">查看所有指南</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="脚">
+                <a href="../../../#support">支持</a>
+                <a href="../../../guide.html">用户指南</a>
+                <a href="../../../privacy-policy.html">隐私</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

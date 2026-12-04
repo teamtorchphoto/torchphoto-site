@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Cài đặt TorchPhoto trên thiết bị khác với mã QR máy chủ | TorchPhoto</title>
+    <meta name="description" content="Sao chép cấu hình máy chủ TorchPhoto bằng QR, chọn xem có phải bao gồm các chi tiết đăng nhập hay không và xác minh rằng thiết bị nhận được có thể đạt đến NAS.">
+    <link rel="canonical" href="https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:title" content="Cài đặt TorchPhoto trên thiết bị khác với mã QR máy chủ | TorchPhoto">
+    <meta property="og:description" content="Sao chép cấu hình máy chủ TorchPhoto bằng QR, chọn xem có phải bao gồm các chi tiết đăng nhập hay không và xác minh rằng thiết bị nhận được có thể đạt đến NAS.">
+    <meta property="og:url" content="https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Cài đặt TorchPhoto trên thiết bị khác với mã QR máy chủ",
+      "description": "Sao chép cấu hình máy chủ TorchPhoto bằng QR, chọn xem có phải bao gồm các chi tiết đăng nhập hay không và xác minh rằng thiết bị nhận được có thể đạt đến NAS.",
+      "url": "https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/"
+      },
+      "inLanguage": "vi",
+      "articleSection": "Liên kết",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home Đôi",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cài đặt TorchPhoto trên thiết bị khác với mã QR máy chủ",
+          "item": "https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/share-torchphoto-server-settings-with-qr/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/share-torchphoto-server-settings-with-qr/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content (Đến đến nội dung)</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Navigation chính">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">tính năng</a></li>
+                <li><a href="../../../#screenshots">Screenshots</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">Hỗ trợ</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Download trên App Store">Download</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Ngôn ngữ: Tiếng Việt"><span class="blog-current-language">Tiếng Việt</span></summary><div class="blog-language-menu"><a href="../../share-torchphoto-server-settings-with-qr/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/share-torchphoto-server-settings-with-qr/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/share-torchphoto-server-settings-with-qr/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/share-torchphoto-server-settings-with-qr/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/share-torchphoto-server-settings-with-qr/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/share-torchphoto-server-settings-with-qr/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/share-torchphoto-server-settings-with-qr/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/share-torchphoto-server-settings-with-qr/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/share-torchphoto-server-settings-with-qr/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/share-torchphoto-server-settings-with-qr/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/share-torchphoto-server-settings-with-qr/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/share-torchphoto-server-settings-with-qr/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/share-torchphoto-server-settings-with-qr/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/share-torchphoto-server-settings-with-qr/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/share-torchphoto-server-settings-with-qr/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/share-torchphoto-server-settings-with-qr/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/share-torchphoto-server-settings-with-qr/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/share-torchphoto-server-settings-with-qr/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/share-torchphoto-server-settings-with-qr/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/share-torchphoto-server-settings-with-qr/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/share-torchphoto-server-settings-with-qr/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/share-torchphoto-server-settings-with-qr/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/share-torchphoto-server-settings-with-qr/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/share-torchphoto-server-settings-with-qr/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/share-torchphoto-server-settings-with-qr/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/share-torchphoto-server-settings-with-qr/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/share-torchphoto-server-settings-with-qr/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/share-torchphoto-server-settings-with-qr/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/share-torchphoto-server-settings-with-qr/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="./" hreflang="vi" lang="vi" dir="auto" aria-current="page">Tiếng Việt</a><a href="../../zh-hans/share-torchphoto-server-settings-with-qr/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/share-torchphoto-server-settings-with-qr/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Menu mở" data-open-label="Menu mở" data-close-label="Menu gần"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Bánh mì">
+                        <ol>
+                            <li><a href="../../../">Home Đôi</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#connections">Kết nối NAS của bạn</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Cài đặt TorchPhoto trên thiết bị khác với mã QR máy chủ</h1>
+                    <p class="article-lead">Sử dụng Share QR để sao chép địa chỉ máy chủ, giao thức, cổng và cài đặt thư mục vào cài đặt TorchPhoto khác. Bạn có thể nhập bất kỳ chi tiết đăng nhập cần thiết trên thiết bị nhận. Cả hai thiết bị vẫn cần một con đường đến NAS.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">trên trang này</h2>
+                        <ul>
+                        <li><a href="#decide-which-details-to-put-in-the-code">Quyết định chi tiết nào để đặt trong mã</a></li>
+                        <li><a href="#scan-review-and-test">Scan, đánh giá và kiểm tra</a></li>
+                        <li><a href="#tell-the-two-qr-features-apart">Hãy chia sẻ hai tính năng QR</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="decide-which-details-to-put-in-the-code">Quyết định chi tiết nào để đặt trong mã</h2>
+                <p>Trên thiết bị đã kết nối, nhấn dài máy chủ và mở Share QR. Một máy chủ QR bao gồm cài đặt kết nối và có thể bao gồm các tín hiệu nếu bạn nhập chúng để chia sẻ. Đối với một máy tính bảng gia đình hoặc điện thoại thứ hai, bạn có thể chia sẻ chi tiết cài đặt và ghi lại riêng trên thiết bị đó.</p>
+                <p>Sử dụng tài khoản của người nhận ở nơi thực tế. một thiết bị duyệt có thể có một tài khoản đọc đơn, trong khi một điện thoại tải lên có thể viết vào thư mục được chỉ định của nó. xử lý một QR bao gồm các tín hiệu riêng tư như bạn sẽ mật khẩu chính nó.</p>
+                <h2 id="scan-review-and-test">Scan, đánh giá và kiểm tra</h2>
+                <ol><li>Trên thiết bị nhận, mở dòng cài đặt máy chủ trong TorchPhoto và quét máy chủ QR.</li><li>Xem lại cài đặt nhập và nhập bất kỳ tín hiệu nào bị mất.Một phím SFTP được tách ra khỏi các chi tiết kết nối.</li><li>Kết nối từ một mạng có thể truy cập NAS và mở một tệp được biết đến. tạo các bản xem trước địa phương nếu bạn muốn duyệt offline trên thiết bị này.</li></ol>
+                <h2 id="tell-the-two-qr-features-apart">Hãy chia sẻ hai tính năng QR</h2>
+                <p>Một máy chủ QR thiết lập một kết nối liên tục bên trong TorchPhoto. Một Phòng trưng bày Wi-Fi QR mở một gallery trình duyệt tạm thời trong khi thiết bị chia sẻ đang phục vụ nó. Sử dụng máy chủ QR khi người nhận nên kết nối với tài khoản của riêng họ, và gallery QR khi bạn đang chia sẻ một phiên xem ngắn.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Tài liệu</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#qr-code-share-scan">Hướng dẫn máy chủ TorchPhoto QR</a></li>
+                    <li><a href="../../../QRguide.html">TorchPhoto QR thiết lập trợ giúp</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Hướng dẫn liên quan</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">Kết nối iPhone với thư mục ảnh Synology NAS qua SMB</a></h3>
+                    <p>Thiết lập một Synology SMB Photo Share cho iPhone. Kiểm tra tên tài khoản, quyền DSM và con đường rễ TorchPhoto trước khi tải lên lần đầu tiên của bạn.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone không thể kết nối với NAS của bạn? tìm nơi nó thất bại</a></h3>
+                    <p>Chẩn đoán một iPhone-to-NAS timout, đăng nhập bị từ chối, chia sẻ SMB trống hoặc tải xuống thất bại với một danh sách kiểm tra từng bước và một thử nghiệm khách hàng thứ hai.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../share-nas-photos-wifi-gallery-iphone/">Chia sẻ một gallery ảnh NAS trên Wi-Fi địa phương của bạn</a></h3>
+                    <p>Mở một gallery TorchPhoto tạm thời trong trình duyệt bằng cách sử dụng liên kết địa phương hoặc mã QR, đặt PIN và sửa lại một gallery mà sẽ không mở.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Tìm tất cả nội dung bởi guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="chân">
+                <a href="../../../#support">Hỗ trợ</a>
+                <a href="../../../guide.html">Hướng dẫn người dùng</a>
+                <a href="../../../privacy-policy.html">Tính riêng tư</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

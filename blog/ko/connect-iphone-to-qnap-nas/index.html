@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기",
+      "description": "TorchPhoto를 QNAP QTS 사진 공유에 연결하여 작은 읽기/ 쓰기 테스트와 탐색할 수 있지만 업로드할 수 없는 계정에 대한 실용적인 수정이 있습니다.",
+      "url": "https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/"
+      },
+      "inLanguage": "ko",
+      "articleSection": "연결",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://torchphoto.com/blog/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기",
+          "item": "https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/connect-iphone-to-qnap-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/connect-iphone-to-qnap-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="주 메뉴">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">기능</a></li>
+                <li><a href="../../../#screenshots">스크린샷</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">지원</a></li>
+                <li><a href="../" aria-current="location">블로그</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store에서 다운로드">다운로드</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="언어 선택: 한국어"><span class="blog-current-language">한국어</span></summary><div class="blog-language-menu"><a href="../../connect-iphone-to-qnap-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/connect-iphone-to-qnap-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/connect-iphone-to-qnap-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/connect-iphone-to-qnap-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/connect-iphone-to-qnap-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/connect-iphone-to-qnap-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/connect-iphone-to-qnap-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/connect-iphone-to-qnap-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/connect-iphone-to-qnap-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/connect-iphone-to-qnap-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/connect-iphone-to-qnap-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/connect-iphone-to-qnap-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/connect-iphone-to-qnap-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/connect-iphone-to-qnap-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/connect-iphone-to-qnap-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/connect-iphone-to-qnap-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="./" hreflang="ko" lang="ko" dir="auto" aria-current="page">한국어</a><a href="../../ms/connect-iphone-to-qnap-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/connect-iphone-to-qnap-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/connect-iphone-to-qnap-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/connect-iphone-to-qnap-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/connect-iphone-to-qnap-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/connect-iphone-to-qnap-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/connect-iphone-to-qnap-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/connect-iphone-to-qnap-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/connect-iphone-to-qnap-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/connect-iphone-to-qnap-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/connect-iphone-to-qnap-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/connect-iphone-to-qnap-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/connect-iphone-to-qnap-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/connect-iphone-to-qnap-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/connect-iphone-to-qnap-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="메뉴 열기" data-open-label="메뉴 열기" data-close-label="메뉴 닫기"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="현재 위치">
+                        <ol>
+                            <li><a href="../../../">홈</a></li>
+                            <li><a href="../">블로그</a></li>
+                            <li><a href="../#connections">NAS 연결하기</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>iPhone을 QNAP NAS 사진 폴더에 SMB로 연결하기</h1>
+                    <p class="article-lead">QNAP에서 Microsoft 네트워크를 활성화하고, 정확한 공유에 액세스할 수 있는 NAS 계정으로 iPhone에서 연결합니다.보기 위해 읽기만 하는 계정을 사용하거나 전화 백업을 위한 별도의 글쓰기 목적지를 사용하십시오.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <ul>
+                        <li><a href="#confirm-smb-and-set-up-two-destinations">SMB를 확인하고 두 개의 목적지를 설정합니다.</a></li>
+                        <li><a href="#prove-the-basic-connection-before-backing-up">지원하기 전에 기본 연결을 확인하십시오.</a></li>
+                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">탐색할 수 있지만 글을 쓰지 못하는 부분을 고정하십시오.</a></li>
+                        <li><a href="#keep-the-connection-predictable">연결을 예측할 수 있게 유지하십시오.</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="confirm-smb-and-set-up-two-destinations">SMB를 확인하고 두 개의 목적지를 설정합니다.</h2>
+                <p>QTS는 SMB Microsoft Networking이라고 합니다.이 서비스에 대한 컨트롤 패널의 네트워크 및 파일 서비스 아래를 살펴보고 파일 공유를 가능하게 합니다. 정확한 그룹화는 QTS와 설치된 SMB 서비스 버전과 다릅니다.</p>
+                <p>같은 NAS가 가족 아카이브를 유지하고 새로운 전화 업로드를 유지하는 경우 두 개의 공유를 고려하십시오. 예를 들어, 전화를 FamilyArchive에 읽기만 접근하고 PhoneImports에 읽기/ 쓰기만 접근하십시오.이것은 새 배치를 쉽게 찾을 수 있도록 유지하고 업로드 목적지를 선택할 때 아카이브를 변경할 확률을 줄입니다.</p>
+                <h2 id="prove-the-basic-connection-before-backing-up">지원하기 전에 기본 연결을 확인하십시오.</h2>
+                <ol>
+                <li>현지 Wi-Fi에 있는 iPhone에서 사용하시면 Apple 파일을 사용하여 등록된 사용자로서 NAS 주소로 연결하십시오.TorchPhoto에 로그인하려는 QNAP 계정을 사용하세요.</li>
+                <li>Share를 열고 당신이 인식하는 사진을 읽으십시오.PhoneImports에서는 작은, 사용할 수 있는 파일을 정확한 대상 폴더로 복사하십시오.</li>
+                <li>TorchPhoto에서 NAS 주소와 동일한 로그인과 함께 SMB 서버를 추가합니다. QTS 파트너 이름으로 시작하는 뿌리 경로를 입력하십시오.</li>
+                <li>TorchPhoto에서 목적지를 열고, 샘플을 업로드하고 QNAP 파일 스테이션에서 확인합니다.그 다음 원본을 다운로드하거나 열어 동일한 계정이 복사본을 읽을 수 있도록 합니다.</li>
+                </ol>
+                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">탐색할 수 있지만 글을 쓰지 못하는 부분을 고정하십시오.</h2>
+                <p>QTS에서는 계정의 공유 허가를 검토하고 목적지 하위 파일에 대한 모든 규칙을 검토합니다.그룹 회원권은 효과적인 허가에 영향을 미칠 수 있습니다.전화 자체 계정으로 테스트하십시오: 관리자 계정이있는 파일 스테이션에서 성공적인 작동은 iPhone이받는 허가에 대해 아주 적게 말합니다.</p>
+                <p>하나의 폴더를 작성하는 것이 성공하고 다른 폴더가 실패하면 두 번째 폴더의 허가를 확인하고 TorchPhoto가 테스트 한 폴더를 지적한다는 것을 확인합니다. 모든 글이 실패하면 해당 사용자에게 쓰일 수 있는 폴더를 확인하고 볼륨은 큰 사진 패치를 인출하기 전에 무료 공간을 가지고 있습니다.</p>
+                <h2 id="keep-the-connection-predictable">연결을 예측할 수 있게 유지하십시오.</h2>
+                <p>보증 메모에 공유 이름과 계정 목적을 저장합니다.러우터가 NAS 주소를 정기적으로 재설정하는 경우, iPhone에서 확인한 로터 측 주소 예약 또는 호스트 이름을 고려하십시오.나이 네트워크로 NAS를 이동하거나 주식을 재설정한 후 다시 테스트하십시오.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">참고 문서</h2>
+                        <ul>
+                    <li><a href="https://docs.qnap.com/operating-system/qts/5.1.x/en-us/configuring-samba-microsoft-networking-settings-7447174D.html">QNAP의 Microsoft 네트워크 설정</a></li>
+                    <li><a href="https://docs.qnap.com/operating-system/qts/5.2.x/en-us/shared-folder-permissions-52AE082A.html">QNAP의 공유 폴더 허가 가이드</a></li>
+                    <li><a href="../../../guide.html#add-a-server">TorchPhoto 서버 설정</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">관련 가이드</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결할 수 없을 때 확인할 것</a></h3>
+                    <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">iPhone 사진을 NAS에 백업하는 방법</a></h3>
+                    <p>iPhone 사진과 비디오를 NAS로 복사하고, 안전한 목적지를 선택하고, 업로드를 확인하고, 백업에 의존하기 전에 작은 샘플을 복원합니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 사진에 SMB, SFTP, WebDAV, FTP, FTPS 중 무엇을 써야 할까?</a></h3>
+                    <p>NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">모든 가이드 보기</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="하단 메뉴">
+                <a href="../../../#support">지원</a>
+                <a href="../../../guide.html">사용자 가이드</a>
+                <a href="../../../privacy-policy.html">개인정보 보호</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

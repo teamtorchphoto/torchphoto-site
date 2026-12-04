@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>למה וידאו NAS גדול מראה איקונה במקום תמונה קטנה | TorchPhoto</title>
+    <meta name="description" content="בדוק את גבול גודל הטמפרטורה של TorchPhoto וידאו ולהבדיל בין צפייה מוקדמת שנעלמה וידאו שלא יפתח.">
+    <link rel="canonical" href="https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:title" content="למה וידאו NAS גדול מראה איקונה במקום תמונה קטנה | TorchPhoto">
+    <meta property="og:description" content="בדוק את גבול גודל הטמפרטורה של TorchPhoto וידאו ולהבדיל בין צפייה מוקדמת שנעלמה וידאו שלא יפתח.">
+    <meta property="og:url" content="https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "למה וידאו NAS גדול מראה איקונה במקום תמונה קטנה",
+      "description": "בדוק את גבול גודל הטמפרטורה של TorchPhoto וידאו ולהבדיל בין צפייה מוקדמת שנעלמה וידאו שלא יפתח.",
+      "url": "https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/"
+      },
+      "inLanguage": "he",
+      "articleSection": "פתרון בעיות",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "בית",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "בלוג",
+          "item": "https://torchphoto.com/blog/he/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "למה וידאו NAS גדול מראה איקונה במקום תמונה קטנה",
+          "item": "https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">לרוץ לתוכן</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="ניווט עיקרי">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">תכונות</a></li>
+                <li><a href="../../../#screenshots">צילום מסך</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">תמיכה</a></li>
+                <li><a href="../" aria-current="location">בלוג</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="הורד את App Store">הורד</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="שפה: עברית"><span class="blog-current-language">עברית</span></summary><div class="blog-language-menu"><a href="../../generate-thumbnails-for-large-nas-videos/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/generate-thumbnails-for-large-nas-videos/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/generate-thumbnails-for-large-nas-videos/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/generate-thumbnails-for-large-nas-videos/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/generate-thumbnails-for-large-nas-videos/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/generate-thumbnails-for-large-nas-videos/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/generate-thumbnails-for-large-nas-videos/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/generate-thumbnails-for-large-nas-videos/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/generate-thumbnails-for-large-nas-videos/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/generate-thumbnails-for-large-nas-videos/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="./" hreflang="he" lang="he" dir="auto" aria-current="page">עברית</a><a href="../../hi/generate-thumbnails-for-large-nas-videos/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/generate-thumbnails-for-large-nas-videos/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/generate-thumbnails-for-large-nas-videos/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/generate-thumbnails-for-large-nas-videos/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/generate-thumbnails-for-large-nas-videos/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/generate-thumbnails-for-large-nas-videos/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/generate-thumbnails-for-large-nas-videos/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/generate-thumbnails-for-large-nas-videos/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/generate-thumbnails-for-large-nas-videos/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/generate-thumbnails-for-large-nas-videos/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/generate-thumbnails-for-large-nas-videos/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/generate-thumbnails-for-large-nas-videos/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/generate-thumbnails-for-large-nas-videos/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/generate-thumbnails-for-large-nas-videos/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/generate-thumbnails-for-large-nas-videos/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/generate-thumbnails-for-large-nas-videos/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/generate-thumbnails-for-large-nas-videos/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/generate-thumbnails-for-large-nas-videos/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/generate-thumbnails-for-large-nas-videos/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="תפריט פתוח" data-open-label="תפריט פתוח" data-close-label="תפריט קרוב"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../../">בית</a></li>
+                            <li><a href="../">בלוג</a></li>
+                            <li><a href="../#troubleshooting">פתרון בעיה</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>למה וידאו NAS גדול מראה איקונה במקום תמונה קטנה</h1>
+                    <p class="article-lead">תיק וידאו גנטי יכול להגיד TorchPhoto פספס אוטומטי טומינג ליצירת עבור קובץ גדול. פתח את המקורי כדי לבדוק את המשחק, ולאחר מכן לבדוק את הגבול של טומינג וידאו בנפרד. וידאו יכול לשחק כראוי גם כאשר אין מסגרת מאוחסנת עבור מסגרת הגלריה שלה.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">על דף זה</h2>
+                        <ul>
+                        <li><a href="#start-with-one-small-video-and-one-large-video">התחל עם קטעי וידאו קטנים וקטעי וידאו גדולים</a></li>
+                        <li><a href="#check-the-size-setting-and-retry-a-small-group">בדוק את הגדרת גודל ולחזור קבוצה קטנה</a></li>
+                        <li><a href="#recheck-with-the-nas-offline-if-that-is-your-goal">החזיר את ה-NAS לא מקוון אם זה המטרה שלך</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="start-with-one-small-video-and-one-large-video">התחל עם קטעי וידאו קטנים וקטעי וידאו גדולים</h2>
+                <p>פתח את שני הקליפים מאותו תיקי NAS דרך Wi-Fi אמין.אם שניהם משחקים, ליצור קטעים עבור תיקיה זו ולהשוות את התוצאה.</p>
+                <h2 id="check-the-size-setting-and-retry-a-small-group">בדוק את הגדרת גודל ולחזור קבוצה קטנה</h2>
+                <p>תוכנית חינם משתמשת בגודל 50 MB עבור הגדלת קטעי וידאו אוטומטיים. PRO מוריד את הגבול החופשי הקבוע ומאפשר לך לבחור גבול גודל אם אתה רוצה אחד.</p>
+                <p>בדוק את אפשרויות קטעי וידאו הרלוונטיים, ואז נסה ליצור קטעי וידאו עבור קליפ אחד.סרטונים מסוימים ניתן להדגימה באמצעות קריאה חלקית.קליפים אחרים עשויים לדרוש העברה גדולה יותר.</p>
+                <h2 id="recheck-with-the-nas-offline-if-that-is-your-goal">החזיר את ה-NAS לא מקוון אם זה המטרה שלך</h2>
+                <p>הפסקת חיבור לאחר ההצגות הקדומות מוכנות ופתח את התיקיה המוכנה.סגרת שנשמרה מסייעת לזהות וידאו בעוד ה- NAS אינו נגיש.שמור את הסרטון המקורי בנפרד אם אתה צריך שידור מחדש ללא השרת.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">מסמכים</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#generate-thumbnails">TorchPhoto מדריך ליצירת צלחת קטנה</a></li>
+                    <li><a href="../../../pro.html#feature-07">TorchPhoto PRO גבולות קטעי וידאו</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">מדריכים קשורים</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 דקות קריאה</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">תמונות ממוזערות מה־NAS לא מופיעות ב־iPhone? מה לבדוק</a></h3>
+                    <p>תיקון לבן, חסר או בלוררי תחזיות ב TorchPhoto. בדוק את המקורי, מינימום הגדלת, מקס חיצוני ושינויים בדרכים בתיקיה ידועה.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 דקות קריאה</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">איך לעיין בתמונות מה־NAS ב־iPhone במצב לא מקוון</a></h3>
+                    <p>להכין את טמפרטורות TorchPhoto בזמן NAS שלך הוא מקוון, ולאחר מכן לחפש הצלחות שנשמרו לאחר סגירת.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 דקות קריאה</p>
+                    <h3><a href="../prevent-mobile-data-downloads-nas-iphone/">הפחתת שימוש בנתונים הניידים בעת הגלישה בתמונות NAS ב- iPhone</a></h3>
+                    <p>השתמש בהגדרות טעינה אוטומטית מקורית של TorchPhoto ו-אפשר נתונים ניידים כדי למנוע הורדות מקוריות אוטומטיות בטלפון הנייד.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">לחפש את כל המדריך</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="רגל">
+                <a href="../../../#support">תמיכה</a>
+                <a href="../../../guide.html">מדריך משתמש</a>
+                <a href="../../../privacy-policy.html">פרטיות</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

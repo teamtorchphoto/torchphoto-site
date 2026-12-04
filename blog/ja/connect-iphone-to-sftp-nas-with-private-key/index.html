@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>プライベートキーでiPhoneをSFTP写真アーカイブに接続する | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto で SFTP キー認証を設定し、拒否されたキーと間違ったアーカイブパスとの違いを診断します。">
+    <link rel="canonical" href="https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="プライベートキーでiPhoneをSFTP写真アーカイブに接続する | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto で SFTP キー認証を設定し、拒否されたキーと間違ったアーカイブパスとの違いを診断します。">
+    <meta property="og:url" content="https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "プライベートキーでiPhoneをSFTP写真アーカイブに接続する",
+      "description": "TorchPhoto で SFTP キー認証を設定し、拒否されたキーと間違ったアーカイブパスとの違いを診断します。",
+      "url": "https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/"
+      },
+      "inLanguage": "ja",
+      "articleSection": "つながり",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム >",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://torchphoto.com/blog/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "プライベートキーでiPhoneをSFTP写真アーカイブに接続する",
+          "item": "https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/connect-iphone-to-sftp-nas-with-private-key/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/connect-iphone-to-sftp-nas-with-private-key/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">コンテンツへのスキー</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主な航海">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特徴</a></li>
+                <li><a href="../../../#screenshots">スクリーンショット</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">サポート</a></li>
+                <li><a href="../" aria-current="location">ブログ</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Storeからダウンロード">ダウンロード</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="言語: 日本語"><span class="blog-current-language">日本語</span></summary><div class="blog-language-menu"><a href="../../connect-iphone-to-sftp-nas-with-private-key/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/connect-iphone-to-sftp-nas-with-private-key/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/connect-iphone-to-sftp-nas-with-private-key/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/connect-iphone-to-sftp-nas-with-private-key/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/connect-iphone-to-sftp-nas-with-private-key/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/connect-iphone-to-sftp-nas-with-private-key/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/connect-iphone-to-sftp-nas-with-private-key/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/connect-iphone-to-sftp-nas-with-private-key/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/connect-iphone-to-sftp-nas-with-private-key/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/connect-iphone-to-sftp-nas-with-private-key/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/connect-iphone-to-sftp-nas-with-private-key/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/connect-iphone-to-sftp-nas-with-private-key/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/connect-iphone-to-sftp-nas-with-private-key/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/connect-iphone-to-sftp-nas-with-private-key/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="./" hreflang="ja" lang="ja" dir="auto" aria-current="page">日本語</a><a href="../../ko/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/connect-iphone-to-sftp-nas-with-private-key/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/connect-iphone-to-sftp-nas-with-private-key/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/connect-iphone-to-sftp-nas-with-private-key/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/connect-iphone-to-sftp-nas-with-private-key/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/connect-iphone-to-sftp-nas-with-private-key/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/connect-iphone-to-sftp-nas-with-private-key/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/connect-iphone-to-sftp-nas-with-private-key/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/connect-iphone-to-sftp-nas-with-private-key/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/connect-iphone-to-sftp-nas-with-private-key/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/connect-iphone-to-sftp-nas-with-private-key/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/connect-iphone-to-sftp-nas-with-private-key/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/connect-iphone-to-sftp-nas-with-private-key/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="メニューを開く" data-open-label="メニューを開く" data-close-label="メニューを閉じる"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="ブレイク">
+                        <ol>
+                            <li><a href="../../../">ホーム &gt;</a></li>
+                            <li><a href="../">ブログ</a></li>
+                            <li><a href="../#connections">あなたのNASを接続する</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>プライベートキーでiPhoneをSFTP写真アーカイブに接続する</h1>
+                    <p class="article-lead">TorchPhoto では、SFTP を選択し、認証方法としてプライベートキーを選択します.サーバーアカウントに既に認定されたキーを使用して、そのパスワードを入力する場合があります. アカウントが写真アーカイブのファイルを開くことができると確認する前に、タイトルを生成します。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目次</h2>
+                        <ul>
+                        <li><a href="#use-a-reader-account-and-a-dedicated-key">読者アカウントと専用キーを使用する</a></li>
+                        <li><a href="#add-the-connection-on-the-iphone">iPhoneに接続を追加する</a></li>
+                        <li><a href="#distinguish-sign-in-from-folder-access">フォルダーアクセスからサインインを区別する</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="use-a-reader-account-and-a-dedicated-key">読者アカウントと専用キーを使用する</h2>
+                <p>SFTP ホスト名、聴覚ポート、ユーザー名、フォルダーをサーバー管理者に尋ねるアカウントがそれを見ているように。通常のプロセスを通じてサーバー上の公開キーを設定します. あなたがコントロールしているデバイスで適合するプライベートキーを保持します. .pub で終了するファイルは公開キーを保持し、ログイン中にプライベートキーを置き換えることはできません。</p>
+                <p>読みアクセスが限られたアカウントが十分です. iPhone も写真をバックアップする場合は、アカウントのアクセスがどこでも与えるのではなく、目的地へのアクセスを書くことを確認します。</p>
+                <h2 id="add-the-connection-on-the-iphone">iPhoneに接続を追加する</h2>
+                <ol><li>TorchPhoto では、SFTP を使用するサーバーを追加します。</li><li>ホスト名、ポート名、アカウント名、SFTP アカウントに表示される出発パスを入力します。</li><li>認証設定でプライベートキーを選択します. プライベートキー入力または輸入オプションを使用して、必要に応じてパスワードを入力します。</li><li>接続をテストし、より大きなフォルダーを作成する前に、知られているオリジナルで目的地を確認します。</li></ol>
+                <h2 id="distinguish-sign-in-from-folder-access">フォルダーアクセスからサインインを区別する</h2>
+                <p>サーバーが認証を拒否した場合、同じアカウントと別の SFTP クライアントのキーをテストし、それらが同時に許可されたことを確認します. サインインが成功し、フォルダーが失敗した場合は、アカウントの見えるファイルツリーをあなたが入ったパスと比較します. いくつかの SFTP アカウントは孤立した根を持っているので、管理者のシステム上のフォルダー名は、電話が入るべきものと異なる可能性があります。</p>
+                <p>キーとパスワードをスクリーンショット、サポートメッセージ、共有設定ノートから削除します。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">ドキュメンタリー</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#add-a-server">サーバー設定 TorchPhoto</a></li>
+                    <li><a href="https://man.openbsd.org/sftp">オープンBSD SFTP マニュアル</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">関連ガイド</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB、SFTP、WebDAV、FTP、またはNAS写真のためのFTPS?</a></h3>
+                    <p>SMB、SFTP、HTTPS WebDAV、FTP、FTPSを比較します。TorchPhotoがNAS写真をブラウジングおよびバックアップするために使用できるプロトコルをご覧ください。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhoneはNASに接続できない? 失敗した場所を見つける</a></h3>
+                    <p>iPhone-to-NASタイムアウト、拒否されたログイン、空のSMBシェア、またはステップ・ステップチェックリストと2番目のクライアントテストでアップロードが失敗したことを診断します。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">iPhoneでNAS写真を自宅から遠くにアクセスする方法</a></h3>
+                    <p>信頼できる VPN を使用して、iPhone からプライベート NAS 株式にアクセスし、携帯電話でテストし、NAS が利用できない時期にオフライン トンネルを準備します。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">すべてのガイドを閲覧</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="足">
+                <a href="../../../#support">サポート</a>
+                <a href="../../../guide.html">ユーザーガイド</a>
+                <a href="../../../privacy-policy.html">プライバシー</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="vi"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Cách sao lưu và khôi phục Live Photo từ NAS | TorchPhoto</title>
+    <meta name="description" content="Giữ hình ảnh và MOV yên tĩnh cùng nhau trên NAS của bạn, kết hợp chúng trong TorchPhoto PRO, và kiểm tra Live Photo được khôi phục trong Apple Photos.">
+    <link rel="canonical" href="https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:title" content="Cách sao lưu và khôi phục Live Photo từ NAS | TorchPhoto">
+    <meta property="og:description" content="Giữ hình ảnh và MOV yên tĩnh cùng nhau trên NAS của bạn, kết hợp chúng trong TorchPhoto PRO, và kiểm tra Live Photo được khôi phục trong Apple Photos.">
+    <meta property="og:url" content="https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Cách sao lưu và khôi phục Live Photo từ NAS",
+      "description": "Giữ hình ảnh và MOV yên tĩnh cùng nhau trên NAS của bạn, kết hợp chúng trong TorchPhoto PRO, và kiểm tra Live Photo được khôi phục trong Apple Photos.",
+      "url": "https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/"
+      },
+      "inLanguage": "vi",
+      "articleSection": "Backup",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      },
+      "image": "https://torchphoto.com/blog/assets/live-photo-pair.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home Đôi",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cách sao lưu và khôi phục Live Photo từ NAS",
+          "item": "https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/back-up-live-photos-to-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/back-up-live-photos-to-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip to content (Đến đến nội dung)</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Navigation chính">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">tính năng</a></li>
+                <li><a href="../../../#screenshots">Screenshots</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">Hỗ trợ</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Download trên App Store">Download</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Ngôn ngữ: Tiếng Việt"><span class="blog-current-language">Tiếng Việt</span></summary><div class="blog-language-menu"><a href="../../back-up-live-photos-to-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/back-up-live-photos-to-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/back-up-live-photos-to-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/back-up-live-photos-to-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/back-up-live-photos-to-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/back-up-live-photos-to-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/back-up-live-photos-to-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/back-up-live-photos-to-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/back-up-live-photos-to-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/back-up-live-photos-to-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/back-up-live-photos-to-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/back-up-live-photos-to-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/back-up-live-photos-to-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/back-up-live-photos-to-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/back-up-live-photos-to-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/back-up-live-photos-to-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/back-up-live-photos-to-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/back-up-live-photos-to-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/back-up-live-photos-to-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/back-up-live-photos-to-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/back-up-live-photos-to-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/back-up-live-photos-to-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/back-up-live-photos-to-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/back-up-live-photos-to-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/back-up-live-photos-to-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/back-up-live-photos-to-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/back-up-live-photos-to-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/back-up-live-photos-to-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/back-up-live-photos-to-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="./" hreflang="vi" lang="vi" dir="auto" aria-current="page">Tiếng Việt</a><a href="../../zh-hans/back-up-live-photos-to-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/back-up-live-photos-to-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Menu mở" data-open-label="Menu mở" data-close-label="Menu gần"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Bánh mì">
+                        <ol>
+                            <li><a href="../../../">Home Đôi</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Khôi phục và khôi phục</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Cách sao lưu và khôi phục Live Photo từ NAS</h1>
+                    <p class="article-lead">Giữ cả hai phần của mỗi Live Photo trong cùng một thư mục NAS, với tên tương ứng trước khi mở rộng. Với JPEG chuyển đổi được bật, một cặp có thể là IMG_4821.JPG và IMG_4821.MOV. TorchPhoto PRO có thể cặp các tệp tương thích và lưu một cặp hợp lệ trở lại Apple Photos.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">trên trang này</h2>
+                        <ul>
+                        <li><a href="#save-both-files-from-the-same-capture">Lưu cả hai tệp từ cùng một bản ghi</a></li>
+                        <li><a href="#pair-and-restore-the-files-in-torchphoto-pro">Cặp và khôi phục các tập tin trong TorchPhoto PRO</a></li>
+                        <li><a href="#troubleshoot-a-still-that-won-t-move">Giải quyết một cái dừng mà sẽ không di chuyển</a></li>
+                        <li><a href="#use-the-right-shortcut-or-mac-export">Sử dụng shortcut hoặc Mac xuất khẩu</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="save-both-files-from-the-same-capture">Lưu cả hai tệp từ cùng một bản ghi</h2>
+                <p>Trên trang tải lên TorchPhoto, bật tải lên Live Photo Video. chọn một Live Photo được biết và sao chép nó vào thư mục thử nghiệm. nếu chuyển đổi HEIC → JPG đang chạy, kiểm tra cho JPG và phù hợp với MOV. Với nó, nó vẫn có thể giữ định dạng nguồn của nó, chẳng hạn như HEIC. Nếu bạn cần một bản sao lưu không thay đổi, sử dụng một xuất khẩu không thay đổi gốc và kiểm tra dòng công việc này riêng biệt.</p>
+                <pre><code>Family/2026/08/
+  IMG_4821.JPG
+  IMG_4821.MOV</code></pre>
+                <p>Giữ clip động cơ ban đầu với bản thân mình.Tương thích tên file giúp người xem tìm bạn đồng hành.Thay đổi một video không liên quan để phù hợp với một bức ảnh không cho nó các thuộc tính của một Live Photo có hiệu lực.Giới thiệu cả hai bạn đồng hành nếu bạn di chuyển thư mục hoặc thay đổi kế hoạch đặt tên của nó.</p>
+                <figure class="article-figure figure-pair">
+                    <div class="figure-images">
+                        <img src="../../assets/live-photo-files.webp" alt="TorchPhoto thư mục hiển thị các hình ảnh vẫn riêng biệt và tệp MOV" width="450" height="976" loading="lazy" decoding="async">
+                        <img src="../../assets/live-photo-pair.webp" alt="Cũng một thư mục với các tệp đồng hành được hiển thị như các mục được vẽ" width="450" height="976" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption>Tách các tập tin ảnh và video trong một thư mục TorchPhoto, sau đó là dạng xem nhóm với Ghép nối video được kích hoạt.</figcaption>
+                </figure>
+                <h2 id="pair-and-restore-the-files-in-torchphoto-pro">Cặp và khôi phục các tập tin trong TorchPhoto PRO</h2>
+                <ol>
+                <li>Kết nối với NAS và xác nhận tài khoản có thể đọc cả hai tệp gốc.</li>
+                <li>Nhấn vào Cài đặt → Cài đặt phương tiện truyền thông → Ghép nối video trong TorchPhoto PRO. Mở lối tiếp tục và nhấn vào điều khiển kết nối trong trình duyệt.</li>
+                <li>Nhấn và giữ video được chơi, sau đó chọn Lưu ảnh trực tiếp.</li>
+                <li>Mở mục được lưu trong Apple Photos và nhấn và giữ nó. kiểm tra rằng nó chơi động tác bạn mong đợi. làm điều này một lần cho mỗi dòng công việc xuất khẩu hoặc tải lên bạn dự định sử dụng.</li>
+                </ol>
+                <h2 id="troubleshoot-a-still-that-won-t-move">Giải quyết một cái dừng mà sẽ không di chuyển</h2>
+                <p>Nếu MOV bị mất từ máy chủ, hãy kiểm tra tùy chọn tải Live Photo và sao chép cả hai phần từ thư viện. nếu cả hai tệp tồn tại nhưng điều khiển cặp lại không có, so sánh tên cơ sở và thư mục mẹ. Sau khi cặp lại được bật, MOV phù hợp có thể đạt được thông qua trình duyệt ảnh thay vì xuất hiện như một mục thứ hai trong mạng.</p>
+                <p>Nếu điều khiển cặp hoạt động nhưng lưu trữ thất bại, hãy chắc chắn rằng máy chủ có thể truy cập, cả hai tệp đều có thể đọc và TorchPhoto có thể lưu vào Ảnh. Các nhãn nhỏ được ẩn có thể giúp bạn tìm thấy những gì vẫn còn trong khi máy chủ đang ở dưới.</p>
+                <h2 id="use-the-right-shortcut-or-mac-export">Sử dụng shortcut hoặc Mac xuất khẩu</h2>
+                <p>Tải lên bởi Date đọc các mục được phép từ thư viện ảnh của bạn và theo tùy chọn video Live Photo được lưu. Tải lên Các tập tin nhận được bất kỳ hành động trước đó cung cấp. Nó có thể nhóm phù hợp với các tập tin vẫn và chuyển động khi cả hai được thông qua và tùy chọn video được bật. Nếu nó chỉ nhận được một vẫn, không có tập tin chuyển động để tải lên. Trên Mac, Photos’ Export Unmodified Original xuất một Live Photo như tách biệt vẫn và các tập tin video. Kiểm tra một phục hồi khi thêm các tập tin từ một nguồn mới.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Tài liệu</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#Live-Photo-Pairing">TorchPhoto Live Photo Đánh giá hướng dẫn</a></li>
+                    <li><a href="../../../guide.html#Save-Live-Photo">TorchPhoto Lưu ảnh trực tiếp hướng dẫn</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/photos/pht6e157c5f/mac">Hướng dẫn xuất khẩu Apple Photos</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Hướng dẫn liên quan</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">Cách sao lưu ảnh iPhone lên NAS</a></h3>
+                    <p>Sao chép hình ảnh và video iPhone vào một NAS, chọn một điểm đến an toàn, kiểm tra tải lên và khôi phục một mẫu nhỏ trước khi dựa vào sao lưu của bạn.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../automate-iphone-nas-backups-with-shortcuts/">Tự động sao lưu ảnh iPhone đến một NAS với Shortcuts</a></h3>
+                    <p>Thiết lập sao lưu dựa trên ngày của TorchPhoto PRO trong iOS Shortcuts, kiểm tra điểm đến và tải lên các bản ghi, và phục hồi một ngày bị mất.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 phút đọc</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">Làm thế nào để xác minh sao lưu ảnh NAS và khôi phục nó cho iPhone</a></h3>
+                    <p>Kiểm tra sao lưu ảnh NAS của bạn bằng cách khôi phục một still, video và Live Photo vào iPhone. Tìm hiểu những gì đăng tải và các bản ghi nhỏ thực sự xác minh.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Tìm tất cả nội dung bởi guides</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="chân">
+                <a href="../../../#support">Hỗ trợ</a>
+                <a href="../../../guide.html">Hướng dẫn người dùng</a>
+                <a href="../../../privacy-policy.html">Tính riêng tư</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

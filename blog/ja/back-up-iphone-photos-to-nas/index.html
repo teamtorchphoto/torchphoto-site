@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone の写真を NAS にバックアップする方法 | TorchPhoto</title>
+    <meta name="description" content="iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。">
+    <link rel="canonical" href="https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="iPhone の写真を NAS にバックアップする方法 | TorchPhoto">
+    <meta property="og:description" content="iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。">
+    <meta property="og:url" content="https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iPhone の写真を NAS にバックアップする方法",
+      "description": "iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。",
+      "url": "https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/"
+      },
+      "inLanguage": "ja",
+      "articleSection": "バックアップ",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム >",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://torchphoto.com/blog/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iPhone の写真を NAS にバックアップする方法",
+          "item": "https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/back-up-iphone-photos-to-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/back-up-iphone-photos-to-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">コンテンツへのスキー</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主な航海">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特徴</a></li>
+                <li><a href="../../../#screenshots">スクリーンショット</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">サポート</a></li>
+                <li><a href="../" aria-current="location">ブログ</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Storeからダウンロード">ダウンロード</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="言語: 日本語"><span class="blog-current-language">日本語</span></summary><div class="blog-language-menu"><a href="../../back-up-iphone-photos-to-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/back-up-iphone-photos-to-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/back-up-iphone-photos-to-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/back-up-iphone-photos-to-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/back-up-iphone-photos-to-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/back-up-iphone-photos-to-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/back-up-iphone-photos-to-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/back-up-iphone-photos-to-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/back-up-iphone-photos-to-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/back-up-iphone-photos-to-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/back-up-iphone-photos-to-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/back-up-iphone-photos-to-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/back-up-iphone-photos-to-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/back-up-iphone-photos-to-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/back-up-iphone-photos-to-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="./" hreflang="ja" lang="ja" dir="auto" aria-current="page">日本語</a><a href="../../ko/back-up-iphone-photos-to-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/back-up-iphone-photos-to-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/back-up-iphone-photos-to-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/back-up-iphone-photos-to-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/back-up-iphone-photos-to-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/back-up-iphone-photos-to-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/back-up-iphone-photos-to-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/back-up-iphone-photos-to-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/back-up-iphone-photos-to-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/back-up-iphone-photos-to-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/back-up-iphone-photos-to-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/back-up-iphone-photos-to-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/back-up-iphone-photos-to-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/back-up-iphone-photos-to-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/back-up-iphone-photos-to-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/back-up-iphone-photos-to-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="メニューを開く" data-open-label="メニューを開く" data-close-label="メニューを閉じる"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="ブレイク">
+                        <ol>
+                            <li><a href="../../../">ホーム &gt;</a></li>
+                            <li><a href="../">ブログ</a></li>
+                            <li><a href="../#backup">復元・復元</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>iPhone の写真を NAS にバックアップする方法</h1>
+                    <p class="article-lead">NAS上の書くフォルダーに接続し、iPhoneから小さなバッチをアップロードし、目的地からいくつかのファイルを開いて復元します。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目次</h2>
+                        <ul>
+                        <li><a href="#give-uploads-their-own-folder">自分のフォルダーをアップロードする</a></li>
+                        <li><a href="#upload-a-batch-small-enough-to-check">チェックするのに十分に小さなバッチをアップロード</a></li>
+                        <li><a href="#open-a-copy-from-the-destination">目的地からコピーを開く</a></li>
+                        <li><a href="#set-a-routine-you-can-check">チェックできるルーチンを作成する</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="give-uploads-their-own-folder">自分のフォルダーをアップロードする</h2>
+                <p>写真/来る/アレックス-iPhoneのような目的地を作成します. 別々のフォルダーは、ファミリーアーカイブから新しいアップロードを保持し、どのファイルがどの電話から来たかを明確にします. アカウントを読み、このフォルダーへのアクセスを書きます. 主なアーカイブだけを見ている家族のメンバーは、読むアクセスを持つ別のアカウントを使用することができます。</p>
+                <p>ホーム Wi-Fi では、既に NAS が提供しているプロトコルで TorchPhoto にサーバーを追加します. 典型的な SMB 設定には、NAS アドレス、アカウント認証および株式名、および出発点として望むサブフォルダーが必要です. 目的地を開いて、転送を開始する前にそのコンテンツを見ることができることを確認します。</p>
+                <h2 id="upload-a-batch-small-enough-to-check">チェックするのに十分に小さなバッチをアップロード</h2>
+                <ol>
+                <li>最新の写真、音声の動画、1つのライブ写真は3つの異なるリセットケースをカバーします。</li>
+                <li>アップロード画面を開きます. NAS、目的地、テスト項目を選択します. メディアオプションをレビューします. 動作コンポーネントが欲しい場合はライブ写真ビデオをアップロードできます. ソースファイル形式を保存したい場合は、アップロード前に HEIC → JPG を変換することをレビューします。</li>
+                <li>安定したWi-Fiでスタートします. 大手転送のために前面にTorchPhotoを保持します. Wi-Fiがダウンロードされたときにマニュアルアップロードを停止する場合は、アップロード画面のWi-Fi設定のみを使用します。</li>
+                <li>アップロードログとNASフォルダーをチェックします. スカイプされたファイルは、既存のものを見るために迅速に呼びかけます. ライブ写真の場合は、2つのコンポーネントを期待すると、両方を要求しました。</li>
+                </ol>
+                <h2 id="open-a-copy-from-the-destination">目的地からコピーを開く</h2>
+                <p>完全解像度の写真を開いて、NASから音声でビデオを再生し、お好みは2番目のデバイスから。写真のサイズをチェックし、予想されるものに反して日付を撮影します。次に、あなたが信頼する予定のワークフローを使用して写真にサンプルを保存します。TorchPhotoのトンネルは、アイテムを見つけるのに役立ちます。</p>
+                <aside class="note"><strong>空間の掃除前</strong><p>オリジナル NAS をチェックして、置き換えられないファイルの別の独立したコピーを作成するまで iPhone のコピーを保持します. iCloud Photos が有効になった場合、写真のアイテムを削除すると、図書館を使用して他のデバイスにその削除を同期します。</p></aside>
+                <h2 id="set-a-routine-you-can-check">チェックできるルーチンを作成する</h2>
+                <p>サンプルが通過した後、バッチで古い月を転送し、移動する前に各バッチを検討します。継続的な撮影には、マニュアルの日付ランキングを使用したり、TorchPhoto PROで日付ベースの短縮をスケジュールしてください。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">ドキュメンタリー</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#upload-backup">トークフォトアップロードガイド</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">関連ガイド</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">NAS写真のバックアップを確認し、iPhoneに復元する方法</a></h3>
+                    <p>あなたのNAS写真のバックアップをテストして、iPhoneに静かな、ビデオ、ライブ写真を復元します。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">Live Photos を NAS にバックアップして復元する方法</a></h3>
+                    <p>あなたのNASで静かな画像とMOVを組み合わせて、TorchPhoto PROでそれらをカップルし、Apple Photosでリセットされたライブ写真を確認します。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約2分</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">画像フォルダーにiPhoneを接続するSynology NASのSMB</a></h3>
+                    <p>iPhone 用の Synology SMB 写真共有を設定します. 最初のアップロード前に、共有名、DSM 許可、TorchPhoto ルートパスを確認してください。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">すべてのガイドを閲覧</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="足">
+                <a href="../../../#support">サポート</a>
+                <a href="../../../guide.html">ユーザーガイド</a>
+                <a href="../../../privacy-policy.html">プライバシー</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

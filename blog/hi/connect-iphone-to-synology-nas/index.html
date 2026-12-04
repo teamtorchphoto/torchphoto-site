@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="hi"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>SMB के माध्यम से Synology NAS फोटो फ़ोल्डर में iPhone को कनेक्ट करें | TorchPhoto</title>
+    <meta name="description" content="iPhone के लिए Synology SMB फोटो शेयर स्थापित करें. पहले अपलोड करने से पहले शेयर नाम, DSM अनुमति और TorchPhoto रूट मार्ग की जांच करें.">
+    <link rel="canonical" href="https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="hi_IN">
+    <meta property="og:title" content="SMB के माध्यम से Synology NAS फोटो फ़ोल्डर में iPhone को कनेक्ट करें | TorchPhoto">
+    <meta property="og:description" content="iPhone के लिए Synology SMB फोटो शेयर स्थापित करें. पहले अपलोड करने से पहले शेयर नाम, DSM अनुमति और TorchPhoto रूट मार्ग की जांच करें.">
+    <meta property="og:url" content="https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "SMB के माध्यम से Synology NAS फोटो फ़ोल्डर में iPhone को कनेक्ट करें",
+      "description": "iPhone के लिए Synology SMB फोटो शेयर स्थापित करें. पहले अपलोड करने से पहले शेयर नाम, DSM अनुमति और TorchPhoto रूट मार्ग की जांच करें.",
+      "url": "https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/"
+      },
+      "inLanguage": "hi",
+      "articleSection": "कनेक्शन",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "घर",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ब्लॉग",
+          "item": "https://torchphoto.com/blog/hi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SMB के माध्यम से Synology NAS फोटो फ़ोल्डर में iPhone को कनेक्ट करें",
+          "item": "https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/connect-iphone-to-synology-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/connect-iphone-to-synology-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">स्काइप में सामग्री</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="मुख्य नाविगेशन">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">विशेषताएं</a></li>
+                <li><a href="../../../#screenshots">स्क्रीनशॉट</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">समर्थन</a></li>
+                <li><a href="../" aria-current="location">ब्लॉग</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store से डाउनलोड करें">डाउनलोड करें</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="भाषा: हिन्दी"><span class="blog-current-language">हिन्दी</span></summary><div class="blog-language-menu"><a href="../../connect-iphone-to-synology-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/connect-iphone-to-synology-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/connect-iphone-to-synology-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/connect-iphone-to-synology-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/connect-iphone-to-synology-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/connect-iphone-to-synology-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/connect-iphone-to-synology-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/connect-iphone-to-synology-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/connect-iphone-to-synology-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/connect-iphone-to-synology-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/connect-iphone-to-synology-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="./" hreflang="hi" lang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="../../hu/connect-iphone-to-synology-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/connect-iphone-to-synology-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/connect-iphone-to-synology-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/connect-iphone-to-synology-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/connect-iphone-to-synology-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/connect-iphone-to-synology-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/connect-iphone-to-synology-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/connect-iphone-to-synology-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/connect-iphone-to-synology-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/connect-iphone-to-synology-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/connect-iphone-to-synology-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/connect-iphone-to-synology-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/connect-iphone-to-synology-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/connect-iphone-to-synology-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/connect-iphone-to-synology-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/connect-iphone-to-synology-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/connect-iphone-to-synology-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/connect-iphone-to-synology-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/connect-iphone-to-synology-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/connect-iphone-to-synology-nas/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="खुले मेनू" data-open-label="खुले मेनू" data-close-label="मेनू के करीब"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="ब्रेडक्रॉब">
+                        <ol>
+                            <li><a href="../../../">घर</a></li>
+                            <li><a href="../">ब्लॉग</a></li>
+                            <li><a href="../#connections">अपने नास को कनेक्ट करें</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>SMB के माध्यम से Synology NAS फोटो फ़ोल्डर में iPhone को कनेक्ट करें</h1>
+                    <p class="article-lead">Synology DSM में SMB को सक्षम करें, फोटो शेयर के लिए एक नियमित NAS खाता एक्सेस प्रदान करें, और अपने iPhone से एक ही खाता का परीक्षण करें. एक बार शेयर स्वयं काम करता है, TorchPhoto में रूट मार्ग की शुरुआत के रूप में इसका नाम उपयोग करें.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">इस पृष्ठ पर</h2>
+                        <ul>
+                        <li><a href="#prepare-the-share-in-dsm">DSM में शेयर तैयार करें</a></li>
+                        <li><a href="#check-it-from-the-iphone-first">पहले आईफोन से जांचें</a></li>
+                        <li><a href="#add-the-same-connection-in-torchphoto">TorchPhoto में एक ही कनेक्शन जोड़ें</a></li>
+                        <li><a href="#match-the-fix-to-the-symptom">लक्षण के लिए ठीक करें</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="prepare-the-share-in-dsm">DSM में शेयर तैयार करें</h2>
+                <p>DSM 7 के लिए, Control Panel → File Services → SMB खोलें और सुनिश्चित करें कि SMB सक्षम है. Shared Folder में, उस हिस्से की पहचान करें जिसे आप वास्तव में उपयोग करना चाहते हैं. FamilyPhotos नामक एक हिस्से में नए फोन अपलोड के लिए एक आने वाला फ़ोल्डर शामिल हो सकता है. इन उदाहरणों में अलग-अलग नामों का उपयोग किया जाता है ताकि इसमें एक फ़ोल्डर से हिस्से को बताना आसान हो.</p>
+                <p>फोन के लिए एक गैर-प्रबंधक DSM खाता का उपयोग करें. एक देखने-केवल साझा करने या पढ़ने/लेखन पहुंच जहां अपलोडों को लैंड करना चाहिए. यदि आप Synology Photos का उपयोग करते हैं, तो देखें कि फ़ोल्डर या साझा स्थान वास्तव में आपके द्वारा आवश्यक फ़ाइलों को पकड़ता है. Synology Photos में एक एल्बम नाम SMB साझा या निर्देशिका मार्ग से अलग हो सकता है.</p>
+                <h2 id="check-it-from-the-iphone-first">पहले आईफोन से जांचें</h2>
+                <ol>
+                <li>घर के वाई-फाई से कनेक्ट करें जो एनएएस तक पहुंच सकता है. इसका वर्तमान स्थानीय पता, उदाहरण के लिए smb://192.168.1.20 का उपयोग करें.</li>
+                <li>फ़ाइलों में, ब्राउज़ करें → अधिक → सर्वर से कनेक्ट करें. पंजीकृत उपयोगकर्ता का चयन करें और उसी DSM क्रेडिट का उपयोग करें जिसे आप TorchPhoto दे देंगे.</li>
+                <li>यदि आप अपलोड करने की योजना बना रहे हैं, तो एक उपलब्ध परीक्षण फ़ोल्डर बनाएं या लिखने के लिए पहुंच की जांच करने के लिए इच्छित गंतव्य में एक छोटा सा नमूना फ़ाइल कॉपी करें।</li>
+                </ol>
+                <h2 id="add-the-same-connection-in-torchphoto">TorchPhoto में एक ही कनेक्शन जोड़ें</h2>
+                <p>SMB का चयन करें, पता और खाता दर्ज करें, और शेयर नाम के साथ रूट मार्ग शुरू करें. FamilyPhotos/Incoming scopes की एक जड़ उस उप फ़ोल्डर में ब्राउज़ करती है. FamilyPhotos का उपयोग करें यदि आप पूरे शेयर को ब्राउज़ करना चाहते हैं. /volume1/FamilyPhotos जैसे सर्वर-साइड मार्ग एक DSM स्टोरेज मार्ग है. एक SMB क्लाइंट प्रकाशित शेयर नाम से काम करता है.</p>
+                <p>कनेक्शन का परीक्षण करें, इसे सहेजें और स्थानीय नेटवर्क एक्सेस प्रदान करें यदि आईओएस अनुरोध करता है. एक बार फ़ोल्डर खोलने के बाद, छोटे नमूने के लिए ट्यूबनियल उत्पन्न करें या एक परीक्षण अपलोड करें और DSM फ़ाइल स्टेशन में फ़ाइल की पुष्टि करें.</p>
+                <h2 id="match-the-fix-to-the-symptom">लक्षण के लिए ठीक करें</h2>
+                <p>NAS समय बाहर: वर्तमान पता, नेटवर्क और एसएमबी सेवा की जांच करें. लॉगिन सफल होता है लेकिन फ़ोल्डर खाली होते हैं: रूट मार्ग की जांच करें, साझा करने की अनुमति दें और क्या फ़ोल्डर में समर्थित मीडिया शामिल है. फ़ाइलों को पढ़ा जा सकता है लेकिन TorchPhoto अपलोड नहीं कर सकता: सटीक लक्ष्य उपफ़ोल्डर पर एक ही खाते का उपयोग करके लिखने के लिए पहुंच की पुष्टि करें.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">दस्तावेज</h2>
+                        <ul>
+                    <li><a href="https://kb.synology.com/en-us/DSM/tutorial/access_nas_from_mac">Synology की DSM SMB सेटअप</a></li>
+                    <li><a href="https://support.apple.com/en-lamr/guide/iphone/iphe9aff429a/27/ios/27">Apple के निर्देशक फ़ाइलों को एक सर्वर से कनेक्ट करने के लिए</a></li>
+                    <li><a href="../../../guide.html#add-a-server">TorchPhoto सर्वर सेटअप</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">संबंधित गाइड</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 मिनट पढ़ने के लिए</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">iPhone की फ़ोटो का NAS पर बैकअप कैसे लें</a></h3>
+                    <p>iPhone की तस्वीरों और वीडियो को एक NAS में कॉपी करें, एक सुरक्षित गंतव्य चुनें, अपलोड की पुष्टि करें, और अपने बैकअप पर भरोसा करने से पहले एक छोटा सा नमूना पुनर्स्थापित करें।</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 मिनट पढ़ने के लिए</p>
+                    <h3><a href="../fix-iphone-nas-connection-problems/">iPhone अपने NAS से कनेक्ट नहीं कर सकता है?</a></h3>
+                    <p>आईफोन-एनएएस टाइम-आउट, अस्वीकार किए गए लॉगिन, खाली एसएमबी शेयर या एक कदम-दर-चरण चेकलिस्ट और दूसरे ग्राहक परीक्षण के साथ अपलोड करने में विफलता का निदान करें।</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 मिनट पढ़ने के लिए</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">iPhone पर घर से दूर NAS तस्वीरों तक पहुंचने के लिए कैसे</a></h3>
+                    <p>iPhone से एक निजी NAS हिस्से तक पहुंचने के लिए एक विश्वसनीय VPN का उपयोग करें, इसे मोबाइल पर परीक्षण करें, और समय के लिए ऑफ़लाइन ट्यूमबैक तैयार करें जब NAS उपलब्ध नहीं है।</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">सभी गाइडों का सर्वेक्षण करें</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="पैर">
+                <a href="../../../#support">समर्थन</a>
+                <a href="../../../guide.html">उपयोगकर्ता गाइड</a>
+                <a href="../../../privacy-policy.html">गोपनीयता</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

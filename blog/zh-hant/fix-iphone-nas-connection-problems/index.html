@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone 無法連線到 NAS? 找出它在哪裡失敗 | TorchPhoto</title>
+    <meta name="description" content="診斷 iPhone-to-NAS 時間,拒絕登入,空的 SMB 共享或未成功上傳,並透過步驟檢查列表和第二客戶端測試。">
+    <link rel="canonical" href="https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="iPhone 無法連線到 NAS? 找出它在哪裡失敗 | TorchPhoto">
+    <meta property="og:description" content="診斷 iPhone-to-NAS 時間,拒絕登入,空的 SMB 共享或未成功上傳,並透過步驟檢查列表和第二客戶端測試。">
+    <meta property="og:url" content="https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iPhone 無法連線到 NAS? 找出它在哪裡失敗",
+      "description": "診斷 iPhone-to-NAS 時間,拒絕登入,空的 SMB 共享或未成功上傳,並透過步驟檢查列表和第二客戶端測試。",
+      "url": "https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/"
+      },
+      "inLanguage": "zh-Hant",
+      "articleSection": "麻煩解決",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "家",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "部落格",
+          "item": "https://torchphoto.com/blog/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iPhone 無法連線到 NAS? 找出它在哪裡失敗",
+          "item": "https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/fix-iphone-nas-connection-problems/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/fix-iphone-nas-connection-problems/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">滑到內容</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主要航行">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特性</a></li>
+                <li><a href="../../../#screenshots">螢幕截圖</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">支援</a></li>
+                <li><a href="../" aria-current="location">部落格</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="下載在App Store">下載</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="語言: 繁體中文"><span class="blog-current-language">繁體中文</span></summary><div class="blog-language-menu"><a href="../../fix-iphone-nas-connection-problems/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/fix-iphone-nas-connection-problems/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/fix-iphone-nas-connection-problems/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/fix-iphone-nas-connection-problems/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/fix-iphone-nas-connection-problems/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/fix-iphone-nas-connection-problems/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/fix-iphone-nas-connection-problems/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/fix-iphone-nas-connection-problems/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/fix-iphone-nas-connection-problems/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/fix-iphone-nas-connection-problems/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/fix-iphone-nas-connection-problems/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/fix-iphone-nas-connection-problems/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/fix-iphone-nas-connection-problems/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/fix-iphone-nas-connection-problems/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/fix-iphone-nas-connection-problems/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/fix-iphone-nas-connection-problems/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/fix-iphone-nas-connection-problems/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/fix-iphone-nas-connection-problems/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/fix-iphone-nas-connection-problems/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/fix-iphone-nas-connection-problems/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/fix-iphone-nas-connection-problems/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/fix-iphone-nas-connection-problems/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/fix-iphone-nas-connection-problems/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/fix-iphone-nas-connection-problems/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/fix-iphone-nas-connection-problems/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/fix-iphone-nas-connection-problems/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/fix-iphone-nas-connection-problems/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/fix-iphone-nas-connection-problems/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/fix-iphone-nas-connection-problems/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/fix-iphone-nas-connection-problems/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/fix-iphone-nas-connection-problems/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="./" hreflang="zh-Hant" lang="zh-Hant" dir="auto" aria-current="page">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="開啟選單" data-open-label="開啟選單" data-close-label="關閉選單"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="布萊德克魯姆">
+                        <ol>
+                            <li><a href="../../../">家</a></li>
+                            <li><a href="../">部落格</a></li>
+                            <li><a href="../#troubleshooting">解決一個問題</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>iPhone 無法連線到 NAS? 找出它在哪裡失敗</h1>
+                    <p class="article-lead">識別失敗的第一步:到達NAS,登入,列出資料夾,開啟原件或寫檔案。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目錄</h2>
+                        <ul>
+                        <li><a href="#a-timeout-usually-starts-with-reachability">時間出發通常以可訪問性開始</a></li>
+                        <li><a href="#a-rejected-login-points-to-the-account-or-service">拒絕登入點到帳戶或服務</a></li>
+                        <li><a href="#a-blank-folder-points-to-the-path-or-display">白色資料夾點到路徑或顯示</a></li>
+                        <li><a href="#a-preview-opens-but-the-original-or-upload-fails">預覽開啟,但原始或上傳失敗</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="a-timeout-usually-starts-with-reachability">時間出發通常以可訪問性開始</h2>
+                <p>確認 NAS 已醒來,其地址已保持相同,所選擇的服務正在執行。 嘗試您的普通家庭 Wi-Fi. 客人 Wi-Fi 經常隔離裝置. 如果 TorchPhoto 已被拒絕訪問本地網路, 開啟設定 → 隱私和安全 → 本地網路並允許它。</p>
+                <p>如果它只會失敗,請單獨測試VPN路線和地址。 成功連線到路由器的VPN顯示隧道已經上臺。</p>
+                <h2 id="a-rejected-login-points-to-the-account-or-service">拒絕登入點到帳戶或服務</h2>
+                <p>符合所選擇的協議和埠與 NAS 設定. SMB 的,測試相同的 NAS 使用者名稱和密碼在 iPhone 的檔案應用程式與連線到伺服器 → 註冊使用者. 對於其他協議,測試與客戶端為相同的服務。</p>
+                <p>如果第二個客戶端也失敗,請專注於伺服器服務和帳戶;如果成功,則在 TorchPhoto 中比較協議、地址、港口和使用者名稱;同時更改一個欄位,以便您可以看到什麼是區別。</p>
+                <h2 id="a-blank-folder-points-to-the-path-or-display">白色資料夾點到路徑或顯示</h2>
+                <p>如果您設定一個特定股份的 SMB 根,則確認它以股份名稱和投票匹配開始;對於另一個協議,確認帳戶實際上看到什麼根;開啟已知支援 JPEG 的資料夾;如果帳戶列出其他客戶端中的檔案,但 TorchPhoto 畫廊是空的,請檢查所選擇的資料夾、媒體過濾器和小組發行狀態。</p>
+                <h2 id="a-preview-opens-but-the-original-or-upload-fails">預覽開啟,但原始或上傳失敗</h2>
+                <ul>
+                <li>圖示可見,原始不可用:試試在Wi-Fi上手動原始下載。 檢查 NAS 可訪問,原始仍處於儲存途徑,並獲得閱讀許可。</li>
+                <li>閱讀作品,上傳錯誤:試著在同一帳戶的目的地寫下一個小測試檔案。</li>
+                <li>只有大轉移失敗:確認一個小原始開端,然後測試穩定的Wi-Fi,可用的裝置空間和前方操作。</li>
+                </ul>
+                <p>保持錯誤訊息並注意到失敗的準確階段. 如果您聯絡支援,則包含協議、iOS 和 NAS 版本以及是否透過了第二個客戶端。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">文件</h2>
+                        <ul>
+                    <li><a href="https://support.apple.com/en-us/102229">蘋果的路由器關於本地網路許可</a></li>
+                    <li><a href="https://support.apple.com/en-lamr/guide/iphone/iphe9aff429a/27/ios/27">蘋果的指南如何將檔案連線到伺服器</a></li>
+                    <li><a href="../../../guide.html#add-a-server">影象伺服器設定</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">相關指南</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">將 iPhone 連線到 Synology NAS 照片資料夾,透過 SMB</a></h3>
+                    <p>設定 iPhone 的 Synology SMB 照片共享. 在您的第一次上傳之前,請檢查股份名、 DSM 許可和 TorchPhoto 根路徑。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../connect-iphone-to-qnap-nas/">將 iPhone 連線到 QNAP NAS 照片共享 SMB</a></h3>
+                    <p>將 TorchPhoto 連線到 QNAP QTS 照片共享,提供小閱讀/寫作測試和可瀏覽但無法上傳的帳戶的實用修復。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone 上看不到 NAS 照片縮圖？先檢查這些設定</a></h3>
+                    <p>在 TorchPhoto 中修復白色、缺少或混亂的預覽. 檢視原始、小型、離線儲存和路徑變更在已知資料夾中。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">檢視所有指南</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="腳">
+                <a href="../../../#support">支援</a>
+                <a href="../../../guide.html">使用者指南</a>
+                <a href="../../../privacy-policy.html">隱私</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

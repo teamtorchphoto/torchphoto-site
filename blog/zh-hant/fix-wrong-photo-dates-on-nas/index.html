@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>為什麼NAS照片顯示覆制後錯誤的日期 | TorchPhoto</title>
+    <meta name="description" content="查詢時間表是否使用照片的內建拍攝日期或NAS修改日期。">
+    <link rel="canonical" href="https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="為什麼NAS照片顯示覆制後錯誤的日期 | TorchPhoto">
+    <meta property="og:description" content="查詢時間表是否使用照片的內建拍攝日期或NAS修改日期。">
+    <meta property="og:url" content="https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "為什麼NAS照片顯示覆制後錯誤的日期",
+      "description": "查詢時間表是否使用照片的內建拍攝日期或NAS修改日期。",
+      "url": "https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/"
+      },
+      "inLanguage": "zh-Hant",
+      "articleSection": "麻煩解決",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "家",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "部落格",
+          "item": "https://torchphoto.com/blog/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "為什麼NAS照片顯示覆制後錯誤的日期",
+          "item": "https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/fix-wrong-photo-dates-on-nas/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/fix-wrong-photo-dates-on-nas/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">滑到內容</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="主要航行">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">特性</a></li>
+                <li><a href="../../../#screenshots">螢幕截圖</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">支援</a></li>
+                <li><a href="../" aria-current="location">部落格</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="下載在App Store">下載</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="語言: 繁體中文"><span class="blog-current-language">繁體中文</span></summary><div class="blog-language-menu"><a href="../../fix-wrong-photo-dates-on-nas/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/fix-wrong-photo-dates-on-nas/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/fix-wrong-photo-dates-on-nas/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/fix-wrong-photo-dates-on-nas/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/fix-wrong-photo-dates-on-nas/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/fix-wrong-photo-dates-on-nas/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/fix-wrong-photo-dates-on-nas/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/fix-wrong-photo-dates-on-nas/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/fix-wrong-photo-dates-on-nas/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/fix-wrong-photo-dates-on-nas/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/fix-wrong-photo-dates-on-nas/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/fix-wrong-photo-dates-on-nas/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/fix-wrong-photo-dates-on-nas/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/fix-wrong-photo-dates-on-nas/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/fix-wrong-photo-dates-on-nas/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/fix-wrong-photo-dates-on-nas/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/fix-wrong-photo-dates-on-nas/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/fix-wrong-photo-dates-on-nas/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/fix-wrong-photo-dates-on-nas/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/fix-wrong-photo-dates-on-nas/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/fix-wrong-photo-dates-on-nas/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/fix-wrong-photo-dates-on-nas/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/fix-wrong-photo-dates-on-nas/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/fix-wrong-photo-dates-on-nas/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/fix-wrong-photo-dates-on-nas/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/fix-wrong-photo-dates-on-nas/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/fix-wrong-photo-dates-on-nas/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/fix-wrong-photo-dates-on-nas/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/fix-wrong-photo-dates-on-nas/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/fix-wrong-photo-dates-on-nas/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/fix-wrong-photo-dates-on-nas/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="./" hreflang="zh-Hant" lang="zh-Hant" dir="auto" aria-current="page">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="開啟選單" data-open-label="開啟選單" data-close-label="關閉選單"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="布萊德克魯姆">
+                        <ol>
+                            <li><a href="../../../">家</a></li>
+                            <li><a href="../">部落格</a></li>
+                            <li><a href="../#troubleshooting">解決一個問題</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>為什麼NAS照片顯示覆制後錯誤的日期</h1>
+                    <p class="article-lead">一個 NAS 檔案可能有一個新的修改日期,即使其內建拍攝日期沒有變化。TorchPhoto 的時間檢視使用可用時驗證的內建拍攝日期,並返回檔案修改時間。</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">目錄</h2>
+                        <ul>
+                        <li><a href="#compare-capture-time-and-file-time">比較捕獲時間和檔案時間</a></li>
+                        <li><a href="#refresh-dates-for-existing-thumbnails">更新現有小提琴的日期</a></li>
+                        <li><a href="#decide-how-to-handle-a-missing-timestamp">如何處理失蹤時間的解決方案</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="compare-capture-time-and-file-time">比較捕獲時間和檔案時間</h2>
+                <p>想象一個2018年照片在驅動器遷移後下月的時間線上,開啟原始並檢視其拍攝資訊在資料顯示器中,比較與修改日期由NAS報告。</p>
+                <p>螢幕截圖、掃描、下載和編輯的輸出可能有不同日期欄位,而相機原件。 一張照片也可以從相機上帶來的真實但錯誤的時間表,其時鐘設定不正確。</p>
+                <h2 id="refresh-dates-for-existing-thumbnails">更新現有小提琴的日期</h2>
+                <ol>
+                <li>連線到 NAS 並確認原始開啟. 如果媒體沒有發起的小字,首先建立一個,以便它可以在時間線上顯示。</li>
+                <li>在 TorchPhoto 伺服器列表中,長按一下 Timeline Viewer 按鈕以開啟 Metadata Scan. 讓它完成並審查捕獲日期、位置和無法驗證的專案的計算。</li>
+                <li>在年度或月度檢視中再次檢視代表性專案,老年制定的小組可以在掃描後獲得可用的捕捉和GPS詳細資訊。</li>
+                </ol>
+                <p>資料掃描可以閱讀原始內容,如有已經有小欄位的專案所需。 某些影片可能需要一讀完整的臨時閱讀以驗證資料. 在伺服器和網路可用時進行大掃描,並在工作完成之前開啟掃描螢幕。</p>
+                <h2 id="decide-how-to-handle-a-missing-timestamp">如何處理失蹤時間的解決方案</h2>
+                <p>如果源沒有可靠的捕獲日期,請使用已知的事件資料夾或與日期相同的檔名作為找到幫助。 掃描記錄可用的資訊. 單獨的資料編輯,首先工作複製並儲存未觸控的來源. 檢查您的編輯工具如何處理靜態和影片之前將其應用到圖書館,特別是如果檔案是現場照片對。</p>
+                <p>相同的理由適用於失蹤地圖點,在原始和掃描結果中檢查GPS,可用的日期檔案可以顯示時間表,即使它沒有協調。</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">文件</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#timeline-viewer">圖表Timeline Viewer指南</a></li>
+                    <li><a href="../../../guide.html#metadata-scan">圖形影象 資料掃描指南</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">相關指南</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../nas-photo-timeline-viewer-iphone/">使用時間軸檢視器依日期或地點瀏覽 NAS 照片</a></h3>
+                    <p>使用 TorchPhoto PRO 的時間線檢視,以按年、月、日或地圖瀏覽伺服器。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../organize-nas-photo-folders/">實用的NAS資料夾結構為iPhone照片</a></h3>
+                    <p>組織共享 NAS 照片檔案,包含每個裝置的輸入框、基於日期的資料夾和檔名,將 Live Photo 靜態和影片結合在一起。</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">約 2 分鐘</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone 上看不到 NAS 照片縮圖？先檢查這些設定</a></h3>
+                    <p>在 TorchPhoto 中修復白色、缺少或混亂的預覽. 檢視原始、小型、離線儲存和路徑變更在已知資料夾中。</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">檢視所有指南</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="腳">
+                <a href="../../../#support">支援</a>
+                <a href="../../../guide.html">使用者指南</a>
+                <a href="../../../privacy-policy.html">隱私</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

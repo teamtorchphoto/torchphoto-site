@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es-419"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>SMB, SFTP, WebDAV, FTP o FTPS para fotos de NAS? | TorchPhoto</title>
+    <meta name="description" content="Compare SMB, SFTP, HTTPS WebDAV, FTP y FTPS. Ver qué protocolos TorchPhoto puede usar para navegar y backup fotos de NAS.">
+    <link rel="canonical" href="https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:title" content="SMB, SFTP, WebDAV, FTP o FTPS para fotos de NAS? | TorchPhoto">
+    <meta property="og:description" content="Compare SMB, SFTP, HTTPS WebDAV, FTP y FTPS. Ver qué protocolos TorchPhoto puede usar para navegar y backup fotos de NAS.">
+    <meta property="og:url" content="https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "SMB, SFTP, WebDAV, FTP o FTPS para fotos de NAS?",
+      "description": "Compare SMB, SFTP, HTTPS WebDAV, FTP y FTPS. Ver qué protocolos TorchPhoto puede usar para navegar y backup fotos de NAS.",
+      "url": "https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/"
+      },
+      "inLanguage": "es-419",
+      "articleSection": "conexiones",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Casa",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/es-419/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SMB, SFTP, WebDAV, FTP o FTPS para fotos de NAS?",
+          "item": "https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/smb-sftp-webdav-ftp-ftps-nas-photos/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/smb-sftp-webdav-ftp-ftps-nas-photos/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Escape a contenidos</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Principal navegación">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">Características</a></li>
+                <li><a href="../../../#screenshots">Screenshots</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">Apoyo</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Descargar en la App Store">Descargar</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Idioma: Español (Latinoamérica)"><span class="blog-current-language">Español (Latinoamérica)</span></summary><div class="blog-language-menu"><a href="../../smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="./" hreflang="es" lang="es-419" dir="auto" aria-current="page">Español (Latinoamérica)</a><a href="../../fi/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/smb-sftp-webdav-ftp-ftps-nas-photos/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Abrir menú" data-open-label="Abrir menú" data-close-label="Cerrar menú"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="El Breadcrumb">
+                        <ol>
+                            <li><a href="../../../">Casa</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#connections">Conecta tu NAS</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>SMB, SFTP, WebDAV, FTP o FTPS para fotos de NAS?</h1>
+                    <p class="article-lead">TorchPhoto admite SMB, SFTP, WebDAV y FTP sin cifrar. Si tu servidor solo ofrece FTPS, usa un cliente compatible con FTPS o habilita otro servicio compatible en el servidor.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">En esta página</h2>
+                        <ul>
+                        <li><a href="#choose-by-network-and-server-setup">Seleccionados por la configuración de red y servidor</a></li>
+                        <li><a href="#make-each-comparison-with-the-same-files">Compara cada uno con los mismos archivos</a></li>
+                        <li><a href="#keep-the-path-tied-to-the-protocol">Mantener el camino ligado al protocolo</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="choose-by-network-and-server-setup">Seleccionados por la configuración de red y servidor</h2>
+                <div class="table-wrap"><table><caption>Cómo conectar un iPhone a un archivo de fotos</caption><thead><tr><th scope="col">Protocolo</th><th scope="col">Dónde se adhiere</th><th scope="col">¿Qué confirmar</th></tr></thead><tbody>
+                <tr><th scope="row">SMB</th><td>Una NAS o una participación de ordenador existente, generalmente en una red privada o a través de una VPN.</td><td>Compartir nombre, credenciales y ruta de raíz.Para acceder lejos de casa, use una ruta privada.</td></tr>
+                <tr><th scope="row">SFP</th><td>Un servidor que proporciona transferencia de archivos a través de SSH.</td><td>El punto final de SSH y la pasta visible en el cuenta SFTP. Su raíz puede diferir del camino del sistema.</td></tr>
+                <tr><th scope="row">WebDev</th><td>Un servicio de archivos basado en HTTP. Seleccione el punto final HTTPS para transporte cifrado.</td><td>El camino de punto final completo WebDAV y un certificado válido. una página de login del navegador es una URL diferente.</td></tr>
+                <tr><th scope="row">FTP</th><td>Servicio de legado en una red privada controlada.</td><td>FTP plana no tiene cifrado de transporte. Utilice una red privada confiable o un túnel cifrado.</td></tr>
+                <tr><th scope="row">FTPS</th><td>Un servidor que proporciona FTP protegido con TLS.</td><td>TorchPhoto admite SMB, SFTP, WebDAV y FTP sin cifrar. Si tu servidor solo ofrece FTPS, usa un cliente compatible con FTPS o habilita otro servicio compatible en el servidor.</td></tr>
+                </tbody></table></div>
+                <h2 id="make-each-comparison-with-the-same-files">Compara cada uno con los mismos archivos</h2>
+                <p>Si su NAS ofrece más de un protocolo, abre el mismo paquete y intenta una pequeña foto, un gran vídeo y una cargada a un directorio de prueba. intenta hacerlo en la red que realmente utiliza. Wi-Fi en casa, una ruta VPN y un servicio remoto HTTPS pueden comportarse de manera diferente incluso cuando todos los tres se conectan al mismo almacenamiento. La biblioteca de fotos, la red y las configuraciones del servidor son más importantes que un ranking de velocidad universal.</p>
+                <h2 id="keep-the-path-tied-to-the-protocol">Mantener el camino ligado al protocolo</h2>
+                <p>FamilyPhotos/Trips puede ser la raíz correcta de SMB, mientras que los mismos archivos pueden aparecer como /archive/trips a través de SFTP o bajo un punto final WebDAV. Copiar los detalles del punto final desde la configuración del servidor. Al probar una conexión de reemplazo, comparar el contenido de la pasta, leer uno original y tratar de escribir sólo a la pasta destinada a las cargas.</p>
+                <aside class="note"><strong>Cambiar una conexión existente</strong><p>Verifique cómo sus configuraciones de la aplicación y los miniaturas preparados se asocian con el viejo servidor y el camino antes de eliminar esa conexión. Mantenga la configuración vieja hasta que haya confirmado que puede abrir los originales bajo la sustitución.</p></aside>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Documentación</h2>
+                        <ul>
+                    <li><a href="https://man.openbsd.org/sftp">Manual de OpenBSD SFTP</a></li>
+                    <li><a href="https://www.rfc-editor.org/rfc/rfc4217">Especificaciones IETF para FTP sobre TLS</a></li>
+                    <li><a href="https://www.rfc-editor.org/rfc/rfc4918">Especificaciones de IETF WebDAV</a></li>
+                    <li><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-secure-traffic">Guía de Microsoft para asegurar el tráfico de SMB</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Guías relacionadas</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min de lectura</p>
+                    <h3><a href="../connect-iphone-to-synology-nas/">Conectar un iPhone a una pasta de fotos de Synology NAS en SMB</a></h3>
+                    <p>Configure una parción de fotos de Synology SMB para iPhone. Verifique el nombre de la parción, las permisiones de DSM y el camino de raíz de TorchPhoto antes de su primera cargada.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min de lectura</p>
+                    <h3><a href="../connect-iphone-to-qnap-nas/">Conectar un iPhone a una foto de QNAP NAS en SMB</a></h3>
+                    <p>Conecte TorchPhoto a una foto de QNAP QTS, con un pequeño test de lectura/escritura y una corrección práctica para las cuentas que pueden navegar pero no pueden cargar.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min de lectura</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">Cómo acceder a fotos de NAS lejos de casa en iPhone</a></h3>
+                    <p>Utilice una VPN confiable para llegar a una participación de NAS privada de iPhone, probarla en móvil y preparar miniaturas offline para tiempos en que el NAS no está disponible.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Navega todos los guías</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="Paseo">
+                <a href="../../../#support">Apoyo</a>
+                <a href="../../../guide.html">Guía de usuario</a>
+                <a href="../../../privacy-policy.html">Privacidad</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

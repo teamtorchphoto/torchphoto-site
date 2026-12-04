@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone 단축어로 NAS 사진 백업 자동화하기 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto PRO와 iOS 단축어로 NAS 사진 백업을 예약하고, 업로드 로그를 확인해 빠진 날짜를 다시 백업하는 방법입니다.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="iPhone 단축어로 NAS 사진 백업 자동화하기 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto PRO와 iOS 단축어로 NAS 사진 백업을 예약하고, 업로드 로그를 확인해 빠진 날짜를 다시 백업하는 방법입니다.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iPhone 단축어로 NAS 사진 백업 자동화하기",
+      "description": "TorchPhoto PRO와 iOS 단축어로 NAS 사진 백업을 예약하고, 업로드 로그를 확인해 빠진 날짜를 다시 백업하는 방법입니다.",
+      "url": "https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/"
+      },
+      "inLanguage": "ko",
+      "articleSection": "백업",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://torchphoto.com/blog/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iPhone 단축어로 NAS 사진 백업 자동화하기",
+          "item": "https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/automate-iphone-nas-backups-with-shortcuts/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="주 메뉴">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">기능</a></li>
+                <li><a href="../../../#screenshots">스크린샷</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">지원</a></li>
+                <li><a href="../" aria-current="location">블로그</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store에서 다운로드">다운로드</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="언어 선택: 한국어"><span class="blog-current-language">한국어</span></summary><div class="blog-language-menu"><a href="../../automate-iphone-nas-backups-with-shortcuts/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/automate-iphone-nas-backups-with-shortcuts/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/automate-iphone-nas-backups-with-shortcuts/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/automate-iphone-nas-backups-with-shortcuts/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/automate-iphone-nas-backups-with-shortcuts/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/automate-iphone-nas-backups-with-shortcuts/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/automate-iphone-nas-backups-with-shortcuts/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/automate-iphone-nas-backups-with-shortcuts/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/automate-iphone-nas-backups-with-shortcuts/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/automate-iphone-nas-backups-with-shortcuts/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/automate-iphone-nas-backups-with-shortcuts/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/automate-iphone-nas-backups-with-shortcuts/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/automate-iphone-nas-backups-with-shortcuts/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/automate-iphone-nas-backups-with-shortcuts/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/automate-iphone-nas-backups-with-shortcuts/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/automate-iphone-nas-backups-with-shortcuts/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="./" hreflang="ko" lang="ko" dir="auto" aria-current="page">한국어</a><a href="../../ms/automate-iphone-nas-backups-with-shortcuts/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/automate-iphone-nas-backups-with-shortcuts/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/automate-iphone-nas-backups-with-shortcuts/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/automate-iphone-nas-backups-with-shortcuts/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/automate-iphone-nas-backups-with-shortcuts/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/automate-iphone-nas-backups-with-shortcuts/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/automate-iphone-nas-backups-with-shortcuts/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/automate-iphone-nas-backups-with-shortcuts/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/automate-iphone-nas-backups-with-shortcuts/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/automate-iphone-nas-backups-with-shortcuts/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/automate-iphone-nas-backups-with-shortcuts/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/automate-iphone-nas-backups-with-shortcuts/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/automate-iphone-nas-backups-with-shortcuts/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/automate-iphone-nas-backups-with-shortcuts/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/automate-iphone-nas-backups-with-shortcuts/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="메뉴 열기" data-open-label="메뉴 열기" data-close-label="메뉴 닫기"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="현재 위치">
+                        <ol>
+                            <li><a href="../../../">홈</a></li>
+                            <li><a href="../">블로그</a></li>
+                            <li><a href="../#backup">백업과 복원</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>iPhone 단축어로 NAS 사진 백업 자동화하기</h1>
+                    <p class="article-lead">먼저 TorchPhoto PRO의 오늘 항목 백업 단축어를 수동으로 한 번 실행하고 NAS 폴더를 확인하세요. 그런 다음 단축어 앱에서 자동화를 예약합니다. 서버가 꺼져 있던 날은 날짜를 지정해 따로 백업할 수 있습니다.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <ul>
+                        <li><a href="#configure-the-upload-before-scheduling-it">자동화하기 전에 업로드 설정 확인하기</a></li>
+                        <li><a href="#schedule-when-the-nas-is-usually-awake">NAS가 보통 켜져 있는 시간에 예약하기</a></li>
+                        <li><a href="#recover-a-missed-day">누락된 날 다시 백업하기</a></li>
+                        <li><a href="#choose-the-action-that-fits-the-job">목적에 맞는 단축어 고르기</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="configure-the-upload-before-scheduling-it">자동화하기 전에 업로드 설정 확인하기</h2>
+                <ol>
+                <li>TorchPhoto에 NAS를 등록하고 사진 한 장을 대상 폴더에 직접 올려보세요. 업로드가 안 되면 단축어 설정에 앞서 폴더 쓰기 권한부터 확인하세요.</li>
+                <li>업로드 화면에서 Live Photo 동영상 업로드, HEIC → JPG 변환 등 저장된 옵션을 확인하세요. 날짜별 백업은 iOS에서 접근을 허용한 사진만 볼 수 있습니다.</li>
+                <li>설정에서 단축어 설정을 열고 오늘 항목 백업 항목을 선택한 뒤 사용할 서버와 폴더를 지정하세요. 여러 기기에서 같은 NAS로 백업한다면 기기마다 폴더를 나누는 편이 좋습니다.</li>
+                <li>단축어에서 한 번 실행하세요. TorchPhoto의 업로드 로그를 열고 NAS에 올라간 원본을 하나 확인하세요. 완료 항목과 함께 건너뛰거나 실패한 항목도 살펴보세요.</li>
+                </ol>
+                <h2 id="schedule-when-the-nas-is-usually-awake">NAS가 보통 켜져 있는 시간에 예약하기</h2>
+                <p>단축어 앱에서 특정 시간처럼 원하는 조건으로 개인용 자동화를 만들고 위에서 등록한 단축어를 실행하도록 설정하세요. iOS 버전과 자동화 조건이 허용하면 즉시 실행을 선택할 수 있습니다. 평소 iPhone이 집 네트워크에 있고 NAS가 켜져 있는 시간을 고르세요.</p>
+                <p>평소처럼 iPhone을 둔 상태에서 첫 예약 백업 결과를 확인하세요. 수동 실행은 폴더와 계정이 맞는지 확인하는 데 도움이 되고, 예약 실행은 정해진 시간에 기기에서 NAS에 접속해 올릴 수 있는지 확인하는 데 도움이 됩니다.</p>
+                <aside class="note"><strong>Wi-Fi 행동</strong><p>Wi-Fi에서만 업로드하는 설정은 앱의 업로드 화면에서 시작한 작업에 적용됩니다. 단축어 업로드는 별도로 실행됩니다. 전송하려는 네트워크에 연결되는 시간과 조건을 고르세요.</p></aside>
+                <h2 id="recover-a-missed-day">누락된 날 다시 백업하기</h2>
+                <p>화요일에 NAS가 꺼져 있었다면 수요일의 오늘 백업은 수요일 항목을 대상으로 합니다. 날짜별 업로드에서 화요일을 시작일과 종료일로 넣거나, 며칠이 빠졌다면 범위를 지정하세요. 두 날짜가 모두 포함됩니다. 결과에서 중복으로 건너뛰거나 실패한 항목을 확인하세요. 작업이 끊겼다면 TorchPhoto의 업로드 화면에서 재개할 작업이 있는지 확인할 수 있습니다.</p>
+                <h2 id="choose-the-action-that-fits-the-job">목적에 맞는 단축어 고르기</h2>
+                <p>날짜별 업로드는 접근이 허용된 사진 보관함에서 지정한 기간의 항목을 고르며 예약할 수 있습니다. 파일 업로드는 앞선 단축어 동작에서 받은 파일을 사용합니다. 선택한 항목 백업은 고르기 화면을 사용하므로 여행 사진처럼 직접 고를 때 적합합니다. 정기적인 카메라 사진 백업에는 날짜별 단축어를 사용하세요.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">참고 문서</h2>
+                        <ul>
+                    <li><a href="../../../shortcutsetting.html">짧은 사진 설정</a></li>
+                    <li><a href="../../../shortcuts.html#automation-triggers">TorchPhoto 자동화 가이드</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/shortcuts/apd602971e63/ios">애플의 개인 자동화 가이드</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">관련 가이드</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">Live Photo를 NAS에 백업하고 복원하는 방법</a></h3>
+                    <p>Live Photo의 사진과 MOV를 NAS의 같은 폴더에 보관하고, TorchPhoto PRO의 동영상 페어링을 사용해 Apple 사진 앱에 복원하는 방법입니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../access-nas-photos-away-from-home-iphone/">외출 중 iPhone에서 NAS 사진을 보는 방법</a></h3>
+                    <p>신뢰할 수 있는 VPN을 사용하여 iPhone에서 개인 NAS 주식을 얻고, 모바일에서 테스트하고, NAS가 사용할 수 없을 때까지 오프라인 썸네일을 준비합니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">NAS 사진 백업을 확인하고 iPhone에 복원하는 방법</a></h3>
+                    <p>NAS 사진 백업을 iPhone에 멈추고, 비디오와 라이브 사진을 복구함으로써 테스트하십시오. 업로드 로그 및 썸네일이 실제로 확인하는 것을 배우십시오.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">모든 가이드 보기</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="하단 메뉴">
+                <a href="../../../#support">지원</a>
+                <a href="../../../guide.html">사용자 가이드</a>
+                <a href="../../../privacy-policy.html">개인정보 보호</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

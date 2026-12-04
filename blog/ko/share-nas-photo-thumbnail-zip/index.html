@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>NAS 사진 썸네일을 ZIP 파일로 공유하는 방법 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto의 Thumbnail Share를 사용하여 폴더 구조와 가벼운 예보를 보내고, 그 후에 수신자 선택에만 원본을 전달합니다.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="NAS 사진 썸네일을 ZIP 파일로 공유하는 방법 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto의 Thumbnail Share를 사용하여 폴더 구조와 가벼운 예보를 보내고, 그 후에 수신자 선택에만 원본을 전달합니다.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "NAS 사진 썸네일을 ZIP 파일로 공유하는 방법",
+      "description": "TorchPhoto의 Thumbnail Share를 사용하여 폴더 구조와 가벼운 예보를 보내고, 그 후에 수신자 선택에만 원본을 전달합니다.",
+      "url": "https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/"
+      },
+      "inLanguage": "ko",
+      "articleSection": "사진 탐색",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://torchphoto.com/blog/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NAS 사진 썸네일을 ZIP 파일로 공유하는 방법",
+          "item": "https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/share-nas-photo-thumbnail-zip/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/share-nas-photo-thumbnail-zip/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="주 메뉴">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">기능</a></li>
+                <li><a href="../../../#screenshots">스크린샷</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">지원</a></li>
+                <li><a href="../" aria-current="location">블로그</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store에서 다운로드">다운로드</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="언어 선택: 한국어"><span class="blog-current-language">한국어</span></summary><div class="blog-language-menu"><a href="../../share-nas-photo-thumbnail-zip/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/share-nas-photo-thumbnail-zip/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/share-nas-photo-thumbnail-zip/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/share-nas-photo-thumbnail-zip/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/share-nas-photo-thumbnail-zip/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/share-nas-photo-thumbnail-zip/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/share-nas-photo-thumbnail-zip/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/share-nas-photo-thumbnail-zip/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/share-nas-photo-thumbnail-zip/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/share-nas-photo-thumbnail-zip/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/share-nas-photo-thumbnail-zip/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/share-nas-photo-thumbnail-zip/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/share-nas-photo-thumbnail-zip/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/share-nas-photo-thumbnail-zip/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/share-nas-photo-thumbnail-zip/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/share-nas-photo-thumbnail-zip/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="./" hreflang="ko" lang="ko" dir="auto" aria-current="page">한국어</a><a href="../../ms/share-nas-photo-thumbnail-zip/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/share-nas-photo-thumbnail-zip/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/share-nas-photo-thumbnail-zip/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/share-nas-photo-thumbnail-zip/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/share-nas-photo-thumbnail-zip/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/share-nas-photo-thumbnail-zip/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/share-nas-photo-thumbnail-zip/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/share-nas-photo-thumbnail-zip/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/share-nas-photo-thumbnail-zip/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/share-nas-photo-thumbnail-zip/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/share-nas-photo-thumbnail-zip/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/share-nas-photo-thumbnail-zip/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/share-nas-photo-thumbnail-zip/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/share-nas-photo-thumbnail-zip/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/share-nas-photo-thumbnail-zip/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="메뉴 열기" data-open-label="메뉴 열기" data-close-label="메뉴 닫기"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="현재 위치">
+                        <ol>
+                            <li><a href="../../../">홈</a></li>
+                            <li><a href="../">블로그</a></li>
+                            <li><a href="../#browsing">사진 둘러보기</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>NAS 사진 썸네일을 ZIP 파일로 공유하는 방법</h1>
+                    <p class="article-lead">TorchPhoto의 Thumbnail Share를 사용하여 생성된 사전 보기를 ZIP로 보내고 그 폴더 구조를 유지하는 데 유용합니다.이 파일을 완전 해상도 파일을 보내기 전에 수신자가 이미지를 인식해야 할 때 검토 또는 선택에 유용합니다.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <ul>
+                        <li><a href="#generate-recognizable-previews-before-sharing">공유하기 전에 인식 가능한 예보를 생성합니다.</a></li>
+                        <li><a href="#share-the-zip-and-agree-on-how-to-identify-selections">ZIP를 공유하고 선택을 확인하는 방법에 동의합니다.</a></li>
+                        <li><a href="#choose-the-right-delivery-for-the-next-step">다음 단계에 맞는 배달을 선택하십시오.</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="generate-recognizable-previews-before-sharing">공유하기 전에 인식 가능한 예보를 생성합니다.</h2>
+                <p>관련 NAS 폴더를 열고 검토하고자하는 사진에 대한 썸네일을 준비하십시오. 전체 아카이브가 보내고 싶지 않은 미디어를 포함하는 경우 테스트 폴더 또는 짧은 목록을 사용하십시오. 시각적 세부 사항이 중요 할 때 중요한 항목에 대한 고품질의 예보를 재생하여 수집하기 전에 중요한 항목을 사용합니다.</p>
+                <h2 id="share-the-zip-and-agree-on-how-to-identify-selections">ZIP를 공유하고 선택을 확인하는 방법에 동의합니다.</h2>
+                <ol><li>TorchPhoto에서 등록된 서버를 오랫동안 누르고 공유 썸네일을 선택합니다.</li><li>포함하고 싶은 폴더를 선택하고 아카이브를 만들고 있습니다.</li><li>결과 ZIP를 열고 공유하기 전에 콘텐츠를 스토크합니다.</li><li>수신자에게 선택한 각 사진에 대한 폴더와 파일 이름으로 응답하도록 요청하여 전체 파일을 찾을 수 있습니다.</li></ol>
+                <p>폴더 구조는 두 앨범 모두 IMG_0001.JPG를 포함하는 경우에 도움이됩니다.이 아카이브에는 미리 보기가 포함되어 있습니다.이 파일은 수신자에게 NAS에 라이브 연결을 제공하지 않습니다.</p>
+                <h2 id="choose-the-right-delivery-for-the-next-step">다음 단계에 맞는 배달을 선택하십시오.</h2>
+                <p>서버가 오프라인이 될 때 사용 가능한 작은 칩의 ZIP. 같은 네트워크에 있는 라이브 브라우저 갤러리는 가까운 사람들과 함께 짧은 세션을 위해 더 좋습니다. 인쇄, 편집 또는 최종 납품을 위해 요청된 원본을 별도로 복구하고 보내십시오.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">참고 문서</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#share-thumbnails">토크포토 공유 썸네일 가이드</a></li>
+                    <li><a href="../../../guide.html#improve-thumbnails">TorchPhoto 썸네일 품질 가이드</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">관련 가이드</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../share-nas-photos-wifi-gallery-iphone/">같은 Wi-Fi에서 NAS 사진 갤러리를 공유하는 방법</a></h3>
+                    <p>지역 링크 또는 QR 코드를 사용하여 브라우저에서 일시적인 TorchPhoto 갤러리를 열고 PIN을 설정하고 열리지 않는 갤러리를 고치십시오.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">iPhone에서 NAS 사진을 오프라인으로 보는 방법</a></h3>
+                    <p>NAS가 켜져 있을 때 TorchPhoto에서 썸네일을 만들어 두세요. 서버를 꺼도 저장된 미리보기를 볼 수 있고, 원본이 필요하면 연결이 될 때 별도로 다운로드할 수 있습니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../organize-nas-photo-folders/">iPhone 사진을 정리하기 좋은 NAS 폴더 구조</a></h3>
+                    <p>공유 NAS 사진 아카이브를 데스크톱 인포스, 날짜 기반 폴더 및 Live Photo 침묵과 비디오를 함께 유지하는 파일 이름으로 조직하십시오.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">모든 가이드 보기</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="하단 메뉴">
+                <a href="../../../#support">지원</a>
+                <a href="../../../guide.html">사용자 가이드</a>
+                <a href="../../../privacy-policy.html">개인정보 보호</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

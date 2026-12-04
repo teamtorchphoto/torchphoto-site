@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pl"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Jak kopiować oryginalne zdjęcia iCloud do NAS | TorchPhoto</title>
+    <meta name="description" content="Utrzymuj synchronizację zdjęć iCloud podczas kopiowania oryginalnych pełnej rozdzielczości do NAS, w tym zoptymalizowanych bibliotek iPhone i opcjonalnych zdjęć na żywo.">
+    <link rel="canonical" href="https://torchphoto.com/blog/pl/icloud-photos-nas-backup/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="pl_PL">
+    <meta property="og:title" content="Jak kopiować oryginalne zdjęcia iCloud do NAS | TorchPhoto">
+    <meta property="og:description" content="Utrzymuj synchronizację zdjęć iCloud podczas kopiowania oryginalnych pełnej rozdzielczości do NAS, w tym zoptymalizowanych bibliotek iPhone i opcjonalnych zdjęć na żywo.">
+    <meta property="og:url" content="https://torchphoto.com/blog/pl/icloud-photos-nas-backup/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Jak kopiować oryginalne zdjęcia iCloud do NAS",
+      "description": "Utrzymuj synchronizację zdjęć iCloud podczas kopiowania oryginalnych pełnej rozdzielczości do NAS, w tym zoptymalizowanych bibliotek iPhone i opcjonalnych zdjęć na żywo.",
+      "url": "https://torchphoto.com/blog/pl/icloud-photos-nas-backup/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/pl/icloud-photos-nas-backup/"
+      },
+      "inLanguage": "pl",
+      "articleSection": "Backup",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dom",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/pl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jak kopiować oryginalne zdjęcia iCloud do NAS",
+          "item": "https://torchphoto.com/blog/pl/icloud-photos-nas-backup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/icloud-photos-nas-backup/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/icloud-photos-nas-backup/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/icloud-photos-nas-backup/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/icloud-photos-nas-backup/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/icloud-photos-nas-backup/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/icloud-photos-nas-backup/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/icloud-photos-nas-backup/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/icloud-photos-nas-backup/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/icloud-photos-nas-backup/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/icloud-photos-nas-backup/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/icloud-photos-nas-backup/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/icloud-photos-nas-backup/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/icloud-photos-nas-backup/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/icloud-photos-nas-backup/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/icloud-photos-nas-backup/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/icloud-photos-nas-backup/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/icloud-photos-nas-backup/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/icloud-photos-nas-backup/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/icloud-photos-nas-backup/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/icloud-photos-nas-backup/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/icloud-photos-nas-backup/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/icloud-photos-nas-backup/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skok do zawartości</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Główna nawigacja">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">cechy</a></li>
+                <li><a href="../../../#screenshots">Screenshots</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">Wsparcie</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Pobierz w App Store">Pobierz</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Język: Polski"><span class="blog-current-language">Polski</span></summary><div class="blog-language-menu"><a href="../../icloud-photos-nas-backup/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/icloud-photos-nas-backup/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/icloud-photos-nas-backup/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/icloud-photos-nas-backup/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/icloud-photos-nas-backup/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/icloud-photos-nas-backup/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/icloud-photos-nas-backup/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/icloud-photos-nas-backup/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/icloud-photos-nas-backup/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/icloud-photos-nas-backup/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/icloud-photos-nas-backup/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/icloud-photos-nas-backup/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/icloud-photos-nas-backup/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/icloud-photos-nas-backup/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/icloud-photos-nas-backup/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/icloud-photos-nas-backup/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/icloud-photos-nas-backup/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/icloud-photos-nas-backup/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/icloud-photos-nas-backup/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/icloud-photos-nas-backup/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="./" hreflang="pl" lang="pl" dir="auto" aria-current="page">Polski</a><a href="../../pt-br/icloud-photos-nas-backup/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/icloud-photos-nas-backup/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/icloud-photos-nas-backup/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/icloud-photos-nas-backup/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/icloud-photos-nas-backup/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/icloud-photos-nas-backup/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/icloud-photos-nas-backup/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/icloud-photos-nas-backup/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/icloud-photos-nas-backup/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/icloud-photos-nas-backup/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/icloud-photos-nas-backup/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Otwarte menu" data-open-label="Otwarte menu" data-close-label="blisko menu"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../../">Dom</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Wzmocnienie i odbudowanie</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Jak kopiować oryginalne zdjęcia iCloud do NAS</h1>
+                    <p class="article-lead">Możesz zachować zdjęcia iCloud do codziennego synchronizacji i zrobić oddzielną kopię NAS. Dla dużej biblioteki z optymalizowanym przechowywaniem iPhone, zacznij eksportować nieodmienione oryginalne z zdjęć na komputerze Mac, jeśli masz jeden z wystarczającą ilością miejsca na dysku.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">Na tej stronie</h2>
+                        <ul>
+                        <li><a href="#check-where-full-resolution-files-are-available">Sprawdź, gdzie dostępne są pliki pełnej rozdzielczości</a></li>
+                        <li><a href="#export-a-large-library-from-photos-on-a-mac">Eksportowanie dużej biblioteki z zdjęć na Mac</a></li>
+                        <li><a href="#use-the-phone-for-manageable-batches">Użyj telefonu do zarządzanych batchów</a></li>
+                        <li><a href="#keep-sync-and-retention-decisions-separate">Utrzymuj synchronizację i decyzje retencyjne oddzielnie</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="check-where-full-resolution-files-are-available">Sprawdź, gdzie dostępne są pliki pełnej rozdzielczości</h2>
+                <p>Dzięki optymalizacji iPhone Storage włączony, aplikacja Photos może wyświetlać bibliotekę nawet wtedy, gdy telefon posiada mniejsze wersje niektórych elementów. iCloud przechowuje oryginalne pełnej rozdzielczości. przed poleceniem na iPhone upload dla starszych mediów, wybierz starą fotografię i duży film w wiarygodnym połączenia, przesyłaj je i sprawdź ich wymiary lub odtwarzanie z NAS.</p>
+                <p>folder NAS zawiera pliki, które wyeksportowałeś lub przesyłałeś. Apple Photos może również przechowywać albumy, ulubione, historię edycji i informacje o grupowaniu. Planuj oddzielnie każdą z tych struktur biblioteki, którą chcesz zachować.</p>
+                <h2 id="export-a-large-library-from-photos-on-a-mac">Eksportowanie dużej biblioteki z zdjęć na Mac</h2>
+                <ol>
+                <li>Otwórz bibliotekę, która synchronizuje się z zdjęciami w iCloud. W ustawieniach zdjęć wybierz pozycję Pobierz oryginały na ten Mac, jeśli masz wystarczająco dużo pamięci.</li>
+                <li>Wybierz mały zakres dat w Zdjęcia. Użyj pliku → Export → Export Unmodified Original. Jeśli chcesz również edytowanego wyświetlania określonych obrazów, eksportuj edytowane kopie do folderu o oddzielnym nazwie.</li>
+                <li>Eksportować do folderu stażowego lub do sprawdzonej pisemnej części NAS. Dla dużych transferów, stażowanie miesięczny ułatwia odzyskanie nieudanej kopii. Pozwól przestrzeń na dysku dla kopii stażowych podczas eksportu lokalnie.</li>
+                <li>Otwórz stały, odtwarzaj wideo i sprawdź jeden Live Photo pary. Mac Photos eksportował stały i wideo Live Photo jako oddzielne pliki.</li>
+                </ol>
+                <h2 id="use-the-phone-for-manageable-batches">Użyj telefonu do zarządzanych batchów</h2>
+                <p>W przypadku ostatnich zdjęć TorchPhoto może przesyłać wybrane elementy z dopuszczonej biblioteki zdjęć iOS do NAS. Pozwól, aby starsze próbki były dostępne w pełnej rozdzielczości przed oceną transferu. Jeśli zestaw brakuje oryginałów, sprawdź stan pobierania biblioteki, sieć i dziennik przesyłania. Eksportować starszy zestaw z komputera Mac, jeśli telefon wielokrotnie zatrzymuje się lub telefon ma niewiele wolnego miejsca.</p>
+                <h2 id="keep-sync-and-retention-decisions-separate">Utrzymuj synchronizację i decyzje retencyjne oddzielnie</h2>
+                <p>Zmiany w aplikacji Apple Photos, w tym usunięcia, synchronizacja na urządzeniach za pomocą tej samej biblioteki zdjęć iCloud. Jeśli celem jest wypłata tylko pamięci iPhone podczas utrzymania synchronizowanej biblioteki, optymalizacja pamięci jest odpowiednim ustawieniem. Jeśli celem jest niezależne zachowanie, utrzymać sprawdzoną kopię NAS plus drugą kopię gdzieś przeżyłoby niepowodzenie dysku, kradzież lub przypadkowe usunięcie na akcji.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Dokumenty</h2>
+                        <ul>
+                    <li><a href="https://support.apple.com/en-us/108782">Apple iCloud Photos i optymalizacja magazynowania</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/photos/pht6e157c5f/mac">Apple Mac Photos przewodnik eksportu</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">powiązane przewodniki</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 min czytania</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">Jak zrobić kopię zapasową zdjęć z iPhone’a na NAS</a></h3>
+                    <p>Kopiuj zdjęcia i filmy iPhone'a do NAS, wybierz bezpieczny cel, sprawdź przesyłkę i przywróć mały próbkę przed policzeniem na swoje kopie zapasowe.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min czytania</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">Jak zapisywać i przywracać Live Photos z NAS-a</a></h3>
+                    <p>Utrzymuj stały obraz i MOV razem na NAS, podziel je w TorchPhoto PRO i sprawdź przywrócone Live Photo w Apple Photos.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 min czytania</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">Jak sprawdzić kopii zapasowej zdjęcia NAS i przywrócić go do iPhone'a</a></h3>
+                    <p>Testuj kopii zapasowej zdjęcia NAS, przywracając stałe, wideo i zdjęcie na żywo do iPhone'a. dowiedzieć się, co logy i miniatury przesyłane rzeczywiście sprawdzają.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Przeglądaj wszystkie przewodniki</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="stopy">
+                <a href="../../../#support">Wsparcie</a>
+                <a href="../../../guide.html">Przewodnik użytkownika</a>
+                <a href="../../../privacy-policy.html">prywatność</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

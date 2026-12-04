@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ur" dir="rtl"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>iPhone تصاویر کے لئے ایک عملی NAS فولڈر ساخت | TorchPhoto</title>
+    <meta name="description" content="ایک مشترکہ NAS فوٹو آرکائیو کو ترتیب دیں جس میں ہر آلہ کے انبسکس، تاریخ پر مبنی فولڈر اور فائل نام شامل ہیں جو لائیو فوٹو سٹائل اور ویڈیوز کو ایک ساتھ رکھیں.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ur/organize-nas-photo-folders/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ur_PK">
+    <meta property="og:title" content="iPhone تصاویر کے لئے ایک عملی NAS فولڈر ساخت | TorchPhoto">
+    <meta property="og:description" content="ایک مشترکہ NAS فوٹو آرکائیو کو ترتیب دیں جس میں ہر آلہ کے انبسکس، تاریخ پر مبنی فولڈر اور فائل نام شامل ہیں جو لائیو فوٹو سٹائل اور ویڈیوز کو ایک ساتھ رکھیں.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ur/organize-nas-photo-folders/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iPhone تصاویر کے لئے ایک عملی NAS فولڈر ساخت",
+      "description": "ایک مشترکہ NAS فوٹو آرکائیو کو ترتیب دیں جس میں ہر آلہ کے انبسکس، تاریخ پر مبنی فولڈر اور فائل نام شامل ہیں جو لائیو فوٹو سٹائل اور ویڈیوز کو ایک ساتھ رکھیں.",
+      "url": "https://torchphoto.com/blog/ur/organize-nas-photo-folders/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ur/organize-nas-photo-folders/"
+      },
+      "inLanguage": "ur",
+      "articleSection": "براؤزنگ",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "گھر",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "بلاگ",
+          "item": "https://torchphoto.com/blog/ur/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iPhone تصاویر کے لئے ایک عملی NAS فولڈر ساخت",
+          "item": "https://torchphoto.com/blog/ur/organize-nas-photo-folders/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/organize-nas-photo-folders/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/organize-nas-photo-folders/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/organize-nas-photo-folders/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/organize-nas-photo-folders/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/organize-nas-photo-folders/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/organize-nas-photo-folders/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/organize-nas-photo-folders/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/organize-nas-photo-folders/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/organize-nas-photo-folders/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/organize-nas-photo-folders/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/organize-nas-photo-folders/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/organize-nas-photo-folders/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/organize-nas-photo-folders/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/organize-nas-photo-folders/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/organize-nas-photo-folders/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/organize-nas-photo-folders/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/organize-nas-photo-folders/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/organize-nas-photo-folders/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/organize-nas-photo-folders/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/organize-nas-photo-folders/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/organize-nas-photo-folders/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/organize-nas-photo-folders/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/organize-nas-photo-folders/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/organize-nas-photo-folders/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/organize-nas-photo-folders/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/organize-nas-photo-folders/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/organize-nas-photo-folders/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/organize-nas-photo-folders/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/organize-nas-photo-folders/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/organize-nas-photo-folders/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/organize-nas-photo-folders/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/organize-nas-photo-folders/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/organize-nas-photo-folders/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">کھیلیں Content</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="بنیادی ناوبری">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">خصوصیات</a></li>
+                <li><a href="../../../#screenshots">اسکرین کی تصاویر</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">مدد کے</a></li>
+                <li><a href="../" aria-current="location">بلاگ</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store سے ڈاؤن لوڈ کریں">ڈاؤن لوڈ</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="زبانیں: اردو"><span class="blog-current-language">اردو</span></summary><div class="blog-language-menu"><a href="../../organize-nas-photo-folders/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/organize-nas-photo-folders/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/organize-nas-photo-folders/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/organize-nas-photo-folders/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/organize-nas-photo-folders/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/organize-nas-photo-folders/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/organize-nas-photo-folders/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/organize-nas-photo-folders/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/organize-nas-photo-folders/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/organize-nas-photo-folders/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/organize-nas-photo-folders/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/organize-nas-photo-folders/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/organize-nas-photo-folders/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/organize-nas-photo-folders/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/organize-nas-photo-folders/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/organize-nas-photo-folders/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/organize-nas-photo-folders/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/organize-nas-photo-folders/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/organize-nas-photo-folders/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/organize-nas-photo-folders/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/organize-nas-photo-folders/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/organize-nas-photo-folders/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/organize-nas-photo-folders/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/organize-nas-photo-folders/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/organize-nas-photo-folders/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/organize-nas-photo-folders/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/organize-nas-photo-folders/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/organize-nas-photo-folders/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="./" hreflang="ur" lang="ur" dir="auto" aria-current="page">اردو</a><a href="../../vi/organize-nas-photo-folders/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/organize-nas-photo-folders/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/organize-nas-photo-folders/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="کھلے منی" data-open-label="کھلے منی" data-close-label="قریب مینو"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="بائیڈکروم">
+                        <ol>
+                            <li><a href="../../../">گھر</a></li>
+                            <li><a href="../">بلاگ</a></li>
+                            <li><a href="../#browsing">اپنی لائبریری کا دورہ کریں</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>iPhone تصاویر کے لئے ایک عملی NAS فولڈر ساخت</h1>
+                    <p class="article-lead">ہر آلہ پر لکھا جا سکتا ان باکس اور سال اور واقعہ یا مہینے کے مطابق منظم ایک مستحکم آرکائیو کا استعمال کریں۔ یہ ہر اپ لوڈ کو ایک قابل پیش گوئی مقصد دیتا ہے اور فائلوں کو کسی دوسرے کلائنٹ سے تلاش کرنے یا بحال کرنے میں آسان بناتا ہے بغیر کہ آپ کو ایک تصویر ایپ کی کاتالوگ پر بھروسہ نہ ہو۔</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">اس صفحے پر</h2>
+                        <ul>
+                        <li><a href="#separate-incoming-files-from-the-long-term-archive">طویل مدتی آرکائیو سے الگ آنے والے فائلوں</a></li>
+                        <li><a href="#preserve-pairs-and-avoid-collisions">جوڑوں کو برقرار رکھیں اور تنازعات سے بچیں</a></li>
+                        <li><a href="#roll-out-a-new-structure-one-folder-at-a-time">ایک ہی وقت میں ایک نئی ساخت کو ایک فولڈر سے باہر نکالیں</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="separate-incoming-files-from-the-long-term-archive">طویل مدتی آرکائیو سے الگ آنے والے فائلوں</h2>
+                <p>استعمال کریں انٹرویو کے لئے محفوظات اب بھی جائزہ لیا جا رہا ہے. ہمیشہ فائلوں کو کسی جگہ آپ خاندان کے ارکان کو پڑھنے تک رسائی دے سکتے ہیں بغیر انہیں اصل میں تبدیل کرنے کی اجازت نہیں.</p>
+                <pre><code>Photos/
+  Incoming/
+    Alex-iPhone/
+    Sam-iPhone/
+    Camera/
+  Archive/
+    2025/
+      2025-08 Camping/
+    2026/
+      2026-01/
+      2026-07 Coast Trip/</code></pre>
+                <p>روٹین تصاویر کے لئے، ایک ماہ فائل عام طور پر کافی ہے. ایک نامی فائل کو ایونٹوں کو آپ کو ایک سیٹ کے طور پر دوبارہ دیکھنے کی توقع ہے. صفر پڈ مہینے لہذا فائلوں کے ناموں کو فائل کی فہرست میں وقت سے دور ترتیب دیا جاتا ہے. ایک کثیر دن کے واقعہ کے لئے، پہلی تاریخ یا مہینے کو مسلسل استعمال کریں تاکہ یہ آسانی سے اندازہ کرنے کے لئے کہ یہ کہاں گر گیا.</p>
+                <h2 id="preserve-pairs-and-avoid-collisions">جوڑوں کو برقرار رکھیں اور تنازعات سے بچیں</h2>
+                <p>دو کیمرے IMG_0001.JPG پیدا کر سکتے ہیں. آلہ انبسوں کو الگ رکھیں اور ان کو مل کر ایک نام کے تنازع کے لئے چیک کریں۔ اگر آپ فائلوں کو دوبارہ نام دیتے ہیں تو، ایک لائیو فوٹو کے دونوں حصوں پر اسی بنیادی نام کی تبدیلی کا استعمال کریں۔ پائیدار ٹھہرے رہیں اور اسی فولڈر میں حرکت کلپ رکھیں. فائلوں کی وضاحت کے ساتھ ایک برآمد سے مفید کنارے کو محفوظ کریں.</p>
+                <p>مثال کے طور پر، ان کے موجودہ ناموں کے تحت اصل کو برقرار رکھیں اور ایک واضح طور پر نامی ایڈیٹڈ نیچے فائل کے تحت اشتراک کرنے کے لئے مقرر JPEG برآمدات ڈالیں. یہ آسان بناتا ہے کہ بعد میں کس فائل کو بحال کرنے کے لئے اور کون سا پہلے سے ہی گرا یا دوبارہ ترمیم کیا گیا ہے.</p>
+                <h2 id="roll-out-a-new-structure-one-folder-at-a-time">ایک ہی وقت میں ایک نئی ساخت کو ایک فولڈر سے باہر نکالیں</h2>
+                <ol>
+                <li>مستقبل کے اپ لوڈ کے ساتھ شروع کریں۔ آپ کو فیصلہ کرنے کے دوران پرانے فائلوں کو جگہ پر چھوڑ دیں کہ ایک منتقلی کوشش کے قابل ہے یا نہیں.</li>
+                <li>فائلوں کی شمار چیک کریں، نمائندہ اصل کھولیں اور پرانے مقام کو تبدیل کرنے سے پہلے کسی بھی جوڑے چیک کریں.</li>
+                <li>ٹورچ فوٹو کو اس راستے پر توجہ دیں اور وہاں تھوڑا سا پیدا کریں۔ ایک حرکت یا رینیم اس راستے کو تبدیل کر سکتے ہیں جو تیار کردہ پیش نظارہ اور مقامی طور پر ذخیرہ کردہ ایپلی کیشن معلومات کے ساتھ منسلک ہے۔</li>
+                </ol>
+                <p>اگر آپ کا مقصد ڈیٹنگ سے تصاویر کو ہر آلہ پر تلاش کرنا ہے تو، ٹائم لائن ویئر کا استعمال کریں اور ہزاروں فائلوں کو منتقل کرنے سے پہلے.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">دستاویزات</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#viewer-organization">TorchPhoto فائل براؤزنگ اور دکھانے کے لئے گائیڈ</a></li>
+                    <li><a href="../../../guide.html#directory-selection-mode">TorchPhoto ڈائریکٹری انتخاب گائیڈ</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">متعلقہ گائیڈز</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">iPhone کی تصاویر کا NAS پر بیک اپ کیسے لیں</a></h3>
+                    <p>ایک NAS پر iPhone تصاویر اور ویڈیوز کاپی کریں، ایک محفوظ مقصد کا انتخاب کریں، اپ لوڈ کی تصدیق کریں، اور آپ کے بیک اپ پر بھروسہ کرنے سے پہلے ایک چھوٹا سا نمونہ واپس لیں.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../nas-photo-timeline-viewer-iphone/">ٹائم لائن میں NAS کی تصاویر تاریخ یا مقام کے لحاظ سے دیکھیں</a></h3>
+                    <p>TorchPhoto PRO کے ٹائم لائن ویئر کا استعمال کرتے ہوئے سرورز پر سال، مہینہ، دن یا نقشہ کی طرف سے براؤز کریں۔ یہ جانیں کہ کس طرح تھوڑی سی تصاویر، فٹنگ تاریخ اور GPS نظر کو متاثر کرتی ہیں۔</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">NAS پر Live Photos کا بیک اپ اور انہیں بحال کرنے کا طریقہ</a></h3>
+                    <p>اپنے NAS پر ٹھیک تصویر اور MOV کو ایک ساتھ رکھیں، TorchPhoto PRO میں ان کو جوڑیں، اور اپل فوٹو میں ریٹائرڈ لائیو فوٹو کی تصدیق کریں.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">تمام گائیڈز کا جائزہ لیں</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="پاؤں">
+                <a href="../../../#support">مدد کے</a>
+                <a href="../../../guide.html">صارف کا گائیڈ</a>
+                <a href="../../../privacy-policy.html">پرائیویسی</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

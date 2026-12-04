@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="hu"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>Hogyan lehet menteni az iCloud Fotók eredeti NAS | TorchPhoto</title>
+    <meta name="description" content="Tartsa az iCloud Fotók szinkronizálását, miközben másolja a teljes felbontású eredetieket egy NAS-be, beleértve az optimalizált iPhone könyvtárakat és a párosított Live Photos-t.">
+    <link rel="canonical" href="https://torchphoto.com/blog/hu/icloud-photos-nas-backup/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="hu_HU">
+    <meta property="og:title" content="Hogyan lehet menteni az iCloud Fotók eredeti NAS | TorchPhoto">
+    <meta property="og:description" content="Tartsa az iCloud Fotók szinkronizálását, miközben másolja a teljes felbontású eredetieket egy NAS-be, beleértve az optimalizált iPhone könyvtárakat és a párosított Live Photos-t.">
+    <meta property="og:url" content="https://torchphoto.com/blog/hu/icloud-photos-nas-backup/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan lehet menteni az iCloud Fotók eredeti NAS",
+      "description": "Tartsa az iCloud Fotók szinkronizálását, miközben másolja a teljes felbontású eredetieket egy NAS-be, beleértve az optimalizált iPhone könyvtárakat és a párosított Live Photos-t.",
+      "url": "https://torchphoto.com/blog/hu/icloud-photos-nas-backup/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/hu/icloud-photos-nas-backup/"
+      },
+      "inLanguage": "hu",
+      "articleSection": "Backup",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "otthon",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://torchphoto.com/blog/hu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hogyan lehet menteni az iCloud Fotók eredeti NAS",
+          "item": "https://torchphoto.com/blog/hu/icloud-photos-nas-backup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/icloud-photos-nas-backup/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/icloud-photos-nas-backup/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/icloud-photos-nas-backup/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/icloud-photos-nas-backup/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/icloud-photos-nas-backup/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/icloud-photos-nas-backup/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/icloud-photos-nas-backup/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/icloud-photos-nas-backup/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/icloud-photos-nas-backup/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/icloud-photos-nas-backup/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/icloud-photos-nas-backup/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/icloud-photos-nas-backup/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/icloud-photos-nas-backup/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/icloud-photos-nas-backup/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/icloud-photos-nas-backup/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/icloud-photos-nas-backup/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/icloud-photos-nas-backup/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/icloud-photos-nas-backup/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/icloud-photos-nas-backup/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/icloud-photos-nas-backup/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/icloud-photos-nas-backup/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/icloud-photos-nas-backup/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/icloud-photos-nas-backup/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/icloud-photos-nas-backup/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">Skip a tartalomhoz</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="Fő navigáció">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">jellemzők</a></li>
+                <li><a href="../../../#screenshots">képernyőfelvétel</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">támogatás</a></li>
+                <li><a href="../" aria-current="location">Blog</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="Letöltés az App Store-ból">Letöltés</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="Nyelv: Magyar"><span class="blog-current-language">Magyar</span></summary><div class="blog-language-menu"><a href="../../icloud-photos-nas-backup/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/icloud-photos-nas-backup/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/icloud-photos-nas-backup/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/icloud-photos-nas-backup/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/icloud-photos-nas-backup/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/icloud-photos-nas-backup/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/icloud-photos-nas-backup/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/icloud-photos-nas-backup/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/icloud-photos-nas-backup/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/icloud-photos-nas-backup/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/icloud-photos-nas-backup/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/icloud-photos-nas-backup/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="./" hreflang="hu" lang="hu" dir="auto" aria-current="page">Magyar</a><a href="../../id/icloud-photos-nas-backup/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/icloud-photos-nas-backup/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/icloud-photos-nas-backup/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="../../ko/icloud-photos-nas-backup/" hreflang="ko" lang="ko" dir="auto">한국어</a><a href="../../ms/icloud-photos-nas-backup/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/icloud-photos-nas-backup/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/icloud-photos-nas-backup/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/icloud-photos-nas-backup/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/icloud-photos-nas-backup/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/icloud-photos-nas-backup/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/icloud-photos-nas-backup/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/icloud-photos-nas-backup/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/icloud-photos-nas-backup/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/icloud-photos-nas-backup/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/icloud-photos-nas-backup/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/icloud-photos-nas-backup/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/icloud-photos-nas-backup/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/icloud-photos-nas-backup/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/icloud-photos-nas-backup/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="Nyitott menü" data-open-label="Nyitott menü" data-close-label="Közel menü"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="../../../">otthon</a></li>
+                            <li><a href="../">Blog</a></li>
+                            <li><a href="../#backup">Visszaállítása és helyreállítása</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>Hogyan lehet menteni az iCloud Fotók eredeti NAS</h1>
+                    <p class="article-lead">Az iCloud Fotók mindennapi szinkronizálására és külön NAS másolatot készíthet.Az optimalizált iPhone tárolással rendelkező nagy könyvtárhoz kezdjen az átalakított eredeti fotókból a Macen, ha van egy elég lemezterületgel.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">Ezen az oldalon</h2>
+                        <ul>
+                        <li><a href="#check-where-full-resolution-files-are-available">Ellenőrizze, hol állnak rendelkezésre a teljes felbontású fájlok</a></li>
+                        <li><a href="#export-a-large-library-from-photos-on-a-mac">Nagy könyvtár kivonása a Mac-en található Fotókból</a></li>
+                        <li><a href="#use-the-phone-for-manageable-batches">Használja a telefonot a kezelhető csatornákhoz</a></li>
+                        <li><a href="#keep-sync-and-retention-decisions-separate">A szinkronizálás és a tartás döntések megtartása külön</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="check-where-full-resolution-files-are-available">Ellenőrizze, hol állnak rendelkezésre a teljes felbontású fájlok</h2>
+                <p>Az Optimize iPhone Storage be van kapcsolva, a Fotók alkalmazás megjelenítheti a könyvtárat még akkor is, ha a telefon kisebb verziókat tart néhány elem. iCloud tárolja a teljes felbontású eredeti. Mielőtt az iPhone-t felvett idősebb média, válasszon egy régi fotót és egy nagy videót megbízható kapcsolaton, töltse fel őket, és ellenőrizze a dimenzióikat vagy a lejátszását a NAS-ről.</p>
+                <p>A NAS mappában az exportált vagy feltöltött fájlok szerepelnek.Az Apple Photos további albumokat, kedvenceket, szerkesztési történetet és csoportosítási információkat tartalmazhat.</p>
+                <h2 id="export-a-large-library-from-photos-on-a-mac">Nagy könyvtár kivonása a Mac-en található Fotókból</h2>
+                <ol>
+                <li>Nyissa meg a könyvtárat, amely szinkronizálja az iCloud Fotókkal. A Fotók beállításaiban válassza ki az eredeti letöltés lehetőséget a Mac-re, ha elég tárolási hely van.</li>
+                <li>Válasszon egy kis dátumtartományt a Fotókban. Használja a Fájlokat → Export → Export Unmodified Original. Ha szeretné, hogy a szerkesztett megjelenése a konkrét képek, export szerkesztett másolatok egy külön megnevezett mappába.</li>
+                <li>Export egy sorozatos mappába vagy egy hitelesített írásbeli NAS részvénybe. Nagy átutalások esetén a hónaponként sorozás megkönnyíti a kudarccsú csomag visszavonását. Helyezzen lemezterületet a sorozatos másolatokhoz, amikor helyi exportál.</li>
+                <li>Nyissa meg a állandó, játsszon egy videót és ellenőrizze az egyik Live Photo párot. Mac Photos exportálja a Live Photo állandó és a videót külön fájlok formájában.</li>
+                </ol>
+                <h2 id="use-the-phone-for-manageable-batches">Használja a telefonot a kezelhető csatornákhoz</h2>
+                <p>A közelmúltbeli felvételek esetében a TorchPhoto feltöltheti az Ön által kiválasztott elemeket a megengedett iOS fotókönyvtárból a NAS-re. Adja meg az idősebb minták teljes felbontásban elérhetővé válását, mielőtt átadást ítéli meg. Ha egy csomag hiányzik az eredeti, ellenőrizze a könyvtár letöltési állapotát, a hálózatot és a Felvételi naplót. Exportálja a régebbi csomagot a Mac-ről, ha a telefon munkaterületei ismétlődően állnak vagy a telefonnak kevés szabad helyük van.</p>
+                <h2 id="keep-sync-and-retention-decisions-separate">A szinkronizálás és a tartás döntések megtartása külön</h2>
+                <p>Az Apple Fotók változások, beleértve a törléseket, szinkronizálása az eszközökön keresztül ugyanazon iCloud Fotók könyvtár. Ha a cél csak iPhone tárolást szabadít meg, miközben a szinkronizált könyvtár, Optimize Storage a releváns beállítás. Ha a cél önálló tartás, tartsa egy ellenőrzött NAS másolat plusz egy második másolat valahol túlélné a lemezhibát, lopás vagy véletlenszerű törlés a részleten.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">Dokumentáció</h2>
+                        <ul>
+                    <li><a href="https://support.apple.com/en-us/108782">Apple iCloud Fotók és Optimalizáljuk a tárolási útmutatót</a></li>
+                    <li><a href="https://support.apple.com/en-us/guide/photos/pht6e157c5f/mac">Az Apple Mac Photos export útmutatója</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Kapcsolódó útmutatók</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">2 perc olvasás</p>
+                    <h3><a href="../back-up-iphone-photos-to-nas/">Így mentheti iPhone-fotóit NAS-ra</a></h3>
+                    <p>Másolja az iPhone fotóit és videókat egy NAS-re, válasszon biztonságos célt, ellenőrizze a feltöltést, és helyreállítsa a kis mintát, mielőtt a biztonsági mentésen támaszkodik.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 perc olvasás</p>
+                    <h3><a href="../back-up-live-photos-to-nas/">Live Photo-felvételek mentése NAS-ra és visszaállítása</a></h3>
+                    <p>Tartsa a képet és a MOV-t együtt a NAS-en, párosítsa őket a TorchPhoto PRO-ban, és ellenőrizze a helyreállított Live Photo-t az Apple Photos-ben.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">2 perc olvasás</p>
+                    <h3><a href="../restore-iphone-photos-from-nas/">Hogyan ellenőrizzük a fotó biztonsági mentését és helyreállítjuk az iPhone-ra</a></h3>
+                    <p>Tesztelje a NAS fotó biztonsági mentése helyreállítása egy állandó, videó és élő Fotó iPhone. Tudja meg, hogy mi a felvételi naplók és miniatűrek valójában ellenőrizni.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">Összes útmutató megtekintése</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="lábak">
+                <a href="../../../#support">támogatás</a>
+                <a href="../../../guide.html">Felhasználói útmutató</a>
+                <a href="../../../privacy-policy.html">magánélet</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>

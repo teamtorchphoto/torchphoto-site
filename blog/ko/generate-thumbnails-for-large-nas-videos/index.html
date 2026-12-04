@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f8fd">
+    <title>대용량 NAS 동영상에 썸네일 대신 아이콘이 표시되는 이유 | TorchPhoto</title>
+    <meta name="description" content="TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.">
+    <link rel="canonical" href="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TorchPhoto">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="대용량 NAS 동영상에 썸네일 대신 아이콘이 표시되는 이유 | TorchPhoto">
+    <meta property="og:description" content="TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.">
+    <meta property="og:url" content="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/">
+    <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link rel="stylesheet" href="../../blog.css">
+    <script src="../../blog-nav.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "대용량 NAS 동영상에 썸네일 대신 아이콘이 표시되는 이유",
+      "description": "TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.",
+      "url": "https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/"
+      },
+      "inLanguage": "ko",
+      "articleSection": "문제 해결",
+      "author": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TorchPhoto",
+        "url": "https://torchphoto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://torchphoto.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://torchphoto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://torchphoto.com/blog/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "대용량 NAS 동영상에 썸네일 대신 아이콘이 표시되는 이유",
+          "item": "https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ar" href="https://torchphoto.com/blog/ar/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="bn" href="https://torchphoto.com/blog/bn/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hans" href="https://torchphoto.com/blog/zh-hans/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="zh-Hant" href="https://torchphoto.com/blog/zh-hant/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="cs" href="https://torchphoto.com/blog/cs/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="da" href="https://torchphoto.com/blog/da/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nl" href="https://torchphoto.com/blog/nl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fi" href="https://torchphoto.com/blog/fi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="fr" href="https://torchphoto.com/blog/fr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="de" href="https://torchphoto.com/blog/de/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="el" href="https://torchphoto.com/blog/el/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="he" href="https://torchphoto.com/blog/he/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hi" href="https://torchphoto.com/blog/hi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="hu" href="https://torchphoto.com/blog/hu/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="id" href="https://torchphoto.com/blog/id/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="it" href="https://torchphoto.com/blog/it/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ja" href="https://torchphoto.com/blog/ja/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ko" href="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ms" href="https://torchphoto.com/blog/ms/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="nb" href="https://torchphoto.com/blog/nb/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pl" href="https://torchphoto.com/blog/pl/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="pt-BR" href="https://torchphoto.com/blog/pt-br/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ro" href="https://torchphoto.com/blog/ro/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ru" href="https://torchphoto.com/blog/ru/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="es" href="https://torchphoto.com/blog/es-419/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="sv" href="https://torchphoto.com/blog/sv/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="th" href="https://torchphoto.com/blog/th/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="tr" href="https://torchphoto.com/blog/tr/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="uk" href="https://torchphoto.com/blog/uk/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="ur" href="https://torchphoto.com/blog/ur/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="vi" href="https://torchphoto.com/blog/vi/generate-thumbnails-for-large-nas-videos/"><link rel="alternate" hreflang="x-default" href="https://torchphoto.com/blog/generate-thumbnails-for-large-nas-videos/"></head>
+<body class="article-page">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav class="site-header-inner" aria-label="주 메뉴">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="34" height="34">TorchPhoto</a>
+            <ul class="site-nav" id="blog-menu">
+                <li><a href="../../../#features">기능</a></li>
+                <li><a href="../../../#screenshots">스크린샷</a></li>
+                <li><a href="../../../#pro">PRO</a></li>
+                <li><a href="../../../#support">지원</a></li>
+                <li><a href="../" aria-current="location">블로그</a></li>
+                <li><a class="download" href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041" aria-label="App Store에서 다운로드">다운로드</a></li>
+            </ul>
+            <details class="blog-languages"><summary aria-label="언어 선택: 한국어"><span class="blog-current-language">한국어</span></summary><div class="blog-language-menu"><a href="../../generate-thumbnails-for-large-nas-videos/" hreflang="en" lang="en" dir="auto">English</a><a href="../../ar/generate-thumbnails-for-large-nas-videos/" hreflang="ar" lang="ar" dir="auto">العربية</a><a href="../../bn/generate-thumbnails-for-large-nas-videos/" hreflang="bn" lang="bn" dir="auto">বাংলা</a><a href="../../cs/generate-thumbnails-for-large-nas-videos/" hreflang="cs" lang="cs" dir="auto">Čeština</a><a href="../../da/generate-thumbnails-for-large-nas-videos/" hreflang="da" lang="da" dir="auto">Dansk</a><a href="../../de/generate-thumbnails-for-large-nas-videos/" hreflang="de" lang="de" dir="auto">Deutsch</a><a href="../../el/generate-thumbnails-for-large-nas-videos/" hreflang="el" lang="el" dir="auto">Ελληνικά</a><a href="../../es-419/generate-thumbnails-for-large-nas-videos/" hreflang="es" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="../../fi/generate-thumbnails-for-large-nas-videos/" hreflang="fi" lang="fi" dir="auto">Suomi</a><a href="../../fr/generate-thumbnails-for-large-nas-videos/" hreflang="fr" lang="fr" dir="auto">Français</a><a href="../../he/generate-thumbnails-for-large-nas-videos/" hreflang="he" lang="he" dir="auto">עברית</a><a href="../../hi/generate-thumbnails-for-large-nas-videos/" hreflang="hi" lang="hi" dir="auto">हिन्दी</a><a href="../../hu/generate-thumbnails-for-large-nas-videos/" hreflang="hu" lang="hu" dir="auto">Magyar</a><a href="../../id/generate-thumbnails-for-large-nas-videos/" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="../../it/generate-thumbnails-for-large-nas-videos/" hreflang="it" lang="it" dir="auto">Italiano</a><a href="../../ja/generate-thumbnails-for-large-nas-videos/" hreflang="ja" lang="ja" dir="auto">日本語</a><a href="./" hreflang="ko" lang="ko" dir="auto" aria-current="page">한국어</a><a href="../../ms/generate-thumbnails-for-large-nas-videos/" hreflang="ms" lang="ms" dir="auto">Bahasa Melayu</a><a href="../../nb/generate-thumbnails-for-large-nas-videos/" hreflang="nb" lang="nb" dir="auto">Norsk bokmål</a><a href="../../nl/generate-thumbnails-for-large-nas-videos/" hreflang="nl" lang="nl" dir="auto">Nederlands</a><a href="../../pl/generate-thumbnails-for-large-nas-videos/" hreflang="pl" lang="pl" dir="auto">Polski</a><a href="../../pt-br/generate-thumbnails-for-large-nas-videos/" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="../../ro/generate-thumbnails-for-large-nas-videos/" hreflang="ro" lang="ro" dir="auto">Română</a><a href="../../ru/generate-thumbnails-for-large-nas-videos/" hreflang="ru" lang="ru" dir="auto">Русский</a><a href="../../sv/generate-thumbnails-for-large-nas-videos/" hreflang="sv" lang="sv" dir="auto">Svenska</a><a href="../../th/generate-thumbnails-for-large-nas-videos/" hreflang="th" lang="th" dir="auto">ไทย</a><a href="../../tr/generate-thumbnails-for-large-nas-videos/" hreflang="tr" lang="tr" dir="auto">Türkçe</a><a href="../../uk/generate-thumbnails-for-large-nas-videos/" hreflang="uk" lang="uk" dir="auto">Українська</a><a href="../../ur/generate-thumbnails-for-large-nas-videos/" hreflang="ur" lang="ur" dir="auto">اردو</a><a href="../../vi/generate-thumbnails-for-large-nas-videos/" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="../../zh-hans/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hans" lang="zh-Hans" dir="auto">简体中文</a><a href="../../zh-hant/generate-thumbnails-for-large-nas-videos/" hreflang="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</a></div></details>
+            <button class="blog-nav-toggle" type="button" aria-expanded="false" aria-controls="blog-menu" aria-label="메뉴 열기" data-open-label="메뉴 열기" data-close-label="메뉴 닫기"><span aria-hidden="true"></span></button>
+        </nav>
+    </header>
+    <main id="main-content">
+        <article>
+            <header class="article-header">
+                <div class="wrap">
+                    <nav class="breadcrumbs" aria-label="현재 위치">
+                        <ol>
+                            <li><a href="../../../">홈</a></li>
+                            <li><a href="../">블로그</a></li>
+                            <li><a href="../#troubleshooting">문제 해결하기</a></li>
+                        </ol>
+                    </nav>
+                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <h1>대용량 NAS 동영상에 썸네일 대신 아이콘이 표시되는 이유</h1>
+                    <p class="article-lead">일반적인 비디오 아이콘은 TorchPhoto가 큰 파일을 위해 자동 썸네일 생성을 벗어날 수 있습니다. 원본을 열어 재생을 확인하고, 그 다음 비디오 썸네일 제한을 별도로 검토합니다. 비디오는 갤러리 탭에 대한 프레임이 없었을 때조차도 올바르게 재생할 수 있습니다.</p>
+                </div>
+            </header>
+            <div class="wrap article-layout">
+                <aside class="contents-sidebar">
+                    <nav class="contents" aria-labelledby="contents-heading">
+                        <h2 id="contents-heading">이 글의 목차</h2>
+                        <ul>
+                        <li><a href="#start-with-one-small-video-and-one-large-video">1개의 작은 비디오와 1개의 큰 비디오로 시작하세요.</a></li>
+                        <li><a href="#check-the-size-setting-and-retry-a-small-group">크기 설정을 확인하고 작은 그룹을 추방하십시오.</a></li>
+                        <li><a href="#recheck-with-the-nas-offline-if-that-is-your-goal">NAS를 offline로 끌어내면 그 목표가 당신의 목표입니다.</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+                <div class="prose">
+                <h2 id="start-with-one-small-video-and-one-large-video">1개의 작은 비디오와 1개의 큰 비디오로 시작하세요.</h2>
+                <p>두 개의 클립을 같은 NAS 폴더에서 신뢰할 수 있는 Wi-Fi를 통해 열어보십시오. 둘 다 재생하면 그 폴더에 대한 썸네일을 생성하고 결과를 비교합니다. 작은 클립에 대한 사전 보기와 더 큰 1 포인트에 대한 아이콘은 썸네일 허가 또는 실패한 서버 연결 대신 썸네일 제한으로 이동합니다.</p>
+                <h2 id="check-the-size-setting-and-retry-a-small-group">크기 설정을 확인하고 작은 그룹을 추방하십시오.</h2>
+                <p>무료 플랜은 동영상 썸네일을 자동 생성할 때 50MB 크기 제한을 적용합니다. PRO에서는 무료 플랜의 고정 제한이 적용되지 않으며, 필요하면 직접 크기 제한을 설정할 수 있습니다. 건너뛴 동영상은 같은 파일을 미리보기용으로 반복해서 다운로드하지 않도록 아이콘으로 표시될 수 있습니다.</p>
+                <p>적용되는 비디오 썸네일 옵션을 검토하고, 한 개의 대표적인 클립에 대한 썸네일을 생성하려고합니다.일부 비디오는 부분 읽기를 사용하여 샘플링할 수 있습니다.다른 클립은 더 큰 전송이 필요할 수 있습니다.전체 폴더를 준비하기 전에 특히 큰 파일을 시도하기 위해 안정적인 연결을 사용합니다.</p>
+                <h2 id="recheck-with-the-nas-offline-if-that-is-your-goal">NAS를 offline로 끌어내면 그 목표가 당신의 목표입니다.</h2>
+                <p>예비 보기가 준비된 후에 연결을 해제하고 준비된 폴더를 열어줍니다. 저장된 프레임은 NAS가 접근 할 수없는 동안 비디오를 식별하는 데 도움이됩니다. 서버없이 재생할 필요가있는 경우 원본 비디오를 별도로 저장합니다.</p>
+                    <section class="sources" aria-labelledby="sources-heading">
+                        <h2 id="sources-heading">참고 문서</h2>
+                        <ul>
+                    <li><a href="../../../guide.html#generate-thumbnails">TorchPhoto 썸네일 생성 가이드</a></li>
+                    <li><a href="../../../pro.html#feature-07">TorchPhoto PRO 비디오 썸네일 제한</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </article>
+        <section class="wrap related" aria-labelledby="related-heading">
+            <h2 id="related-heading">관련 가이드</h2>
+            <div class="card-grid">
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone에서 NAS 사진 썸네일이 보이지 않을 때</a></h3>
+                    <p>TorchPhoto에서 빈, 실종 또는 혼란스러운 예보를 고치십시오. 원본, 작은 생성, 오프라인 캐시 및 알려진 폴더의 경로 변경을 확인합니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">iPhone에서 NAS 사진을 오프라인으로 보는 방법</a></h3>
+                    <p>NAS가 켜져 있을 때 TorchPhoto에서 썸네일을 만들어 두세요. 서버를 꺼도 저장된 미리보기를 볼 수 있고, 원본이 필요하면 연결이 될 때 별도로 다운로드할 수 있습니다.</p>
+                </article>
+                <article class="guide-card">
+                    <p class="card-meta">약 2분</p>
+                    <h3><a href="../prevent-mobile-data-downloads-nas-iphone/">iPhone에서 NAS 사진을 볼 때 셀룰러 데이터 줄이기</a></h3>
+                    <p>TorchPhoto의 자동 로드 원본 및 모바일 데이터 설정을 사용하여 모바일에서 자동 원본 다운로드를 피하십시오.</p>
+                </article>
+            </div>
+            <a class="back-to-blog" href="../">모든 가이드 보기</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="../../../"><img src="../../../logo.png" alt="" width="30" height="30">TorchPhoto</a>
+            <nav aria-label="하단 메뉴">
+                <a href="../../../#support">지원</a>
+                <a href="../../../guide.html">사용자 가이드</a>
+                <a href="../../../privacy-policy.html">개인정보 보호</a>
+            </nav>
+        </div>
+    </footer>
+
+
+</body></html>
