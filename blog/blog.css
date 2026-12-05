@@ -555,3 +555,8 @@ h1, h2, h3 { line-height: 1.13; text-wrap: balance; }
 @media (max-width: 22.5rem) {
     .prose thead th:first-child { width: 24%; }
 }
+
+@media (max-width: 40rem) {
+    .travel-comparison { overflow-x: auto; }
+    .travel-comparison table { min-width: 31rem; }
+}
