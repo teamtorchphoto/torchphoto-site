@@ -3,13 +3,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>將 iCloud 照片的原始檔備份到 NAS | TorchPhoto</title>
+    <title>如何將 iCloud 照片的原始檔備份至 NAS | TorchPhoto</title>
     <meta name="description" content="保持 iCloud 照片同步,同時將全解像度原件複製到 NAS,包括最佳化 iPhone 圖書館和包裝 Live Photos。">
     <link rel="canonical" href="https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="zh_TW">
-    <meta property="og:title" content="將 iCloud 照片的原始檔備份到 NAS | TorchPhoto">
+    <meta property="og:title" content="如何將 iCloud 照片的原始檔備份至 NAS | TorchPhoto">
     <meta property="og:description" content="保持 iCloud 照片同步,同時將全解像度原件複製到 NAS,包括最佳化 iPhone 圖書館和包裝 Live Photos。">
     <meta property="og:url" content="https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
@@ -23,7 +23,8 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "將 iCloud 照片的原始檔備份到 NAS",
+      "dateModified": "2026-12-05",
+      "headline": "如何將 iCloud 照片的原始檔備份至 NAS",
       "description": "保持 iCloud 照片同步,同時將全解像度原件複製到 NAS,包括最佳化 iPhone 圖書館和包裝 Live Photos。",
       "url": "https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/",
       "mainEntityOfPage": {
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/"
       },
       "inLanguage": "zh-Hant",
-      "articleSection": "備份",
+      "articleSection": "備份與還原",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -65,7 +66,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "將 iCloud 照片的原始檔備份到 NAS",
+          "name": "如何將 iCloud 照片的原始檔備份至 NAS",
           "item": "https://torchphoto.com/blog/zh-hant/icloud-photos-nas-backup/"
         }
       ]
@@ -99,11 +100,11 @@
                         <ol>
                             <li><a href="../../../">首頁</a></li>
                             <li><a href="../">部落格</a></li>
-                            <li><a href="../#backup">備份與復原</a></li>
+                            <li><a href="../#backup">備份與還原</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>將 iCloud 照片的原始檔備份到 NAS</h1>
+                    <p class="article-meta">備份與還原 <span aria-hidden="true">·</span> 約 2 分鐘可讀完</p>
+                    <h1>如何將 iCloud 照片的原始檔備份至 NAS</h1>
                     <p class="article-lead">您可以將 iCloud 照片儲存到日常同步,並建立一個單獨的 NAS 副本. 對於具有最佳化 iPhone 儲存的圖書館,請從 Mac 上從 Photos 出口未修改的原件,如果您有足夠的磁碟空間。</p>
                 </div>
             </header>
@@ -113,7 +114,7 @@
                         <h2 id="contents-heading">本頁內容</h2>
                         <ul>
                         <li><a href="#check-where-full-resolution-files-are-available">檢視完整解析檔案在哪裡可用</a></li>
-                        <li><a href="#export-a-large-library-from-photos-on-a-mac">從Mac上的照片中提取大圖書館</a></li>
+                        <li><a href="#export-a-large-library-from-photos-on-a-mac">在 Mac 上的照片應用程式中匯出大型相簿</a></li>
                         <li><a href="#use-the-phone-for-manageable-batches">使用手機可管理的包裝</a></li>
                         <li><a href="#keep-sync-and-retention-decisions-separate">保持同步和保留決策分開</a></li>
                         </ul>
@@ -123,12 +124,12 @@
                 <h2 id="check-where-full-resolution-files-are-available">檢視完整解析檔案在哪裡可用</h2>
                 <p>隨著 iPhone Storage 啟動,照片應用程式可以顯示圖書館,即使手機擁有一些專案的較小版本。iCloud 儲存全解像原始版. 在依靠 iPhone 上傳到更老媒體之前,在可靠連線上選擇舊照片和大影片,上傳它們並從 NAS 驗證其尺寸或播放回復。</p>
                 <p>一個 NAS 資料夾包含您出口或上傳的檔案. Apple Photos 還可以保留專輯、喜愛、編輯歷史和組合資訊. 單獨計劃您想要儲存的任何圖書館結構。</p>
-                <h2 id="export-a-large-library-from-photos-on-a-mac">從Mac上的照片中提取大圖書館</h2>
+                <h2 id="export-a-large-library-from-photos-on-a-mac">在 Mac 上的照片應用程式中匯出大型相簿</h2>
                 <ol>
                 <li>開啟與 iCloud Photos 同步的資料庫。在相片設定中，若儲存空間充足，請選擇「將原版下載到本 Mac」。在開始大量批次下載前，讓原版完成下載。</li>
-                <li>在照片中選擇一個小日期範圍. 使用檔案 → 出口 → 出口未修改原始. 如果您也希望特定影象的編輯顯示,則將編輯副本匯入單獨命名資料夾。</li>
+                <li>在照片應用程式中選取短日期範圍。使用 File → Export → Export Unmodified Original。若您也想要特定影像的編輯後樣貌，則將編輯後副本匯出至另行命名的資料夾。</li>
                 <li>匯出至置換資料夾或至已驗證的可寫 NAS 分享。對於大規模傳輸，按月份進行置換可讓重試失敗批次更簡單。在本地匯出時，請為置換副本保留磁碟空間。</li>
-                <li>開啟一個靜止,播放一個影片,並檢查一個 Live Photo 對。Mac Photos 將 Live Photo 的靜止和影片作為單獨的檔案出口。</li>
+                <li>先開啟一張靜態照片、播放一段影片，再檢查一張原況照片的兩個檔案。在 Mac 的「照片」輸出原始檔時，原況照片的靜態影像和影片會分開儲存。搬移時把同一次拍攝的兩個檔案一起移過去。</li>
                 </ol>
                 <h2 id="use-the-phone-for-manageable-batches">使用手機可管理的包裝</h2>
                 <p>對於最近的拍攝,TorchPhoto可以從允許的iOS照片圖書館上傳您選擇的專案到NAS。 讓老樣品在審查轉換之前能夠在全解析度上獲取時間. 如果一套錯過原件,請檢查圖書館下載狀態、網路和上傳日誌. 將舊套件從Mac中出口,如果手機工作流重複停機或手機有少量免費空間。</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">相關指南</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">如何將 iPhone 照片備份到 NAS</a></h3>
                     <p>將 iPhone 照片和影片複製到 NAS,選擇安全目的地,驗證上傳,並在依靠您的備份之前恢復一個小樣本。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../back-up-live-photos-to-nas/">如何將原況照片備份到 NAS 並還原</a></h3>
                     <p>保持在 NAS 上保持靜態影象和MOV,將其配對到 TorchPhoto PRO 中,並在 Apple Photos 中驗證恢復的Live Photo。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../restore-iphone-photos-from-nas/">檢查 NAS 上的照片備份並還原到 iPhone</a></h3>
                     <p>透過將靜圖、影片和原況照片還原到 iPhone，來測試你的 NAS 照片備份。了解上傳紀錄和縮圖究竟能驗證什麼。</p>
                 </article>

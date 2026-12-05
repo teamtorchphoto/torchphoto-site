@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhoneでNASの写真のサムネイルが表示されないとき",
       "description": "TorchPhotoにおける空白、欠落、またはぼやけたプレビューを修正してください。オリジナルファイル、サムネイル生成処理、オフラインキャッシュ、および既知のフォルダ内のパス変更を確認してください。",
       "url": "https://torchphoto.com/blog/ja/fix-missing-nas-photo-thumbnails-iphone/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/fix-missing-nas-photo-thumbnails-iphone/"
       },
       "inLanguage": "ja",
-      "articleSection": "トラブルシューティング",
+      "articleSection": "困ったとき",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,12 +100,12 @@
                         <ol>
                             <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#troubleshooting">問題を解決する</a></li>
+                            <li><a href="../#troubleshooting">困ったとき</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">困ったとき <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>iPhoneでNASの写真のサムネイルが表示されないとき</h1>
-                    <p class="article-lead">正常な接続状態で、1つの既知JPEGファイルを含むフォルダを開き、そのオリジナルファイルを開こうと試してください。オリジナルが開ければ、その項目に対してサムネイルを生成してください。もし開けない場合は、プレビューを再構築する前にサーバー接続、パス、読み取り権限を確認してください。</p>
+                    <p class="article-lead">正常な接続状態では、既知のJPEGファイルを1つ含むフォルダを開き、そのオリジナルファイルを開こうとしてみてください。オリジナルが開ければ、その項目のサムネイルを生成してください。もし開けない場合は、再構築するプレビューのサーバー接続、パス、読み取り権限を確認してください。</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -114,7 +115,7 @@
                         <ul>
                         <li><a href="#separate-empty-folders-from-blank-previews">空のフォルダと空白のプレビューの区別を行ってください。</a></li>
                         <li><a href="#check-quality-and-original-loading-separately">品質とオリジナルファイルの読み込み状況をそれぞれ確認してください。</a></li>
-                        <li><a href="#recover-the-smallest-affected-set">最小の影響を受けたセットを回復する</a></li>
+                        <li><a href="#recover-the-smallest-affected-set">最も小さな影響を受けたセットを復元してください</a></li>
                         <li><a href="#check-cache-capacity-before-a-large-rebuild">大規模再建前にキャッシュ容量をチェックする</a></li>
                         </ul>
                     </nav>
@@ -129,10 +130,10 @@
                 <li>プレビューは表示されるものの、オリジナルファイルはソフト状態のままになったり開けない場合：オリジナルファイルを手動で要求してください。その後、症状がセルラーネットワークでのみ発生する場合は、オリジナルを自動読み込み機能、カウントダウン時間、モバイルデータ設定を確認してください。</li>
                 <li>オフラインのみ欠落している場合：このiPhoneで保存済みのサーバーおよび現在のフォルダパスに対してサムネイルを生成したことを確認してください。キャッシュにそのプレビューがまだ保持されているかどうかを検証してください。</li>
                 </ul>
-                <h2 id="recover-the-smallest-affected-set">最小の影響を受けたセットを回復する</h2>
+                <h2 id="recover-the-smallest-affected-set">最も小さな影響を受けたセットを復元してください</h2>
                 <ol>
-                <li>テスト中に既存のカッシュ予測を保持します. 1 つのフォルダーと数少ない目に見えるオリジナルを選択します。</li>
-                <li>iPhoneに接続中にサムネイルを生成し、その後フォルダーに戻ってプレビューセットが表示されているか確認してください。オフラインでの閲覧を目的としている場合は、短時間切断して同じフォルダーで再度テストしてください。</li>
+                <li>テスト中は既存のキャッシュされたプレビューを保持してください。1つのフォルダといくつかの可視オリジナルファイルを選んでください。</li>
+                <li>NASに接続できる間にサムネイルを作成します。フォルダを開き直し、サムネイルが表示されるか確認してください。オフラインでの表示を試すには、NASとの接続を切って同じフォルダをもう一度開きます。</li>
                 <li>ライブフォトが移動した場合は、新しいフォルダーパスを確認し、その場所に対するプレビューを再生成してください。もし準備済みの項目がタイムラインビューアーだけに欠けている場合は、それが別の日付でグループ化されていたかどうかを確認してください。</li>
                 </ol>
                 <h2 id="check-cache-capacity-before-a-large-rebuild">大規模再建前にキャッシュ容量をチェックする</h2>
@@ -152,17 +153,17 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../browse-nas-photos-offline-iphone/">iPhoneでNASの写真をオフラインで見る方法</a></h3>
                     <p>NASがオンラインの間にTorchPhotoのサムネイルを準備し、シャットダウン後に保存されたプレビューを閲覧してください。ダウンロードしたオリジナル画像が必要になるタイミングは把握しておきましょう。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhoneがNASに接続できないときの確認ポイント</a></h3>
                     <p>iPhone-to-NASタイムアウト、拒否されたログイン、空のSMBシェア、またはステップ・ステップチェックリストと2番目のクライアントテストでアップロードが失敗したことを診断します。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">タイムラインビューアでNASの写真を日付や場所別に見る</a></h3>
                     <p>TorchPhoto PROのタイムラインビューを使用して、年・月・日順またはサーバー間マップで写真を閲覧できます。サムネイル、撮影日、GPSが表示内容に与える影響について確認してください。</p>
                 </article>

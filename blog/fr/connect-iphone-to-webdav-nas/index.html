@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Connecter TorchPhoto à un NAS via WebDAV en HTTPS",
       "description": "Trouver le point de fin WebDAV, se connecter à celui-ci depuis l’iPhone et distinguer les erreurs de certificat, de signature et de dossier.",
       "url": "https://torchphoto.com/blog/fr/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/fr/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "fr",
-      "articleSection": "Connexions",
+      "articleSection": "Connecter un NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Accueil</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Connectez votre NAS</a></li>
+                            <li><a href="../#connections">Connecter un NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Connecter un NAS <span aria-hidden="true">·</span> 2 min de lecture</p>
                     <h1>Connecter TorchPhoto à un NAS via WebDAV en HTTPS</h1>
                     <p class="article-lead">Utilisez le point de fin HTTPS WebDAV que votre administrateur NAS fournit. Dans TorchPhoto, sélectionnez WebDAV et HTTPS, puis vérifiez l'hébergement, le port, le compte et la dossier de démarrage contre ce point de fin. Un URL du panneau NAS et un URL du service de fichiers WebDAV peuvent ressembler à la même manière.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Obtenez l'adresse WebDAV du serveur</h2>
-                <p>Copiez le point de fin des paramètres de service NAS. Si le point de fin est https://storage.example.com:8443/dav/photos/, son hôte est storage.example.com, son port est 8443 et la route commence avec /dav/photos/. Les valeurs d'exemple sont les locataires.</p>
+                <p>Relevez l’adresse WebDAV dans les réglages du service de fichiers du NAS. Dans l’exemple https://storage.example.com:8443/dav/photos/, l’hôte est storage.example.com, le port est 8443 et le chemin du dossier est /dav/photos/. Pour vous connecter, utilisez l’adresse, le chemin et les droits d’accès de votre serveur.</p>
                 <p>Utilisez le nom d'hôte que couvre le certificat HTTPS. Une adresse IP privée peut atteindre la même boîte et encore échouer la vérification du certificat. Si vous gérez le NAS, corriger le certificat ou le point de fin avant de tester les téléchargements.</p>
                 <h2 id="test-the-path-with-one-original">Testez la route avec un original</h2>
                 <ol><li>Choisissez WebDAV dans TorchPhoto, sélectionnez HTTPS et entrez l'hébergement, le port et la voie de départ.</li><li>Inscrivez-vous avec le compte qui a la permission de lire la dossier cible.</li><li>Testez la connexion, ouvrez la dossier attendue et chargez un original que vous reconnaissez.</li><li>Si c'est un but de sauvegarde, télécharger un petit fichier dans un sous-file de test écrite et ouvrir la copie du NAS.</li></ol>

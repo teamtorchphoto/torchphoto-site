@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "เปิดโฟลเดอร์รูปภาพที่แชร์บน QNAP NAS จาก iPhone ผ่าน SMB",
       "description": "เชื่อมต่อ TorchPhoto ไปยัง QNAP QTS Photo Sharing ด้วยการทดสอบอ่าน/เขียนขนาดเล็กและแก้ไขที่ใช้งานง่ายสําหรับบัญชีที่สามารถสํารวจ แต่ไม่สามารถอัพโหลดได้",
       "url": "https://torchphoto.com/blog/th/connect-iphone-to-qnap-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/th/connect-iphone-to-qnap-nas/"
       },
       "inLanguage": "th",
-      "articleSection": "การเชื่อมต่อ",
+      "articleSection": "เชื่อมต่อ NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">หน้าหลัก</a></li>
                             <li><a href="../">บล็อก</a></li>
-                            <li><a href="../#connections">เชื่อมต่อ NAS ของคุณ</a></li>
+                            <li><a href="../#connections">เชื่อมต่อ NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">เชื่อมต่อ NAS <span aria-hidden="true">·</span> อ่านประมาณ 2 นาที</p>
                     <h1>เปิดโฟลเดอร์รูปภาพที่แชร์บน QNAP NAS จาก iPhone ผ่าน SMB</h1>
                     <p class="article-lead">เปิดใช้งาน Microsoft Networking บน QNAP จากนั้นเชื่อมต่อจาก iPhone ด้วยบัญชี NAS ที่มีการเข้าถึงส่วนที่ถูกต้อง ใช้บัญชีอ่านเพียงเพื่อดูหรือจุดหมายปลายทางที่สามารถเขียนได้แยกต่างหากสําหรับการสํารองข้อมูลโทรศัพท์</p>
                 </div>
@@ -114,7 +115,7 @@
                         <ul>
                         <li><a href="#confirm-smb-and-set-up-two-destinations">ตรวจสอบ SMB และตั้งค่าสองจุดหมายปลายทาง</a></li>
                         <li><a href="#prove-the-basic-connection-before-backing-up">ตรวจสอบการเชื่อมต่อพื้นฐานก่อนที่จะสนับสนุน</a></li>
-                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">Fix a share you can browse but cannot write to การแก้ไขส่วนที่คุณสามารถท่อง แต่ไม่สามารถเขียนได้</a></li>
+                        <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">เปิดโฟลเดอร์แชร์ได้ แต่อัปโหลดไฟล์ไม่ได้</a></li>
                         <li><a href="#keep-the-connection-predictable">ปรับการเชื่อมต่อที่คาดการณ์ได้</a></li>
                         </ul>
                     </nav>
@@ -130,7 +131,7 @@
                 <li>ใน TorchPhoto เพิ่มเซิร์ฟเวอร์ SMB ที่มีที่อยู่ NAS และเข้าสู่ระบบเดียวกัน เขียนเส้นทางรากเริ่มต้นด้วยชื่อส่วนร่วม QTS เช่น PhoneImports/Alex-iPhone</li>
                 <li>เปิดปลายทางใน TorchPhoto, ดาวน์โหลดตัวอย่างและตรวจสอบมันใน QNAP File Station จากนั้นดาวน์โหลดหรือเปิดเดิมเพื่อให้แน่ใจว่าบัญชีเดียวกันสามารถอ่านสําเนา</li>
                 </ol>
-                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">Fix a share you can browse but cannot write to การแก้ไขส่วนที่คุณสามารถท่อง แต่ไม่สามารถเขียนได้</h2>
+                <h2 id="fix-a-share-you-can-browse-but-can-t-write-to">เปิดโฟลเดอร์แชร์ได้ แต่อัปโหลดไฟล์ไม่ได้</h2>
                 <p>ใน QTS, ตรวจสอบอนุญาตของบัญชีสําหรับส่วนและกฎใด ๆ บนโฟลเดอร์ปลายทาง การเข้าร่วมกลุ่มอาจส่งผลกระทบต่ออนุญาตที่มีประสิทธิภาพ การทดสอบด้วยบัญชีของโทรศัพท์ของคุณเอง: การดําเนินงานที่ประสบความสําเร็จในสถานีไฟล์กับบัญชีผู้ดูแลระบบบอกคุณไม่กี่คําเกี่ยวกับอนุญาตที่ iPhone ได้รับ</p>
                 <p>หากการเขียนลงโฟลเดอร์หนึ่งสำเร็จแต่อีกโฟลเดอร์ล้มเหลว ให้ตรวจสอบสิทธิ์การเข้าถึงของโฟลเดอร์ที่สอง และยืนยันว่า TorchPhoto กำลังชี้ไปยังโฟลเดอร์ที่คุณทดสอบไว้ หากการเขีย้ายทั้งหมดล้มเหลว ให้ตรวจสอบว่าชุมชนนั้นสามารถเขีย้ายได้สำหรับผู้ใช้ที่เกี่ยวข้อง และแผงดิสก์มีพื้นที่ว่างก่อนลองทำการเขีย้ายภาพจำนวนมากอีกครั้ง</p>
                 <h2 id="keep-the-connection-predictable">ปรับการเชื่อมต่อที่คาดการณ์ได้</h2>
@@ -150,17 +151,17 @@
             <h2 id="related-heading">คู่มือที่เกี่ยวข้อง</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone เชื่อมต่อกับ NAS ไม่ได้ใช่ไหม? ตรวจสอบสาเหตุ</a></h3>
                     <p>การวินิจฉัยการชั่วคราว iPhone-to-NAS, การเข้าสู่ระบบที่ปฏิเสธการแบ่งปัน SMB ว่างเปล่าหรือการอัพโหลดที่ไม่ประสบความสําเร็จด้วยรายการตรวจสอบขั้นตอนและทดสอบลูกค้าครั้งที่สอง</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">วิธีสำรองรูปภาพจาก iPhone ไปยัง NAS</a></h3>
                     <p>คัดลอกภาพและวิดีโอ iPhone ไปยัง NAS, เลือกจุดหมายปลายทางที่ปลอดภัยตรวจสอบการอัพโหลดและคืนตัวอย่างเล็ก ๆ ก่อนที่จะเชื่อมต่อกับ backup ของคุณ</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">เปรียบเทียบ SMB, SFTP, WebDAV, FTP และ FTPS สำหรับรูปภาพบน NAS</a></h3>
                     <p>การเปรียบเทียบ SMB, SFTP, HTTPS WebDAV, FTP และ FTPS ดูโปรโตคอล TorchPhoto สามารถใช้ในการสํารวจและบันทึกภาพ NAS</p>
                 </article>

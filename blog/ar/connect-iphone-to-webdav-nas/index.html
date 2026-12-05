@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "ربط TorchPhoto بخادم NAS عبر WebDAV الآمن (HTTPS)",
       "description": "العثور على نقطة الانتهاء من WebDAV، والاتصال بها من iPhone، وتمييز شهادة، تسجيل الدخول، ومجلد خطأ المسار.",
       "url": "https://torchphoto.com/blog/ar/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ar/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "ar",
-      "articleSection": "الاتصالات",
+      "articleSection": "الاتصال بوحدة NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">الرئيسية</a></li>
                             <li><a href="../">المدونة</a></li>
-                            <li><a href="../#connections">توصيل NAS الخاص بك</a></li>
+                            <li><a href="../#connections">الاتصال بوحدة NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">الاتصال بوحدة NAS <span aria-hidden="true">·</span> دقيقتان للقراءة</p>
                     <h1>ربط TorchPhoto بخادم NAS عبر WebDAV الآمن (HTTPS)</h1>
                     <p class="article-lead">استخدم النقطة النهائية HTTPS WebDAV التي يقدمها مدير NAS الخاص بك. في TorchPhoto، حدد WebDAV و HTTPS، ثم تحقق من المضيف والميناء والحساب ومجلد البدء ضد تلك النقطة النهائية.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">احصل على عنوان WebDAV من الخادم</h2>
-                <p>نسخ النقطة النهائية من إعدادات خدمة الملفات NAS. إذا كانت النقطة النهائية هي https://storage.example.com:8443/dav/photos/، فإن مستودعها هو storage.example.com، وميناءها هو 8443 وبدأ المسار ب /dav/photos/.</p>
+                <p>انسخ عنوان WebDAV من إعدادات خدمة الملفات في NAS. في العنوان النموذجي https://storage.example.com:8443/dav/photos/ يكون اسم المضيف storage.example.com، والمنفذ 8443، ومسار المجلد /dav/photos/. هذه قيم توضيحية؛ استخدم العنوان والمسار وصلاحيات الدخول التي يوفّرها خادمك.</p>
                 <p>استخدم اسم المضيف الذي يغطي شهادة HTTPS. يمكن أن تصل عنوان IP الخاص إلى نفس الصندوق ولا يزال يفشل في التحقق من شهادة. إذا كنت تدير NAS، تصحيح شهادة أو نقطة النهاية قبل اختبار تحميلات.</p>
                 <h2 id="test-the-path-with-one-original">اختبار المسار مع واحد الأصلي</h2>
                 <ol><li>اختر WebDAV في TorchPhoto، حدد HTTPS، ثم أدخل المضيف والميناء والطريق الأولي.</li><li>تسجيل الدخول باستخدام الحساب الذي لديه صلاحية قراءة المجلد المستهدف.</li><li>اختبار الاتصال، فتح المجلد المتوقع وتحميل صورة أصلية تعرفها.</li><li>إذا كان هذا مكان نسخ احتياطي، رفع ملف صغير إلى مجلد فرعي اختباري قابل للكتابة وفتح النسخة من NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">أدلة ذات صلة</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">قراءة في دقيقتين</p>
+                    <p class="card-meta">دقيقتان للقراءة</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">مقارنة SMB وSFTP وWebDAV وFTP وFTPS لصور NAS</a></h3>
                     <p>مقارنة SMB و SFTP و HTTPS WebDAV و FTP و FTPS. انظر ما هي البروتوكولات التي يمكن أن تستخدمها TorchPhoto لتصفح وتخزين صور NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">قراءة في دقيقتين</p>
+                    <p class="card-meta">دقيقتان للقراءة</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">تعذّر اتصال iPhone بخادم NAS؟ حدّد سبب المشكلة</a></h3>
                     <p>تشخيص وقت iPhone-to-NAS، رفض تسجيل الدخول، حصة SMB فارغة أو فشل التحميل مع خطوة بخطوة قائمة التحقق واختبار العميل الثاني.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">قراءة في دقيقتين</p>
+                    <p class="card-meta">دقيقتان للقراءة</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">كيفية نسخ صور iPhone احتياطيًا إلى NAS</a></h3>
                     <p>نسخ صور وأفلام iPhone إلى NAS، واختر وجهة آمنة، والتحقق من تحميل، واستعادة عينة صغيرة قبل الاعتماد على النسخ الاحتياطي الخاص بك.</p>
                 </article>

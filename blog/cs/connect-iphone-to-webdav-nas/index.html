@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Připojení TorchPhoto k NAS přes HTTPS WebDAV",
       "description": "Najděte WebDAV endpoint, připojte se k němu z iPhone a rozlišujte chyby certifikátu, přihlášení a cesty ke složce.",
       "url": "https://torchphoto.com/blog/cs/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/cs/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "cs",
-      "articleSection": "spojení",
+      "articleSection": "Připojení k NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Úvod</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Připojení NAS</a></li>
+                            <li><a href="../#connections">Připojení k NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Připojení k NAS <span aria-hidden="true">·</span> 2 min čtení</p>
                     <h1>Připojení TorchPhoto k NAS přes HTTPS WebDAV</h1>
                     <p class="article-lead">V TorchPhoto vyberte WebDAV a HTTPS, pak zkontrolujte host, port, účet a start folder proti tomuto koncovému bodu. URL panelu NAS a URL souboru WebDAV může vypadat podobně.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Získejte adresu WebDAV ze serveru</h2>
-                <p>Kopírujte koncový bod z nastavení souboru služby NAS. Pokud je koncový bod https://storage.example.com:8443/dav/photos/, jeho hostitelem je storage.example.com, jeho portem je 8443 a cesta začíná /dav/photos/.</p>
+                <p>Adresu WebDAV najdete v nastavení souborové služby na NAS. U příkladu https://storage.example.com:8443/dav/photos/ je hostitel storage.example.com, port 8443 a cesta ke složce /dav/photos/. Při připojení použijte adresu, cestu a oprávnění ze svého serveru.</p>
                 <p>Použijte hostovací název, který certifikát HTTPS pokrývá. soukromá IP adresa může dosáhnout stejného pole a stále selhává ověřování certifikátu. Pokud spravujete NAS, opravte certifikát nebo koncový bod před testováním nahrávek.</p>
                 <h2 id="test-the-path-with-one-original">Otestujte cestu pomocí jednoho originálu</h2>
                 <ol><li>V TorchPhoto vyberte WebDAV, vyberte HTTPS a zadejte host, port a výchozí cestu.</li><li>Přihlaste se s účtem, který má povolení k přečtení cílového složky.</li><li>Otestujte spojení, otevřete očekávanou složku a načtěte jeden originál, který rozpoznáváte.</li><li>Pokud je to zálohování, nahrajte jeden malý soubor do písatelné podformátové složky a otevřete kopii z NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Související příručky</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP a FTPS pro fotky na NAS: srovnání</a></h3>
                     <p>Porovnejte SMB, SFTP, HTTPS WebDAV, FTP a FTPS. Zjistěte, které protokoly TorchPhoto může používat k prohlížení a zálohování fotografií NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone se nepřipojí k NAS? Jak najít příčinu</a></h3>
                     <p>Diagnostika iPhone-to-NAS časovku, odmítnutého přihlášení, prázdného podílu SMB nebo neúspěšného nahrávání s kontrolním seznamem krok za krokem a testem druhého klienta.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Jak zálohovat fotky z iPhonu na NAS</a></h3>
                     <p>Kopírujte fotografie a videa iPhonu do NAS, vyberte bezpečnou destinaci, ověřte nahrávání a obnovte malý vzorek před spoléhat na zálohování.</p>
                 </article>

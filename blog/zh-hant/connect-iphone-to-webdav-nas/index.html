@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "透過 HTTPS WebDAV 將 TorchPhoto 連接到 NAS",
       "description": "查詢 WebDAV 終點,從 iPhone 連線到它,並區分證書、登入和資料夾路線錯誤。",
       "url": "https://torchphoto.com/blog/zh-hant/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/zh-hant/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "zh-Hant",
-      "articleSection": "連接",
+      "articleSection": "連線至 NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">首頁</a></li>
                             <li><a href="../">部落格</a></li>
-                            <li><a href="../#connections">連接您的NAS</a></li>
+                            <li><a href="../#connections">連線至 NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">連線至 NAS <span aria-hidden="true">·</span> 約 2 分鐘可讀完</p>
                     <h1>透過 HTTPS WebDAV 將 TorchPhoto 連接到 NAS</h1>
                     <p class="article-lead">使用NAS管理員提供的HTTPS WebDAV終點。在TorchPhoto中，選擇WebDAV與HTTPS，然後將主機、埠、帳號及起始資料夾與該終點對應起來。NAS控制面板URL與WebDAV檔案服務URL可能看起來相似。</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">從伺服器獲取 WebDAV 地址</h2>
-                <p>將終點從 NAS 檔案服務設定複製. 如果終點是 https://storage.example.com:8443/dav/photos/,其主機是 storage.example.com,其埠是 8443 路徑開始於 /dav/photos/. 示例值是位置持有者. 使用路徑和訪問許可從您自己的服務。</p>
+                <p>在 NAS 的檔案服務設定中找到 WebDAV 位址。以 https://storage.example.com:8443/dav/photos/ 為例，主機名稱是 storage.example.com、連接埠是 8443、資料夾路徑是 /dav/photos/。實際連線時請使用自己的 NAS 位址、路徑和存取權限。</p>
                 <p>使用 HTTPS 證書所覆蓋的主名. 一個私人 IP 地址可以到達相同的框,並且仍然無法驗證證書。 如果您管理 NAS,在測試上傳之前修復證書或終點。</p>
                 <h2 id="test-the-path-with-one-original">用原始的路徑測試</h2>
                 <ol><li>在 TorchPhoto 中選擇 WebDAV,選擇 HTTPS 並輸入主機、港口和起點路徑。</li><li>登入與有權閱讀目標資料夾的帳戶。</li><li>測試連線，開啟預期資料夾並載入一個你認得的原始照片。</li><li>如果這是備份目的地,將一個小檔案上傳到可寫的測試子資料夾中,然後從 NAS 開啟副本。</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">相關指南</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 照片連線方式比較：SMB、SFTP、WebDAV、FTP 和 FTPS</a></h3>
                     <p>比較 SMB、SFTP、HTTPS WebDAV、FTP 和 FTPS. 檢視 TorchPhoto 可以使用哪些協議瀏覽和備份 NAS 照片。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone 連不上 NAS？逐步找出原因</a></h3>
                     <p>診斷 iPhone-to-NAS 時間,拒絕登入,空的 SMB 共享或未成功上傳,並透過步驟檢查列表和第二客戶端測試。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">如何將 iPhone 照片備份到 NAS</a></h3>
                     <p>將 iPhone 照片和影片複製到 NAS,選擇安全目的地,驗證上傳,並在依靠您的備份之前恢復一個小樣本。</p>
                 </article>

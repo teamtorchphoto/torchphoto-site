@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Conecta TorchPhoto a tu NAS mediante WebDAV con HTTPS",
       "description": "Encuentra el punto final de WebDAV, conecta con él desde el iPhone y distingue los errores de certificado, entrada y ruta de la cartera.",
       "url": "https://torchphoto.com/blog/es-419/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/es-419/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "es-419",
-      "articleSection": "Conexiones",
+      "articleSection": "Conectar el NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Inicio</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Conecta tu NAS</a></li>
+                            <li><a href="../#connections">Conectar el NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Conectar el NAS <span aria-hidden="true">·</span> 2 min de lectura</p>
                     <h1>Conecta TorchPhoto a tu NAS mediante WebDAV con HTTPS</h1>
                     <p class="article-lead">Utilice el punto final de HTTPS WebDAV que proporciona su administrador NAS. En TorchPhoto, seleccione WebDAV y HTTPS, luego verifique el alojamiento, el puerto, la cuenta y la pasta de inicio contra ese punto final. Un URL del dashboard NAS y un URL del servicio de archivos WebDAV pueden parecer parecidos.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Obtenga la dirección WebDAV desde el servidor</h2>
-                <p>Copiar el punto final de las configuraciones de servicio de archivo NAS. Si el punto final es https://storage.example.com:8443/dav/photos/, su alojamiento es storage.example.com, su puerto es 8443 y el camino comienza con /dav/photos/. Valores de ejemplo son los titulares de lugar.</p>
+                <p>Busca la dirección WebDAV en la configuración del servicio de archivos del NAS. En el ejemplo https://storage.example.com:8443/dav/photos/, el servidor es storage.example.com, el puerto es 8443 y la ruta de la carpeta es /dav/photos/. Para conectarte, usa la dirección, la ruta y los permisos de tu propio NAS.</p>
                 <p>Utilice el nombre de host que el certificado HTTPS cubre.Una dirección IP privada puede llegar a la misma caja y todavía no verifica el certificado.Si gestiona el NAS, corregir el certificado o el punto final antes de testar las cargas.</p>
                 <h2 id="test-the-path-with-one-original">Testar el camino con una original</h2>
                 <ol><li>Seleccione WebDAV en TorchPhoto, seleccione HTTPS y ingrese en el alojamiento, el puerto y la ruta de inicio.</li><li>Inscribe con la cuenta que tiene permiso para leer la pasta de destino.</li><li>Teste la conexión, abre la pasta esperada y cargue una original que reconozca.</li><li>Si se trata de un destino de backup, cargue un pequeño archivo a una subfilaje de prueba escrita y abra la copia del NAS.</li></ol>
@@ -143,7 +144,7 @@
                 <article class="guide-card">
                     <p class="card-meta">2 min de lectura</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP y FTPS para fotos en un NAS: comparación</a></h3>
-                    <p>Compare SMB, SFTP, HTTPS WebDAV, FTP y FTPS. Ver qué protocolos TorchPhoto puede usar para navegar y backup fotos de NAS.</p>
+                    <p>Descubre las diferencias entre SMB, SFTP, WebDAV por HTTPS, FTP y FTPS. Revisa cuáles puedes usar con TorchPhoto para ver y respaldar fotos de tu NAS.</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">2 min de lectura</p>

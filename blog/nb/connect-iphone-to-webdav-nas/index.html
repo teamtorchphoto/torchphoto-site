@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Koble TorchPhoto til NAS med WebDAV over HTTPS",
       "description": "Finn WebDAV-endpoenget, koble til det fra iPhone og skille sertifikat, logg inn og mappefeil.",
       "url": "https://torchphoto.com/blog/nb/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/nb/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "nb",
-      "articleSection": "Forbindelser",
+      "articleSection": "Koble til NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Forside</a></li>
                             <li><a href="../">Blogg</a></li>
-                            <li><a href="../#connections">Koble til NAS-en din</a></li>
+                            <li><a href="../#connections">Koble til NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Koble til NAS <span aria-hidden="true">·</span> 2 min lesetid</p>
                     <h1>Koble TorchPhoto til NAS med WebDAV over HTTPS</h1>
                     <p class="article-lead">Bruk HTTPS WebDAV endpoint som NAS-administratoren gir. I TorchPhoto velger du WebDAV og HTTPS, sjekker deretter host, port, konto og startmappen mot det endpoint. En NAS-dashboard URL og en WebDAV filtjeneste URL kan se likt ut.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Få WebDAV-adressen fra serveren</h2>
-                <p>Kopier slutten av NAS fil-tjenesteinnstillingene. Hvis slutten er https://storage.example.com:8443/dav/photos/, er den vertshost storage.example.com, porten er 8443 og veien begynner med /dav/photos/. Eksempelverdier er plassinnehavere. Bruk veien og tilgang tillatelser fra din egen tjeneste.</p>
+                <p>Finn WebDAV-adressen i innstillingene for filtjenesten på NAS-en. I eksemplet https://storage.example.com:8443/dav/photos/ er vertsnavnet storage.example.com, porten 8443 og mappestien /dav/photos/. Bruk adressen, stien og tilgangsrettighetene som gjelder din egen NAS.</p>
                 <p>Bruk hostnavnet som HTTPS-sertifikatet dekker.En privat IP-adresse kan nå samme boksen og fortsatt feilsomt sertifikat verifisering.Hvis du administrerer NAS, korrigere sertifikatet eller slutten før testing oppgaver.</p>
                 <h2 id="test-the-path-with-one-original">Test veien med en original</h2>
                 <ol><li>Velg WebDAV i TorchPhoto, velg HTTPS og skriv inn host, port og startveien.</li><li>Logg inn med kontoen som har tillatelse til å lese målmappen.</li><li>Test for tilkobling, åpne den forventede mappen og last opp ett opprinnelig bilde du kjenner igjen.</li><li>Hvis dette er en sikkerhetskopieringsdestinasjon, last opp en liten fil til en skriftlig testunderfolder og åpne kopien fra NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Relaterte veiledninger</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minutter å lese</p>
+                    <p class="card-meta">2 min lesetid</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP og FTPS for NAS-bilder: en sammenligning</a></h3>
                     <p>Sammenlign SMB, SFTP, HTTPS WebDAV, FTP og FTPS. Se hvilke protokoll TorchPhoto kan bruke til å surfe og backup NAS-bilder.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minutter å lese</p>
+                    <p class="card-meta">2 min lesetid</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">Kan ikke iPhone koble til NAS-en? Finn årsaken</a></h3>
                     <p>Diagnose en iPhone-til-NAS timeout, avvist login, tom SMB-deling eller mislykkede oppføring med en steg-for-step sjekkliste og en sekundær-klient test.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minutter å lese</p>
+                    <p class="card-meta">2 min lesetid</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Slik sikkerhetskopierer du iPhone-bilder til en NAS</a></h3>
                     <p>Kopier iPhone-bilder og videoer til en NAS, velg en sikker destinasjon, verifisere oppgraderingen og gjenopprette et lite mønster før du stiller deg på sikkerhetskopien din.</p>
                 </article>

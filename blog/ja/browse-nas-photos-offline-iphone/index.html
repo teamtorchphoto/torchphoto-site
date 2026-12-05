@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhoneでNASの写真をオフラインで見る方法",
       "description": "NASがオンラインの間にTorchPhotoのサムネイルを準備し、シャットダウン後に保存されたプレビューを閲覧してください。ダウンロードしたオリジナル画像が必要になるタイミングは把握しておきましょう。",
       "url": "https://torchphoto.com/blog/ja/browse-nas-photos-offline-iphone/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/browse-nas-photos-offline-iphone/"
       },
       "inLanguage": "ja",
-      "articleSection": "閲覧",
+      "articleSection": "写真を見る",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -100,10 +101,10 @@
                         <ol>
                             <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#browsing">ライブラリを閲覧する</a></li>
+                            <li><a href="../#browsing">写真を見る</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">写真を見る <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>iPhoneでNASの写真をオフラインで見る方法</h1>
                     <p class="article-lead">NAS に接続できるうちに、TorchPhoto でサムネイルを生成します。サーバーの電源を切っても、iPhone に保存したプレビューを閲覧できます。編集や再生、共有に必要なオリジナルは事前にダウンロードしてください。</p>
                 </div>
@@ -113,7 +114,7 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">この記事の内容</h2>
                         <ul>
-                        <li><a href="#prepare-the-folders-you-ll-actually-use">実際に使っているフォルダーを準備する</a></li>
+                        <li><a href="#prepare-the-folders-you-ll-actually-use">実際に使うフォルダを準備してください</a></li>
                         <li><a href="#practice-before-the-nas-goes-offline">NASがオフラインになる前に練習しておきましょう。</a></li>
                         <li><a href="#know-what-each-kind-of-file-can-do">ファイルの種類が何ができるかを</a></li>
                         <li><a href="#decide-what-to-carry">何を運ぶか決める</a></li>
@@ -121,9 +122,9 @@
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="prepare-the-folders-you-ll-actually-use">実際に使っているフォルダーを準備する</h2>
+                <h2 id="prepare-the-folders-you-ll-actually-use">実際に使うフォルダを準備してください</h2>
                 <p>昨夏の旅行など、確実に見たいフォルダから始めます。NASに接続してそのフォルダを開き、サムネイルを生成してください。形式が対応している場合は即時サムネイルモードを使用すると、素早く視覚的なインデックスが作成できます。短リストの項目についてより明瞭なプレビューが必要な場合は、サーバーがまだアクセス可能な間に、それらの項目用の高品質サムネイルを生成してください。</p>
-                <p>重要なフォルダごと繰り返し行い、プレビューを確認チェックしてください。親フォルダのカバー画像用に生成されたサムネイルは、そのフォルダを表します。いくつかサブフォルダを開いて、個々のメディア項目も準備されていることを確認してください。</p>
+                <p>フォルダのカバー画像は、どのフォルダか見分けるためのものです。オフラインで見たいサブフォルダを開いて、中の写真や動画にも個別のサムネイルがあるか確認しましょう。</p>
                 <h2 id="practice-before-the-nas-goes-offline">NASがオフラインになる前に練習しておきましょう。</h2>
                 <ol>
                 <li>生成済みサムネイルがあるフォルダと、まだ準備していない別のフォルダを選んでください。</li>
@@ -137,12 +138,13 @@
                 <h2 id="know-what-each-kind-of-file-can-do">ファイルの種類が何ができるかを</h2>
                 <ul>
                 <li>生成済みのサムネイルは、端末に保存したプレビューです。写真や動画を見分けて、あとでダウンロードするオリジナルを選ぶのに使えます。</li>
-                <li>サーバー上のオリジナルは、元のファイルそのものです。すでにiPhoneに保存している場合を除き、開くにはiPhoneからサーバーに接続できる必要があります。</li>
-                <li>ダウンロードしたオリジナルは、端末に別途保存したコピーです。出かける前に保存先を確認してください。</li>
+                <li>サーバ上のオリジナルファイル：完全なファイルです。既にローカルに保存していなければ、iPhoneがサーバに接続してファイルを読み取る必要があります。</li>
+                <li>ダウンロード済みのオリジナルファイル：デバイス上で別途保存されたコピーです。旅行前に保存場所を確認してください。</li>
                 </ul>
                 <p>TorchPhotoのフリープランは、タンクに最大100MBを提供します. PRO では、より大きなキャッシュ制限を設定するか、利用可能なデバイスのストレージに従って無制限に残すことができます. フォルダーのプレビューが欠けている場合は、カッシュ、保存されたサーバー接続、フォルダーの現在のパスポートを再確認して再度準備する前に、再びチェックしてください。</p>
                 <h2 id="decide-what-to-carry">何を運ぶか決める</h2>
                 <p>印刷の打ち合わせの場合は、選んだオリジナル画像をダウンロードし、寸法を確認してフルサイズで送付できるようにしてください。10年分の家族写真を飛行機の中で閲覧する際には、サムネイルグリッドを用意し、共有する見込みがある数枚の画像やクリップのみをダウンロードしてください。梱包前に、接続が切断された状態でも保存ファイルが開くか確認してください。</p>
+                    <p><a href="https://apps.apple.com/app/torchphoto-nas-gallery/id6757838041">App Storeからダウンロード</a></p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">参考資料</h2>
                         <ul>
@@ -157,17 +159,17 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhoneでNASの写真のサムネイルが表示されないとき</a></h3>
                     <p>TorchPhotoにおける空白、欠落、またはぼやけたプレビューを修正してください。オリジナルファイル、サムネイル生成処理、オフラインキャッシュ、および既知のフォルダ内のパス変更を確認してください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">外出先でiPhoneからNASの写真を見る方法</a></h3>
                     <p>iPhoneからプライベートNAS共有にアクセスするには信頼できるVPNを使用し、携帯電話ネットワークでテストして、NASが利用できない際のオフラインサムネイルを用意してください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">タイムラインビューアでNASの写真を日付や場所別に見る</a></h3>
                     <p>TorchPhoto PROのタイムラインビューを使用して、年・月・日順またはサーバー間マップで写真を閲覧できます。サムネイル、撮影日、GPSが表示内容に与える影響について確認してください。</p>
                 </article>

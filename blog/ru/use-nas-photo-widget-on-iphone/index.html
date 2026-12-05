@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>Как вывести миниатюры фотографий с NAS в виджет на экране «Домой» iPhone | TorchPhoto</title>
-    <meta name="description" content="Настройка виджета TorchPhoto PRO с допустимым папкой и проблематическими вызовами или устаревшими фотопредсказаниями NAS.">
+    <meta name="description" content="Как настроить виджет TorchPhoto PRO для папки с фотографиями на NAS и что делать, если виджет пустой или показывает старые снимки.">
     <link rel="canonical" href="https://torchphoto.com/blog/ru/use-nas-photo-widget-on-iphone/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:title" content="Как вывести миниатюры фотографий с NAS в виджет на экране «Домой» iPhone | TorchPhoto">
-    <meta property="og:description" content="Настройка виджета TorchPhoto PRO с допустимым папкой и проблематическими вызовами или устаревшими фотопредсказаниями NAS.">
+    <meta property="og:description" content="Как настроить виджет TorchPhoto PRO для папки с фотографиями на NAS и что делать, если виджет пустой или показывает старые снимки.">
     <meta property="og:url" content="https://torchphoto.com/blog/ru/use-nas-photo-widget-on-iphone/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Как вывести миниатюры фотографий с NAS в виджет на экране «Домой» iPhone",
-      "description": "Настройка виджета TorchPhoto PRO с допустимым папкой и проблематическими вызовами или устаревшими фотопредсказаниями NAS.",
+      "description": "Как настроить виджет TorchPhoto PRO для папки с фотографиями на NAS и что делать, если виджет пустой или показывает старые снимки.",
       "url": "https://torchphoto.com/blog/ru/use-nas-photo-widget-on-iphone/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ru/use-nas-photo-widget-on-iphone/"
       },
       "inLanguage": "ru",
-      "articleSection": "Просмотр",
+      "articleSection": "Просмотр фотографий",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,12 +100,12 @@
                         <ol>
                             <li><a href="../../../">Главная</a></li>
                             <li><a href="../">Блог</a></li>
-                            <li><a href="../#browsing">Просмотр библиотеки</a></li>
+                            <li><a href="../#browsing">Просмотр фотографий</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Browsing <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Просмотр фотографий <span aria-hidden="true">·</span> 2 мин чтения</p>
                     <h1>Как вывести миниатюры фотографий с NAS в виджет на экране «Домой» iPhone</h1>
-                    <p class="article-lead">Сначала генерируйте фото-темней, а затем используйте настройки виджета TorchPhoto PRO для выбора сервера и папки. Виджет использует подготовленные изображения из местного кеш-пакета, поэтому он может отображать фотографии из этого папки даже тогда, когда NAS не может быть достигнут.</p>
+                    <p class="article-lead">Создайте миниатюры фотографий, затем в настройках виджета TorchPhoto PRO выберите сервер и папку. Виджет использует миниатюры из кэша на iPhone и может показывать подготовленные фотографии даже без подключения к NAS.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -112,21 +113,21 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">На этой странице</h2>
                         <ul>
-                        <li><a href="#prepare-a-small-folder-for-the-home-screen">Подготовить небольшой папку для домашнего экрана</a></li>
-                        <li><a href="#check-the-exact-server-and-folder">Проверьте точный сервер и папку</a></li>
-                        <li><a href="#know-when-the-original-is-needed">Узнайте, когда нужен оригинал</a></li>
+                        <li><a href="#prepare-a-small-folder-for-the-home-screen">Подготовьте папку для виджета на экране «Домой»</a></li>
+                        <li><a href="#check-the-exact-server-and-folder">Проверьте, какой сервер и папка выбраны</a></li>
+                        <li><a href="#know-when-the-original-is-needed">Когда понадобится оригинал</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="prepare-a-small-folder-for-the-home-screen">Подготовить небольшой папку для домашнего экрана</h2>
-                <p>Выберите папку, фотографии которой вы комфортно видите на домашнем экране устройства. Откройте папку, пока NAS доступен и генерируйте миниатюры для нескольких изображений. Поясные пересмотры являются хорошим выбором для виджета, который заполняет большую часть экрана.</p>
-                <p>В TorchPhoto, открывайте Устройства Виджета, выберите сервер и выберите намеченную папку. Потом добавьте виджт TorchPhoto через виджт-пикер домашнего экрана iPhone. Откройте TorchPhoto снова, чтобы подтвердить, что выбранная папка готовила изображения.</p>
-                <h2 id="check-the-exact-server-and-folder">Проверьте точный сервер и папку</h2>
-                <p>Если виджет остается пустым, пересмотрите выбор. Схожее по названию папка на другом сервере использует другой кэш. Изменение имени или перемещение папки также может потребовать обновления выбора виджета и создания миниатюр по новому пути.</p>
-                <p>Проверьте, что генерируются реальные предварительные изображения, а не обложка папки или заглушка файла. Добавьте несколько распознаваемых фотографий и подготовьте соответствующие миниатюры, затем снова проверьте виджет после того, как iOS успеет его обновить.</p>
-                <h2 id="know-when-the-original-is-needed">Узнайте, когда нужен оригинал</h2>
-                <p>Виджет — это способ просматривать подготовленные изображения в формате миниатюр. Чтобы проверить детали или отправить изображение в полном разрешении, открывайте оригинал через рабочую соединение NAS или используйте копию, сохраненную на телефон заранее.</p>
+                <h2 id="prepare-a-small-folder-for-the-home-screen">Подготовьте папку для виджета на экране «Домой»</h2>
+                <p>Выберите папку со снимками, которые вам удобно видеть на экране «Домой». Откройте её, пока NAS доступен, и создайте миниатюры для нескольких фотографий. Для крупного виджета лучше подготовить более чёткие миниатюры.</p>
+                <p>Откройте настройки виджета в TorchPhoto, выберите сервер и нужную папку. Затем добавьте виджет TorchPhoto из списка виджетов на экране «Домой». Вернитесь в TorchPhoto и убедитесь, что для снимков в выбранной папке уже созданы миниатюры.</p>
+                <h2 id="check-the-exact-server-and-folder">Проверьте, какой сервер и папка выбраны</h2>
+                <p>Если виджет остаётся пустым, проверьте выбранный сервер и папку. У одноимённой папки на другом сервере свой кэш. Если папку переименовали или переместили, выберите её снова в настройках виджета и создайте миниатюры по новому пути.</p>
+                <p>Проверьте, есть ли миниатюры конкретных фотографий. Обложка папки или значок файла не покажут содержимое снимка. Добавьте несколько знакомых фотографий, создайте для них миниатюры и дайте iOS время обновить виджет.</p>
+                <h2 id="know-when-the-original-is-needed">Когда понадобится оригинал</h2>
+                <p>Виджет показывает подготовленные миниатюры. Чтобы рассмотреть детали или отправить фотографию в полном разрешении, откройте оригинал при подключении к NAS либо воспользуйтесь копией, заранее сохранённой на iPhone.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">Документация</h2>
                         <ul>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Связанные руководства</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
-                    <h3><a href="../browse-nas-photos-offline-iphone/">Как просматривать фотографии с NAS на iPhone без подключения</a></h3>
+                    <p class="card-meta">2 мин чтения</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">Как смотреть фотографии с NAS на iPhone без интернета</a></h3>
                     <p>Подготавливайте миниатюры TorchPhoto во время подключенного NAS, затем просматривайте сохранённые предварительные просмотры после выключения устройства. Знать, когда требуется загруженный оригинал.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">На iPhone не видны миниатюры фотографий с NAS? Что проверить</a></h3>
                     <p>Устраните пустые, отсутствующие или размытые предварительные просмотры в TorchPhoto. Проверьте исходное создание миниатюр, офлайн-кэш и изменения путей в известной папке.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../move-torchphoto-thumbnail-cache-to-new-iphone/">Как перенести кеш миниатюр TorchPhoto на новый iPhone или iPad</a></h3>
                     <p>Используйте TorchPhoto PRO Backup &amp; Restore для перемещения подготовленных миниатюр и поддерживаемых настроек. Проверьте соединение с NAS отдельно на новом устройстве.</p>
                 </article>

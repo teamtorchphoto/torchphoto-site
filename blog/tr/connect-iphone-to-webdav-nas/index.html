@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "TorchPhoto’yu HTTPS WebDAV üzerinden NAS’a bağlama",
       "description": "WebDAV son noktasını bul, iPhone'dan bağlantı kurun ve sertifika, giriş ve klasör yol hatalarını ayırt edin.",
       "url": "https://torchphoto.com/blog/tr/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/tr/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "tr",
-      "articleSection": "Bağlantılar",
+      "articleSection": "NAS’a bağlanma",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Ana sayfa</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">NAS'inize Bağlanın</a></li>
+                            <li><a href="../#connections">NAS’a bağlanma</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS’a bağlanma <span aria-hidden="true">·</span> 2 dk okuma</p>
                     <h1>TorchPhoto’yu HTTPS WebDAV üzerinden NAS’a bağlama</h1>
                     <p class="article-lead">HTTPS WebDAV endpoint'i NAS yöneticiniz tarafından sağlar. TorchPhoto'da WebDAV ve HTTPS'i seçin, ardından host, port, hesap ve başlangıç klasörünü bu endpoint karşısında kontrol edin. Bir NAS paneli URL ve bir WebDAV dosya servis URL'si aynı görünebilir.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">WebDAV adresini sunucudan alın</h2>
-                <p>Son noktayı NAS dosya servis ayarlarından kopyalayın. son nokta https://storage.example.com:8443/dav/photos/, ev sahibi storage.example.com ise, portı 8443 ve yol /dav/photos/. örnek değerler yer tutucularıdır.</p>
+                <p>WebDAV adresini NAS’ın dosya hizmeti ayarlarından bulun. https://storage.example.com:8443/dav/photos/ örneğinde sunucu adı storage.example.com, bağlantı noktası 8443, klasör yolu ise /dav/photos/ olur. Bağlanırken kendi sunucunuzun adresini, yolunu ve erişim izinlerini kullanın.</p>
                 <p>HTTPS sertifikası kapsamındaki ev adı kullanın. özel bir IP adresi aynı kutuya ulaşabilir ve hala sertifika doğrulaması başarısız olur. NAS'ı yönetiyorsanız, test yüklemeleri yapmadan önce sertifika veya son nokta düzeltin.</p>
                 <h2 id="test-the-path-with-one-original">Orijinal bir yol ile yolunuzu test edin</h2>
                 <ol><li>TorchPhoto'da WebDAV'yi seçin, HTTPS'i seçin ve ev sahibi, liman ve başlangıç yolu girin.</li><li>Hedef klasörünü okumak için izin veren hesabı ile giriş yapın.</li><li>Bağlantıyı test edin, beklenen klasörü açın ve tanıdığınız bir orijinal fotoğrafı yükleyin.</li><li>Eğer bu bir yedekleme hedefi ise, yazılabilir bir test alt klasörüne küçük bir dosya yüklemek ve NAS'dan kopyasını açmak.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">İlgili kılavuzlar</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 dakika oku</p>
+                    <p class="card-meta">2 dk okuma</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS fotoğrafları için SMB, SFTP, WebDAV, FTP ve FTPS karşılaştırması</a></h3>
                     <p>SMB, SFTP, HTTPS WebDAV, FTP ve FTPS karşılaştırın. hangi protokolleri TorchPhoto NAS fotoğraflarını taramak ve yedeklemek için kullanabilir.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 dakika oku</p>
+                    <p class="card-meta">2 dk okuma</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone NAS’a bağlanamıyor mu? Sorunun kaynağını bulma</a></h3>
                     <p>iPhone-to-NAS zamanlama, reddedilen giriş, boş SMB payı veya adım adım kontrol listesi ve ikinci müşteri testi ile başarısız yüklemeyi teşhis edin.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 dakika oku</p>
+                    <p class="card-meta">2 dk okuma</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone fotoğraflarını NAS’a yedekleme</a></h3>
                     <p>iPhone fotoğraflarını ve videolarını bir NAS'a kopyalayın, güvenli bir varış noktası seçin, yüklemeyi doğrulayın ve yedeklemeye güvenmeden önce küçük bir örnek kurun.</p>
                 </article>

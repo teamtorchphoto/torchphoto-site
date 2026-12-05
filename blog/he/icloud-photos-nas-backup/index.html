@@ -3,14 +3,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>גיבוי הקבצים המקוריים מתמונות iCloud ל־NAS | TorchPhoto</title>
-    <meta name="description" content="שמור על סינכרון תמונות iCloud בזמן שאתה עותק מקורי פתרון מלא ל- NAS, כולל ספריית iPhone אופטימיזציה ותמונות חיות מחוברות.">
+    <title>איך לגבות ב-NAS את הקבצים המקוריים מתמונות iCloud | TorchPhoto</title>
+    <meta name="description" content="שמרו את תמונות iCloud מתחברות בזמן שאתם מועתקים עותקים ברזולוציה מלאה ל-NAS, כולל ספריות iPhone משוכללות ותמונות Live Photo המקושרות.">
     <link rel="canonical" href="https://torchphoto.com/blog/he/icloud-photos-nas-backup/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="he_IL">
-    <meta property="og:title" content="גיבוי הקבצים המקוריים מתמונות iCloud ל־NAS | TorchPhoto">
-    <meta property="og:description" content="שמור על סינכרון תמונות iCloud בזמן שאתה עותק מקורי פתרון מלא ל- NAS, כולל ספריית iPhone אופטימיזציה ותמונות חיות מחוברות.">
+    <meta property="og:title" content="איך לגבות ב-NAS את הקבצים המקוריים מתמונות iCloud | TorchPhoto">
+    <meta property="og:description" content="שמרו את תמונות iCloud מתחברות בזמן שאתם מועתקים עותקים ברזולוציה מלאה ל-NAS, כולל ספריות iPhone משוכללות ותמונות Live Photo המקושרות.">
     <meta property="og:url" content="https://torchphoto.com/blog/he/icloud-photos-nas-backup/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "גיבוי הקבצים המקוריים מתמונות iCloud ל־NAS",
-      "description": "שמור על סינכרון תמונות iCloud בזמן שאתה עותק מקורי פתרון מלא ל- NAS, כולל ספריית iPhone אופטימיזציה ותמונות חיות מחוברות.",
+      "dateModified": "2026-12-05",
+      "headline": "איך לגבות ב-NAS את הקבצים המקוריים מתמונות iCloud",
+      "description": "שמרו את תמונות iCloud מתחברות בזמן שאתם מועתקים עותקים ברזולוציה מלאה ל-NAS, כולל ספריות iPhone משוכללות ותמונות Live Photo המקושרות.",
       "url": "https://torchphoto.com/blog/he/icloud-photos-nas-backup/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/he/icloud-photos-nas-backup/"
       },
       "inLanguage": "he",
-      "articleSection": "שמירה על גיבוי",
+      "articleSection": "גיבוי ושחזור",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -65,7 +66,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "גיבוי הקבצים המקוריים מתמונות iCloud ל־NAS",
+          "name": "איך לגבות ב-NAS את הקבצים המקוריים מתמונות iCloud",
           "item": "https://torchphoto.com/blog/he/icloud-photos-nas-backup/"
         }
       ]
@@ -99,11 +100,11 @@
                         <ol>
                             <li><a href="../../../">דף הבית</a></li>
                             <li><a href="../">בלוג</a></li>
-                            <li><a href="../#backup">לשחזר ולשחזר</a></li>
+                            <li><a href="../#backup">גיבוי ושחזור</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>גיבוי הקבצים המקוריים מתמונות iCloud ל־NAS</h1>
+                    <p class="article-meta">גיבוי ושחזור <span aria-hidden="true">·</span> 2 דקות קריאה</p>
+                    <h1>איך לגבות ב-NAS את הקבצים המקוריים מתמונות iCloud</h1>
                     <p class="article-lead">ניתן לשמור תמונות iCloud Photos לשימוש יומיומי וליצור עותק נפרד ב-NAS. עבור אוסף גדול עם אחסון iPhone מותאם, התחילו בהעברת עותקים מקוריים שלא שונו מתוך Photos במחשב Mac, אם יש לכם מחשב Mac עם מספיק מקום אחסון. עבור תמונות מדגימות אחרונות, בדקו העברה קטנה של iPhone ל-NAS תחילה.</p>
                 </div>
             </header>
@@ -126,9 +127,9 @@
                 <h2 id="export-a-large-library-from-photos-on-a-mac">יצוא ספרייה גדולה מתוך תמונות על Mac</h2>
                 <ol>
                 <li>פתח את הספרייה שתסנכרן עם תמונות iCloud. בתצוגות תמונות, בחר הורד מקוריים למק אם יש לך מספיק אחסון.</li>
-                <li>בחר מגוון תאריכים קטן בתמונות.Use File → Export → Export Unmodified Original.אם גם אתה רוצה את המראה המועבר של תמונות ספציפיות, לייצא עותקים המועברים לתוך תיקיה שנקראת בנפרד.</li>
+                <li>בחרו טווח תאריכים קצר ביישום ״תמונות״. בתפריט ״קובץ״ בחרו ״ייצוא״ ואז את האפשרות לייצוא הקבצים המקוריים ללא שינויים. כדי לשמור גם את הגרסאות הערוכות של תמונות מסוימות, יצאו אותן לתיקייה נפרדת.</li>
                 <li>העברו לתיקייה עבור סטייגינג או לחלקק שניתן לכתיבה ב-NAS מאומת. עבור העברות גדולות, סטייגינג לפי חודש מקל על החזרתה של קבוצת העברה שנכשלה. הקצו מקום אחסון לעותקים בסטייגינג בעת העברה מקומית.</li>
-                <li>פתח סטיי, שיחק וידאו ודא זוג אחד של Live Photo.Mac Photos מייצא את סטיי ו-Video של Live Photo כקבצים נפרדים.שמור על השותפים המתאימים יחד בעת העברתם.</li>
+                <li>פתחו תמונה, הפעילו סרטון ובדקו את שני הקבצים של Live Photo אחד. כשמייצאים את המקור מהיישום תמונות ב-Mac, התמונה והסרטון נשמרים כשני קבצים נפרדים. העבירו יחד את שני הקבצים ששייכים לאותו צילום.</li>
                 </ol>
                 <h2 id="use-the-phone-for-manageable-batches">השתמשו בטלפון עבור קבוצות העברה ניתנות לניהול</h2>
                 <p>עבור הקלטות האחרונות, TorchPhoto יכול להעלות פריטים שבחרת מהספרייה תמונה iOS המותרת ל- NAS. תאפשר זמן עבור דגימות מבוגרות להיות זמינים ברזולוציה מלאה לפני שיפוט העברה. אם קבוצה חסרה מקורית, בדוק את מצב ההורדה של הספרייה, רשת ו- Upload Log. לייצא את הקבוצה המבוגרת מ- Mac אם זרימת העבודה של הטלפון מפסיקה שוב ושוב או שהטלפון יש מעט מקום חינם.</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">מדריכים קשורים</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">קריאה של 2 דקות</p>
+                    <p class="card-meta">2 דקות קריאה</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">איך לגבות תמונות מ־iPhone ל־NAS</a></h3>
                     <p>העתק תמונות וידאו של iPhone ל- NAS, בחר יעד בטוח, בדוק את ההעלאה ולחזור דגימה קטנה לפני שאתה סומך על הגנת הכספים שלך.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">קריאה של 2 דקות</p>
+                    <p class="card-meta">2 דקות קריאה</p>
                     <h3><a href="../back-up-live-photos-to-nas/">איך לגבות Live Photos ל־NAS ולשחזר אותן</a></h3>
-                    <p>שמור את התמונה וה-MOV יחד על ה-NAS שלך, לחבר אותם ב-TorchPhoto PRO, ולבדוק את התמונה החיה שהוחזרה ב-Apple Photos.</p>
+                    <p>שמרו את התמונה הממוזערת ומקבילו MOV יחד ב-NAS, שולבו אותם ב-TorchPhoto PRO, ובדקו את הצילום החי המוחזר בחזרה ל-Apple Photos.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">קריאה של 2 דקות</p>
+                    <p class="card-meta">2 דקות קריאה</p>
                     <h3><a href="../restore-iphone-photos-from-nas/">בדיקת גיבוי התמונות ב־NAS ושחזורן ל־iPhone</a></h3>
                     <p>בדוק את גיבוי התמונה של NAS שלך על ידי שחזור תמונה קבועה, וידאו וחיים ל- iPhone.למדו מה היומנים והטמפרטים להעלות באמת מאשרים.</p>
                 </article>

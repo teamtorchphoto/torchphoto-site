@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>NAS에 복사한 사진의 날짜가 다르게 표시되는 이유 | TorchPhoto</title>
-    <meta name="description" content="NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
+    <meta name="description" content="NAS에 복사한 뒤 사진 날짜가 달라 보일 때 촬영일과 파일 수정일을 구분하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="NAS에 복사한 사진의 날짜가 다르게 표시되는 이유 | TorchPhoto">
-    <meta property="og:description" content="NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
+    <meta property="og:description" content="NAS에 복사한 뒤 사진 날짜가 달라 보일 때 촬영일과 파일 수정일을 구분하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,8 +23,9 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "NAS에 복사한 사진의 날짜가 다르게 표시되는 이유",
-      "description": "NAS에 복사한 사진의 실제 촬영 날짜와 파일 수정 날짜를 확인하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.",
+      "description": "NAS에 복사한 뒤 사진 날짜가 달라 보일 때 촬영일과 파일 수정일을 구분하고, TorchPhoto에서 기존 썸네일의 메타데이터를 다시 읽는 방법입니다.",
       "url": "https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">홈</a></li>
                             <li><a href="../">블로그</a></li>
-                            <li><a href="../#troubleshooting">문제 해결하기</a></li>
+                            <li><a href="../#troubleshooting">문제 해결</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">문제 해결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>NAS에 복사한 사진의 날짜가 다르게 표시되는 이유</h1>
                     <p class="article-lead">NAS에 파일을 복사하면 사진에 기록된 촬영 날짜는 그대로인데 파일 수정 날짜는 달라질 수 있습니다. TorchPhoto의 타임라인 뷰어는 촬영 날짜를 확인할 수 있으면 그 날짜를, 없으면 파일 수정 날짜를 사용합니다. 파일 여러 개를 고치기 전에 원본 하나에서 두 날짜를 비교해 보세요.</p>
                 </div>
@@ -146,19 +147,19 @@
             <h2 id="related-heading">관련 가이드</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">타임라인 뷰어로 NAS 사진을 날짜나 장소별로 보기</a></h3>
-                    <p>TorchPhoto PRO의 타임라인 뷰어에서 여러 서버의 사진과 동영상을 날짜나 지도에서 찾는 방법입니다. 썸네일, 촬영 날짜, GPS 정보가 어떻게 쓰이는지 확인하세요.</p>
+                    <p>TorchPhoto PRO의 타임라인 뷰어로 여러 서버의 사진을 촬영 날짜나 지도에서 찾아보세요. 썸네일, 촬영일, GPS 정보가 각각 어떻게 쓰이는지 설명합니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../organize-nas-photo-folders/">iPhone 사진을 정리하기 좋은 NAS 폴더 구조</a></h3>
                     <p>아이폰 사진을 NAS에 기기별로 먼저 모으고, 연도·월·행사별로 정리하는 방법입니다. Live Photo를 함께 보관하고 파일명 중복을 확인하는 요령도 안내합니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone에서 NAS 사진 썸네일이 보이지 않을 때</a></h3>
-                    <p>TorchPhoto의 빈, 누락된 또는 흐릿한 미리보기를 수정하세요. 원본, 썸네일 생성 과정, 오프라인 캐시 및 알려진 폴더 내 경로 변경 사항을 확인하세요.</p>
+                    <p>NAS 사진 썸네일이 보이지 않거나 흐릿하다면, 원본 파일을 먼저 열어 보고 폴더 경로와 캐시를 확인하세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

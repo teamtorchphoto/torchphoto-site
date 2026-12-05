@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>Как открыть фотоархив SFTP на iPhone с помощью закрытого ключа | TorchPhoto</title>
-    <meta name="description" content="Настройка аутентификации ключа SFTP в TorchPhoto и диагностирование различия между отвергнутым ключом и неправильным архивом.">
+    <meta name="description" content="Настройте вход в TorchPhoto по закрытому ключу SFTP. Узнайте, как отличить ошибку авторизации ключа от неверного пути к папке на NAS.">
     <link rel="canonical" href="https://torchphoto.com/blog/ru/connect-iphone-to-sftp-nas-with-private-key/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:title" content="Как открыть фотоархив SFTP на iPhone с помощью закрытого ключа | TorchPhoto">
-    <meta property="og:description" content="Настройка аутентификации ключа SFTP в TorchPhoto и диагностирование различия между отвергнутым ключом и неправильным архивом.">
+    <meta property="og:description" content="Настройте вход в TorchPhoto по закрытому ключу SFTP. Узнайте, как отличить ошибку авторизации ключа от неверного пути к папке на NAS.">
     <meta property="og:url" content="https://torchphoto.com/blog/ru/connect-iphone-to-sftp-nas-with-private-key/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Как открыть фотоархив SFTP на iPhone с помощью закрытого ключа",
-      "description": "Настройка аутентификации ключа SFTP в TorchPhoto и диагностирование различия между отвергнутым ключом и неправильным архивом.",
+      "description": "Настройте вход в TorchPhoto по закрытому ключу SFTP. Узнайте, как отличить ошибку авторизации ключа от неверного пути к папке на NAS.",
       "url": "https://torchphoto.com/blog/ru/connect-iphone-to-sftp-nas-with-private-key/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ru/connect-iphone-to-sftp-nas-with-private-key/"
       },
       "inLanguage": "ru",
-      "articleSection": "связь",
+      "articleSection": "Подключение к NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,12 +100,12 @@
                         <ol>
                             <li><a href="../../../">Главная</a></li>
                             <li><a href="../">Блог</a></li>
-                            <li><a href="../#connections">Подключите NAS</a></li>
+                            <li><a href="../#connections">Подключение к NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Подключение к NAS <span aria-hidden="true">·</span> 2 мин чтения</p>
                     <h1>Как открыть фотоархив SFTP на iPhone с помощью закрытого ключа</h1>
-                    <p class="article-lead">В TorchPhoto выберите SFTP и выберите Private Key как метод аутентификации. Используйте уже уполномоченный ключ для учетной записи сервера и введите его пароли, если он имеет один. Потврди, что счет может открыть файл в архиве фотографий, прежде чем генерировать тоннели.</p>
+                    <p class="article-lead">В TorchPhoto выберите SFTP и вход с закрытым ключом. Используйте ключ, уже разрешённый для вашей учётной записи на сервере. Если он защищён парольной фразой, введите её. Прежде чем создавать миниатюры, откройте один исходный файл в архиве.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -112,21 +113,21 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">На этой странице</h2>
                         <ul>
-                        <li><a href="#use-a-reader-account-and-a-dedicated-key">Используйте учетную запись читателя и посвященный ключ</a></li>
-                        <li><a href="#add-the-connection-on-the-iphone">Добавить подключение к iPhone</a></li>
-                        <li><a href="#distinguish-sign-in-from-folder-access">Различие между входом и доступом к папке</a></li>
+                        <li><a href="#use-a-reader-account-and-a-dedicated-key">Подготовьте ключ и учётную запись с нужными правами</a></li>
+                        <li><a href="#add-the-connection-on-the-iphone">Настройте подключение на iPhone</a></li>
+                        <li><a href="#distinguish-sign-in-from-folder-access">Проверьте, где возникла ошибка: при входе или при открытии папки</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="use-a-reader-account-and-a-dedicated-key">Используйте учетную запись читателя и посвященный ключ</h2>
-                <p>Спросите администратора сервера о хостинге SFTP, порт слухового, пользовательского имени и папке, как его видит счет. Настрой публичный ключ на сервере через обычный процесс. Сохранить соответствующий частный ключ на устройстве, который вы контролируете. Файл, заканчивающийся .pub, держит публичный ключ и не может заменить частный ключ во время входа.</p>
-                <p>Для просмотра только архива достаточно ограниченного учетной записи с доступом к чтению.Если iPhone также будет воспроизводить фотографии, подтверждайте письмо доступа к намеченному назначению, а не предоставляйте доступу к учетной записи повсюду.</p>
-                <h2 id="add-the-connection-on-the-iphone">Добавить подключение к iPhone</h2>
-                <ol><li>В TorchPhoto добавьте сервер с помощью SFTP.</li><li>Введите имя хоста, порт, имя учетной записи и начальный путь, видимый в SFTP-аккаунте.</li><li>Выберите Private Key в настройках аутентификации. используйте опцию Private Key Input или Import, а затем введите пароли, если это необходимо.</li><li>Проверьте связь и проверите назначение с известным оригиналом, прежде чем подготовить большую папку.</li></ol>
-                <h2 id="distinguish-sign-in-from-folder-access">Различие между входом и доступом к папке</h2>
-                <p>Если сервер отказывается от аутентификации, пробуйте тот же счет и ключ в другом SFTP-клинере и подтвердите, что они были разрешены вместе. Если подпись удается и папка не удается, сравнивайте видимое файловое дерево с дорогой, которую вы ввели. Некоторые SFTP-аккаунты имеют изолированный корн, поэтому имя папки на системе администратора может отличаться от того, что телефон должен ввести.</p>
-                <p>Удержите ключ и пароль от стендов экрана, поддерживающие сообщения и совместные настройки. Другой учетник или устройство может потребовать собственного разрешения.</p>
+                <h2 id="use-a-reader-account-and-a-dedicated-key">Подготовьте ключ и учётную запись с нужными правами</h2>
+                <p>Уточните у администратора имя хоста SFTP, порт, имя пользователя и путь, видимый этой учётной записи. Добавьте на сервер открытый ключ по принятой у вас процедуре. Закрытый ключ храните на устройстве под своим контролем. Файл с расширением .pub содержит открытый ключ, поэтому для входа нужно выбрать соответствующий закрытый ключ.</p>
+                <p>Для просмотра архива достаточно учётной записи с доступом на чтение. Для резервного копирования с iPhone проверьте права на запись именно в папку назначения.</p>
+                <h2 id="add-the-connection-on-the-iphone">Настройте подключение на iPhone</h2>
+                <ol><li>Добавьте сервер в TorchPhoto и выберите протокол SFTP.</li><li>Введите имя хоста, порт, имя пользователя и начальный путь, который доступен этой учётной записи SFTP.</li><li>В параметрах авторизации выберите закрытый ключ. Введите или импортируйте его и при необходимости укажите парольную фразу.</li><li>Проверьте подключение и откройте знакомый оригинал из выбранной папки, прежде чем создавать миниатюры для всего архива.</li></ol>
+                <h2 id="distinguish-sign-in-from-folder-access">Проверьте, где возникла ошибка: при входе или при открытии папки</h2>
+                <p>Если сервер не принимает ключ, попробуйте ту же учётную запись и ключ в другом клиенте SFTP. Уточните, что ключ разрешён именно для этого пользователя. Если вход работает, а папка не открывается, сравните введённый путь со списком папок, который видит пользователь. У SFTP может быть изолированная корневая папка, поэтому путь на стороне администратора не всегда совпадает с путём на iPhone.</p>
+                <p>Не помещайте закрытый ключ или парольную фразу в снимки экрана, сообщения службе поддержки или общие инструкции. Для другой учётной записи или устройства может понадобиться отдельная авторизация.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">Документация</h2>
                         <ul>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Связанные руководства</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP и FTPS для фото на NAS: сравнение</a></h3>
                     <p>Сравнить SMB, SFTP, HTTPS WebDAV, FTP и FTPS. Посмотрите, какие протоколы TorchPhoto может использовать для просмотра и резервного копирования фотографий NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone не подключается к NAS? Как найти причину</a></h3>
                     <p>Диагностировать время отпуска iPhone-на-NAS, отказаться в регистрации, пустой SMB-акций или неудачного загрузки с шаг за шагом проверкой и вторым тестом клиента.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">Как открыть фотографии с NAS на iPhone вне дома</a></h3>
                     <p>Используйте надежный VPN для доступа к приватному общему ресурсу NAS с iPhone, протестируйте его в сотовом интернете и подготовьте миниатюры для использования в отсутствие доступа к NAS.</p>
                 </article>

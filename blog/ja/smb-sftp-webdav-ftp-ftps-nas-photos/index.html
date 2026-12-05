@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "NAS写真の接続方式を比較：SMB、SFTP、WebDAV、FTP、FTPS",
       "description": "SMB、SFTP、HTTPS WebDAV、FTP、FTPSを比較します。TorchPhotoがNAS写真をブラウジングおよびバックアップするために使用できるプロトコルをご覧ください。",
       "url": "https://torchphoto.com/blog/ja/smb-sftp-webdav-ftp-ftps-nas-photos/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/smb-sftp-webdav-ftp-ftps-nas-photos/"
       },
       "inLanguage": "ja",
-      "articleSection": "接続",
+      "articleSection": "NASに接続する",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -102,7 +103,7 @@
                             <li><a href="../#connections">NASに接続する</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NASに接続する <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>NAS写真の接続方式を比較：SMB、SFTP、WebDAV、FTP、FTPS</h1>
                     <p class="article-lead">ご自宅ネットワーク上のNAS共有にはSMBから始めましょう。既にSSHファイル転送エンドポイントがある場合はSFTPを使用し、サーバーがHTTPS WebDAVを提供している場合はその方式を利用してください。TorchPhotoはSMB、SFTP、WebDAV、および通常のFTPに対応しています。FTPS専用エンドポイントには、別のクライアントまたはサーバー上の別のサービスが必要です。</p>
                 </div>
@@ -125,7 +126,7 @@
                 <tr><th scope="row">スパイス</th><td>SSH を介してファイル転送を提供するサーバー。</td><td>SSH 端点と SFTP アカウントに表示されるフォルダー. その根はシステムパスから異なる可能性があります。</td></tr>
                 <tr><th scope="row">ウェブデー</th><td>HTTP ベースのファイルサービス. 暗号化された送信のために HTTPS エンドポイントを選択します。</td><td>WebDAVの完全な端点パスと有効な証明書 ブラウザのログインページは異なるURLです。</td></tr>
                 <tr><th scope="row">FTP</th><td>支配されたプライベートネットワークの遺産サービス。</td><td>通常のFTPは転送暗号化機能を持たないため、信頼できるプライベートネットワークや暗号化トンネルを利用してください。</td></tr>
-                <tr><th scope="row">FTPS</th><td>FTP を TLS で保護するサーバー。</td><td>TorchPhotoにはFTPS接続モードはありません。サーバーがFTPSを提供している場合は、その方式に対応するサービス、たとえばSFTPまたはHTTPS WebDAVを使用してください。</td></tr>
+                <tr><th scope="row">FTPS</th><td>FTP を TLS で保護するサーバー。</td><td>TorchPhotoはFTPS接続に対応していません。お使いのサーバーでSFTPやHTTPSのWebDAVが使える場合は、その方法で接続してください。</td></tr>
                 </tbody></table></div>
                 <h2 id="make-each-comparison-with-the-same-files">各ファイルを同じファイルと比較する</h2>
                 <p>NAS が 1 以上のプロトコルを提供している場合は、同じフォルダーを開いて、小さな写真、大きなビデオ、テストディレクトリにアップロードしてみてください。実際に使用しているネットワークで試してみてください. ホーム Wi-Fi、VPN ルート、リモート HTTPS サービスは、すべての 3 つが同じストレージに接続する場合でも異なる行動を起こすことができます. 写真図書館、ネットワークおよびサーバー設定は、普遍的なスピードランキングよりも重要です。</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">iPhoneからSMBでSynology NASの写真フォルダを開く方法</a></h3>
                     <p>iPhone 用の Synology SMB 写真共有を設定します. 最初のアップロード前に、共有名、DSM 許可、TorchPhoto ルートパスを確認してください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">iPhoneからSMBでQNAP NASの共有写真フォルダを開く方法</a></h3>
                     <p>TorchPhoto を QNAP QTS 写真の共有に接続し、小さな読み書きテストと、ブラウジングできるがアップロードできないアカウントの実用的な修正を行います。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">外出先でiPhoneからNASの写真を見る方法</a></h3>
                     <p>iPhoneからプライベートNAS共有にアクセスするには信頼できるVPNを使用し、携帯電話ネットワークでテストして、NASが利用できない際のオフラインサムネイルを用意してください。</p>
                 </article>

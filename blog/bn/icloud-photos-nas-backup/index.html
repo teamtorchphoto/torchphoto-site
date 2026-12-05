@@ -3,13 +3,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
-    <title>iCloud Photos-এর আসল ছবি NAS-এ ব্যাকআপ করার উপায় | TorchPhoto</title>
+    <title>iCloud ছবির মূল ফাইল NAS-এ ব্যাকআপ করার উপায় | TorchPhoto</title>
     <meta name="description" content="আপনি পূর্ণ-রেজোলিউশনের মূল ছবিগুলোকে NAS-এ কপি করার সময় iCloud Photos সিন্ক্রোনাইজ করা রাখুন, যার মধ্যে অপ্টিমাইজড iPhone লাইব্রেরি এবং পেয়ারড Live Photos অন্তর্ভুক্ত।">
     <link rel="canonical" href="https://torchphoto.com/blog/bn/icloud-photos-nas-backup/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="bn_BD">
-    <meta property="og:title" content="iCloud Photos-এর আসল ছবি NAS-এ ব্যাকআপ করার উপায় | TorchPhoto">
+    <meta property="og:title" content="iCloud ছবির মূল ফাইল NAS-এ ব্যাকআপ করার উপায় | TorchPhoto">
     <meta property="og:description" content="আপনি পূর্ণ-রেজোলিউশনের মূল ছবিগুলোকে NAS-এ কপি করার সময় iCloud Photos সিন্ক্রোনাইজ করা রাখুন, যার মধ্যে অপ্টিমাইজড iPhone লাইব্রেরি এবং পেয়ারড Live Photos অন্তর্ভুক্ত।">
     <meta property="og:url" content="https://torchphoto.com/blog/bn/icloud-photos-nas-backup/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
@@ -23,7 +23,8 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "iCloud Photos-এর আসল ছবি NAS-এ ব্যাকআপ করার উপায়",
+      "dateModified": "2026-12-05",
+      "headline": "iCloud ছবির মূল ফাইল NAS-এ ব্যাকআপ করার উপায়",
       "description": "আপনি পূর্ণ-রেজোলিউশনের মূল ছবিগুলোকে NAS-এ কপি করার সময় iCloud Photos সিন্ক্রোনাইজ করা রাখুন, যার মধ্যে অপ্টিমাইজড iPhone লাইব্রেরি এবং পেয়ারড Live Photos অন্তর্ভুক্ত।",
       "url": "https://torchphoto.com/blog/bn/icloud-photos-nas-backup/",
       "mainEntityOfPage": {
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/bn/icloud-photos-nas-backup/"
       },
       "inLanguage": "bn",
-      "articleSection": "ব্যাকআপ",
+      "articleSection": "ব্যাকআপ ও পুনরুদ্ধার",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -65,7 +66,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "iCloud Photos-এর আসল ছবি NAS-এ ব্যাকআপ করার উপায়",
+          "name": "iCloud ছবির মূল ফাইল NAS-এ ব্যাকআপ করার উপায়",
           "item": "https://torchphoto.com/blog/bn/icloud-photos-nas-backup/"
         }
       ]
@@ -99,11 +100,11 @@
                         <ol>
                             <li><a href="../../../">হোম</a></li>
                             <li><a href="../">ব্লগ</a></li>
-                            <li><a href="../#backup">ব্যাকআপ ও রিস্টোর</a></li>
+                            <li><a href="../#backup">ব্যাকআপ ও পুনরুদ্ধার</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
-                    <h1>iCloud Photos-এর আসল ছবি NAS-এ ব্যাকআপ করার উপায়</h1>
+                    <p class="article-meta">ব্যাকআপ ও পুনরুদ্ধার <span aria-hidden="true">·</span> পড়তে প্রায় ২ মিনিট</p>
+                    <h1>iCloud ছবির মূল ফাইল NAS-এ ব্যাকআপ করার উপায়</h1>
                     <p class="article-lead">আপনি প্রতিদিনের সিন্ক্রোনাইজেশনের জন্য iCloud Photos রাখতে পারেন এবং আলাদা NAS কপি তৈরি করতে পারেন। অপ্টিমাইজড iPhone স্টোরেজযুক্ত বড় লাইব্রেরির জন্য, যদি আপনার Mac-এ Photos থেকে অপরিবর্তিত মূল ছবিগুলো এক্সপোর্ট করার জন্য যথেষ্ট ডিস্ক স্পেস থাকে, তাহলে সেটি শুরু করুন। সাম্প্রতিক ক্যাপচারগুলোর জন্য, প্রথমে NAS-এ ছোট iPhone আপলোড নিশ্চিত করুন।</p>
                 </div>
             </header>
@@ -128,7 +129,7 @@
                 <li>iCloud Photos-এ সিন্ক্রোনাইজ হওয়া লাইব্রেরিটি খুলুন। Photos সেটিংসে, যদি আপনার পর্যাপ্ত স্টোরেজ থাকে, তাহলে Download Originals to this Mac নির্বাচন করুন। বড় ব্যাচ শুরু করার আগে মূল ছবিগুলোর ডাউনলোড শেষ হয়ে যাওয়া উচিত।</li>
                 <li>Photos-এ ছোট তারিখ পরিসর নির্বাচন করুন। File → Export → Export Unmodified Original ব্যবহার করুন। যদি আপনি নির্দিষ্ট ছবিগুলোর সম্পাদিত রূপও রাখতে চান, তাহলে সম্পাদিত কপিগুলো আলাদাভাবে নামক ফোল্ডারে এক্সপোর্ট করুন।</li>
                 <li>একটি স্টেজিং ফোল্ডারে বা যাচাইকৃত লিখনযোগ্য NAS শেয়ারে এক্সপোর্ট করুন। বড় ট্রান্সফারের জন্য, মাসভিত্তিক স্টেজিং করা সহজ করে তোলে এবং ব্যর্থ ব্যাচ পুনরায় চালানো সহজ হয়। স্থ</li>
-                <li>একটি স্টেট খোলা, একটি ভিডিও খেলুন এবং একটি লাইভ ফটো প্যার দেখুন. ম্যাক ফটো লাইভ ফটো স্টেট এবং ভিডিওটি বিচ্ছিন্ন ফাইল হিসাবে সরবরাহ করে. তাদের স্থানান্তর করার সময় সমান অংশীদারদের একসাথে রাখুন।</li>
+                <li>ব্যাকআপ থেকে একটি স্থির ছবি খুলুন, একটি ভিডিও চালান এবং একটি Live Photo-র দুটি ফাইল আছে কি না দেখুন। Mac-এর Photos অ্যাপ থেকে মূল ফাইল এক্সপোর্ট করলে Live Photo-র ছবি ও ভিডিও আলাদা ফাইল হিসেবে আসে। সরানোর সময় সেই দুই ফাইল একসঙ্গে রাখুন।</li>
                 </ol>
                 <h2 id="use-the-phone-for-manageable-batches">ফোনটি নিয়ন্ত্রণযোগ্য ব্যাচের জন্য ব্যবহার করুন</h2>
                 <p>সাম্প্রতিক ধারণাগুলোর জন্য, TorchPhoto আপনি অনুমোদিত iOS ফটো লাইব্রেরি থেকে নির্বাচিত আইটেমগুলো NAS-এ আপলোড করতে পারে। স্থানান্তর মূল্যায়নের আগে পুরানো নমুনাগুলো পূর্ণ রেজোলিউশনে উপলব্ধ হওয়ার জন্য সময় দিন। যদি কোনো ব্যাচ মূল ছবিগুলো হারিয়ে যায়, তবে লাইব্রেরির ডাউনলোড অবস্থা, নেটওয়ার্ক এবং Upload Log দেখুন। ফোনের কার্যক্রম বারবার বাধাগ্রস্ত হলে বা ফোনে খালি স্থান কম থাকলে Mac থেকে পুরানো ব্যাচটি এক্সপোর্ট করুন।</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">সংশ্লিষ্ট নির্দেশিকা</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">২ মিনিট পড়ুন</p>
+                    <p class="card-meta">পড়তে প্রায় ২ মিনিট</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone-এর ছবি NAS-এ ব্যাকআপ করার উপায়</a></h3>
                     <p>iPhone ছবি ও ভিডিও নকল করে NAS-এ স্থানান্তর করুন, নিরাপদ গন্তব্য বেছে নিন, আপলোডটি যাচাই করুন, এবং আপনার ব্যাকআপের উপর নির্ভর করার আগে একটি ছোট নমুনা পুনরুদ্ধার করুন।</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">২ মিনিট পড়ুন</p>
+                    <p class="card-meta">পড়তে প্রায় ২ মিনিট</p>
                     <h3><a href="../back-up-live-photos-to-nas/">NAS-এ Live Photo ব্যাকআপ ও পুনরুদ্ধার করার উপায়</a></h3>
                     <p>আপনার NAS-ে স্থিতিশীল ছবি এবং MOV একসাথে রাখুন, TorchPhoto PRO-তে তাদের পার্ক করুন এবং Apple Photos-তে ফিরিয়ে ফেলেন Live Photo সনাক্ত করুন।</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">২ মিনিট পড়ুন</p>
+                    <p class="card-meta">পড়তে প্রায় ২ মিনিট</p>
                     <h3><a href="../restore-iphone-photos-from-nas/">NAS-এ ছবির ব্যাকআপ যাচাই করে iPhone-এ ফিরিয়ে আনার উপায়</a></h3>
                     <p>আপনার NAS ফটো সার্ভিস পরীক্ষা করে একটি স্টেট, ভিডিও এবং একটি লাইভ ফটো একটি আইফোনে ফিরিয়ে দেয়. জানুন যে আপলোড লগ এবং টমিনালগুলি বাস্তবভাবে সত্যিই।</p>
                 </article>

@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>iPhoneの写真を整理しやすいNASのフォルダ構成 | TorchPhoto</title>
-    <meta name="description" content="デバイスごとにインボックス、日付ベースのフォルダー、ライブ写真の静けさとビデオを組み合わせるファイル名を含む共有NAS写真アーカイブを組織します。">
+    <meta name="description" content="NAS共有写真アーカイブを整理するには、各デバイスごとの個別アップロードフォルダ、日付ベースのフォルダ、そしてライブフォトの静止画と動画をまとめて保存するファイル名を使いましょう。">
     <link rel="canonical" href="https://torchphoto.com/blog/ja/organize-nas-photo-folders/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:title" content="iPhoneの写真を整理しやすいNASのフォルダ構成 | TorchPhoto">
-    <meta property="og:description" content="デバイスごとにインボックス、日付ベースのフォルダー、ライブ写真の静けさとビデオを組み合わせるファイル名を含む共有NAS写真アーカイブを組織します。">
+    <meta property="og:description" content="NAS共有写真アーカイブを整理するには、各デバイスごとの個別アップロードフォルダ、日付ベースのフォルダ、そしてライブフォトの静止画と動画をまとめて保存するファイル名を使いましょう。">
     <meta property="og:url" content="https://torchphoto.com/blog/ja/organize-nas-photo-folders/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -25,14 +25,14 @@
       "@type": "BlogPosting",
       "dateModified": "2026-12-05",
       "headline": "iPhoneの写真を整理しやすいNASのフォルダ構成",
-      "description": "デバイスごとにインボックス、日付ベースのフォルダー、ライブ写真の静けさとビデオを組み合わせるファイル名を含む共有NAS写真アーカイブを組織します。",
+      "description": "NAS共有写真アーカイブを整理するには、各デバイスごとの個別アップロードフォルダ、日付ベースのフォルダ、そしてライブフォトの静止画と動画をまとめて保存するファイル名を使いましょう。",
       "url": "https://torchphoto.com/blog/ja/organize-nas-photo-folders/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ja/organize-nas-photo-folders/"
       },
       "inLanguage": "ja",
-      "articleSection": "閲覧",
+      "articleSection": "写真を見る",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -100,12 +100,12 @@
                         <ol>
                             <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#browsing">ライブラリを閲覧する</a></li>
+                            <li><a href="../#browsing">写真を見る</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">ライブラリを閲覧する</p>
+                    <p class="article-meta">写真を見る <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>iPhoneの写真を整理しやすいNASのフォルダ構成</h1>
-                    <p class="article-lead">デバイスごとに書き込み可能なインボックスと年、イベント、月によって組織された安定したアーカイブを使用します. それは、各アップロードに予測可能な目的地を与え、写真アプリのカタログに頼らずに別のクライアントからファイルを見つけるか復元することを容易にします。</p>
+                    <p class="article-lead">iPhoneやカメラごとにアップロード先を分け、確認が済んだ元のファイルは年と月、またはイベント別の保管フォルダへ移します。共有フォルダを開けるアプリなら、使うアプリが変わっても写真を探したり復元したりしやすくなります。</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -113,15 +113,15 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">この記事の内容</h2>
                         <ul>
-                        <li><a href="#separate-incoming-files-from-the-long-term-archive">長期ファイルから入力ファイルを分離する</a></li>
+                        <li><a href="#separate-incoming-files-from-the-long-term-archive">アップロード直後のファイルと長期保管する写真を分ける</a></li>
                         <li><a href="#preserve-pairs-and-avoid-collisions">Live Photoの写真と動画を一緒に保管し、同名ファイルの上書きを防ぐ</a></li>
-                        <li><a href="#roll-out-a-new-structure-one-folder-at-a-time">新しい構造を一つのフォルダーで同時にリリースする</a></li>
+                        <li><a href="#roll-out-a-new-structure-one-folder-at-a-time">新しい構成は一つのフォルダから試す</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="separate-incoming-files-from-the-long-term-archive">長期ファイルから入力ファイルを分離する</h2>
-                <p>バックアップがまだ検討されているために、Incomingを使用します. 永久フォルダーをどこかで保存すると、家族のメンバーにオリジナルを変更せずに読み取るアクセスが与えられます. 2 つの電話とカメラのための実用可能な構造は、このように見える:</p>
+                <h2 id="separate-incoming-files-from-the-long-term-archive">アップロード直後のファイルと長期保管する写真を分ける</h2>
+                <p>新しくバックアップした写真は、ファイルを確認するまでIncomingフォルダに置きます。長期保管用フォルダを分けておけば、家族には閲覧だけを許可し、元のファイルを変更できないようにできます。iPhone2台とカメラ1台なら、たとえば次のように分けられます。</p>
                 <pre><code>Photos/
   Incoming/
     Alex-iPhone/
@@ -137,7 +137,7 @@
                 <h2 id="preserve-pairs-and-avoid-collisions">Live Photoの写真と動画を一緒に保管し、同名ファイルの上書きを防ぐ</h2>
                 <p>別々のカメラでも、同じIMG_0001.JPGという名前で保存されることがあります。新しいファイルは機器ごとに別のフォルダへ入れ、フォルダをまとめる前に同じ名前のファイルがないか確認しましょう。Live Photoの静止画と対応する動画は同じフォルダに置きます。名前を変える場合は、拡張子の前を両方とも同じ名前にしてください。書き出したメタデータのファイルがあれば、対応する写真のそばに残しておきます。</p>
                 <p>編集には一つの規則を用いること。例えば、オリジナルファイルは元の名前のままにし、共有用として意図されるJPEGエクスポートファイルは、明確な命名された「Edited」サブフォルダ内に置くことです。これにより、後でどのファイルを復元するか、またどれがすでにトリミング・サイズ変更済みかを簡単に判別できます。</p>
-                <h2 id="roll-out-a-new-structure-one-folder-at-a-time">新しい構造を一つのフォルダーで同時にリリースする</h2>
+                <h2 id="roll-out-a-new-structure-one-folder-at-a-time">新しい構成は一つのフォルダから試す</h2>
                 <ol>
                 <li>将来のアップロードから始まります. 移住が努力に値するかどうかを決定する間に、古いフォルダーを置いておく。</li>
                 <li>既存のフォルダのうち古い1つを提案された構造にコピーしてください。ファイル数を確認し、代表的なオリジナルファイルを開いて、変更前にペアをチェックしてください。</li>
@@ -158,19 +158,19 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhoneの写真をNASにバックアップする方法</a></h3>
                     <p>iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">タイムラインビューアでNASの写真を日付や場所別に見る</a></h3>
                     <p>TorchPhoto PROのタイムラインビューを使用して、年・月・日順またはサーバー間マップで写真を閲覧できます。サムネイル、撮影日、GPSが表示内容に与える影響について確認してください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../back-up-live-photos-to-nas/">Live PhotosをNASにバックアップして復元する方法</a></h3>
-                    <p>あなたのNASで静かな画像とMOVを組み合わせて、TorchPhoto PROでそれらをカップルし、Apple Photosでリセットされたライブ写真を確認します。</p>
+                    <p>NAS上で静止画とMOVファイルを一緒に保持し、TorchPhoto PROでペアにして、Apple Photosで復元されたLive Photoを確認する。</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">すべてのガイドを見る</a>

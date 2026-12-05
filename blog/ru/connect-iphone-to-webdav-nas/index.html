@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Как подключить TorchPhoto к NAS по WebDAV через HTTPS",
       "description": "Найдите конечную точку WebDAV, подключитесь к ней с iPhone и отличите ошибки в сертификате, входе и папке.",
       "url": "https://torchphoto.com/blog/ru/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ru/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "ru",
-      "articleSection": "связь",
+      "articleSection": "Подключение к NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Главная</a></li>
                             <li><a href="../">Блог</a></li>
-                            <li><a href="../#connections">Подключите NAS</a></li>
+                            <li><a href="../#connections">Подключение к NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Подключение к NAS <span aria-hidden="true">·</span> 2 мин чтения</p>
                     <h1>Как подключить TorchPhoto к NAS по WebDAV через HTTPS</h1>
                     <p class="article-lead">Используйте конечную точку HTTPS WebDAV, которую предоставляет администратор NAS. В TorchPhoto выберите WebDAV и HTTPS, а затем проверите хостинг, порт, учетную запись и стартовую папку против этой конечной точки. URL на панели NAS и URL файловой службы WebDAV могут выглядеть похожими.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Получите адрес WebDAV с сервера</h2>
-                <p>Копируйте конечную точку из настройки файловой службы NAS. Если конечная точка https://storage.example.com:8443/dav/photos/, ее хостинг является storage.example.com, ее порт 8443 и путь начинается с /dav/photos/. Примерные значения являются местонахождениями.</p>
+                <p>Найдите адрес WebDAV в настройках файловой службы NAS. В примере https://storage.example.com:8443/dav/photos/ имя хоста — storage.example.com, порт — 8443, а путь к папке — /dav/photos/. Для подключения используйте адрес, путь и права доступа своего сервера.</p>
                 <p>Используйте хостинг, который покрывает сертификат HTTPS. Приватный IP-адрес может достичь того же ящика и все еще не подтверждает сертификат. Если вы управляете NAS, исправить сертификат или конечную точку перед тестированием загрузок.</p>
                 <h2 id="test-the-path-with-one-original">Проверьте путь с одним оригиналом</h2>
                 <ol><li>Выберите WebDAV в TorchPhoto, выберите HTTPS и введите хостинг, порт и стартовый путь.</li><li>Запишитесь с учетной записью, которая имеет разрешение на чтение целевой папки.</li><li>Проверьте связь, открывайте ожидаемую папку и загрузите оригинальную, которую вы узнаете.</li><li>Если это резервная цель, загрузите небольшой файл в подфайл, который можно написать, и открывайте копию из NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Связанные руководства</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP и FTPS для фото на NAS: сравнение</a></h3>
                     <p>Сравнить SMB, SFTP, HTTPS WebDAV, FTP и FTPS. Посмотрите, какие протоколы TorchPhoto может использовать для просмотра и резервного копирования фотографий NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone не подключается к NAS? Как найти причину</a></h3>
                     <p>Диагностировать время отпуска iPhone-на-NAS, отказаться в регистрации, пустой SMB-акций или неудачного загрузки с шаг за шагом проверкой и вторым тестом клиента.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 минуты чтения</p>
+                    <p class="card-meta">2 мин чтения</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Как создать резервную копию фотографий с iPhone на NAS</a></h3>
                     <p>Копируйте фотографии и видео iPhone в NAS, выберите безопасную дестинацию, проверьте загрузку и восстановите небольшой образцов перед тем, как полагаться на резервную копию.</p>
                 </article>

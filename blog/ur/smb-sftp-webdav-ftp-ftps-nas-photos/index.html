@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "NAS کی تصاویر کے لیے SMB، SFTP، WebDAV، FTP اور FTPS کا موازنہ",
       "description": "SMB، SFTP، HTTPS WebDAV، FTP اور FTPS کی موازنہ کریں۔ دیکھیں کہ TorchPhoto کس پروٹوکول کا استعمال کرسکتا ہے اس کے لئے براؤز کریں اور NAS تصاویر کو محفوظ کریں۔",
       "url": "https://torchphoto.com/blog/ur/smb-sftp-webdav-ftp-ftps-nas-photos/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ur/smb-sftp-webdav-ftp-ftps-nas-photos/"
       },
       "inLanguage": "ur",
-      "articleSection": "رابطے",
+      "articleSection": "NAS سے جڑیں",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">صفحۂ اول</a></li>
                             <li><a href="../">بلاگ</a></li>
-                            <li><a href="../#connections">اپنے NAS کو منسلک کریں</a></li>
+                            <li><a href="../#connections">NAS سے جڑیں</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS سے جڑیں <span aria-hidden="true">·</span> ۲ منٹ کا مطالعہ</p>
                     <h1>NAS کی تصاویر کے لیے SMB، SFTP، WebDAV، FTP اور FTPS کا موازنہ</h1>
                     <p class="article-lead">NAS فوٹوز کے لیے ہوم نیٹ ورک پر شیئر کے طور پر SMB سے شروع کریں۔ اگر آپ کے پاس پہلے سے SSH فائل منتقلی ایپلیکیشن موجود ہے تو SFTP استعمال کریں، یا اگر آپ کے سرور اسے فراہم کرتا ہے تو HTTPS WebDAV۔ TorchPhoto SMB، SFTP، WebDAV اور عام FTP کو سپورٹ کرتا ہے۔ صرف FTPS کے لیے ایپلیکیشن کے لیے آپ کو مختلف کلائنٹ یا سرور پروگرام کی ضرورت ہوتی ہے۔</p>
                 </div>
@@ -125,7 +126,7 @@
                 <tr><th scope="row">SFTP کے</th><td>ایک سرور جو SSH کے ذریعے فائل ٹرانسمیشن فراہم کرتا ہے.</td><td>SSH انتہائی نقطہ اور SFTP اکاؤنٹ میں دکھائی دیتا ہے. اس کی ریٹائرمنٹ سسٹم کے راستے سے مختلف ہوسکتا ہے.</td></tr>
                 <tr><th scope="row">WebDev</th><td>HTTP پر مبنی فائل سروس. کوڈنگ کے لئے HTTPS انتہائی نقطہ منتخب کریں.</td><td>مکمل WebDAV انتہائی نقطہ راست اور ایک قابل اعتماد سرٹیفکیٹ. ایک براؤزر لاگ ان صفحہ ایک مختلف URL ہے.</td></tr>
                 <tr><th scope="row">FTP کے</th><td>ایک کنٹرول شدہ نجی نیٹ ورک پر میراث کی خدمات.</td><td>براہ راست FTP ٹرانسپورٹ کوڈنگ کی کمی ہے ۔ ایک قابل اعتماد ذاتی نیٹ ورک یا ایک خفیہ ٹنل کا استعمال کریں ۔</td></tr>
-                <tr><th scope="row">FTPS</th><td>ایک سرور جو FTP کے ساتھ محفوظ ہے.</td><td>TorchPhoto میں FTPS کنکشن موڈ موجود نہیں ہے۔ اگر آپ کے سرور FTPS فراہم کرتا ہے تو اس کے مطابق سروس جیسے SFTP یا HTTPS WebDAV استعمال کریں۔</td></tr>
+                <tr><th scope="row">FTPS</th><td>ایک سرور جو FTP کے ساتھ محفوظ ہے.</td><td>TorchPhoto میں FTPS کنکشن دستیاب نہیں ہے۔ اگر آپ کا سرور SFTP یا HTTPS کے ذریعے WebDAV فراہم کرتا ہے تو ان میں سے کوئی طریقہ استعمال کریں۔</td></tr>
                 </tbody></table></div>
                 <h2 id="make-each-comparison-with-the-same-files">ہر ایک کو اسی فائل کے ساتھ موازنہ کریں</h2>
                 <p>اگر آپ کے NAS میں ایک سے زیادہ پروٹوکول پیش کرتا ہے تو، اسی فولڈر کو کھولیں اور ایک چھوٹی سی تصویر، ایک بڑی ویڈیو اور ایک ٹیسٹ ڈائریکٹری پر اپ لوڈ کرنے کی کوشش کریں۔ یہ آپ کے حقیقی نیٹ ورک پر کوشش کریں۔ گھر وائی فائی، ایک VPN روٹ اور ایک ریموٹ HTTPS سروس مختلف طریقے سے کام کر سکتے ہیں یہاں تک کہ جب تینوں کو ایک ہی اسٹوریج سے منسلک کیا جاتا ہے۔ تصویر لائبریری، نیٹ ورک اور سرور کی ترتیبات ایک عالمی رفتار رینکنگ سے زیادہ اہم ہیں۔</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">متعلقہ رہنما</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">SMB سے iPhone پر Synology NAS کا تصویری فولڈر کھولیں</a></h3>
                     <p>iPhone کے لئے ایک Synology SMB تصویر کا اشتراک بنائیں۔ آپ کی پہلی اپ لوڈ کرنے سے پہلے اس کا اشتراک نام، DSM اجازت اور TorchPhoto ریٹ راستہ چیک کریں۔</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">SMB سے iPhone پر QNAP NAS کا مشترکہ تصویری فولڈر کھولیں</a></h3>
                     <p>TorchPhoto کو ایک QNAP QTS فوٹو اشتراک سے منسلک کریں، ایک چھوٹا سا پڑھنے / لکھنے ٹیسٹ اور اکاؤنٹس کے لئے ایک عملی تصحیح کے ساتھ جو براؤز کر سکتے ہیں لیکن اپ لوڈ نہیں کرسکتے ہیں.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">گھر سے باہر iPhone پر NAS کی تصاویر کیسے دیکھیں</a></h3>
                     <p>ایک قابل اعتماد VPN کا استعمال کریں iPhone سے ایک نجی NAS حصے تک پہنچنے کے لئے، اسے موبائل پر ٹیسٹ کریں اور غیر ملکی تھیمنل تیار کریں جب NAS دستیاب نہیں ہے.</p>
                 </article>

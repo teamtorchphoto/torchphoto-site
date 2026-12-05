@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhoneがNASに接続できないときの確認ポイント",
       "description": "iPhone-to-NASタイムアウト、拒否されたログイン、空のSMBシェア、またはステップ・ステップチェックリストと2番目のクライアントテストでアップロードが失敗したことを診断します。",
       "url": "https://torchphoto.com/blog/ja/fix-iphone-nas-connection-problems/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/fix-iphone-nas-connection-problems/"
       },
       "inLanguage": "ja",
-      "articleSection": "トラブルシューティング",
+      "articleSection": "困ったとき",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#troubleshooting">問題を解決する</a></li>
+                            <li><a href="../#troubleshooting">困ったとき</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">困ったとき <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>iPhoneがNASに接続できないときの確認ポイント</h1>
                     <p class="article-lead">失敗する最初のステップを特定する:NASに到達し、サインアップし、フォルダーをリストし、オリジナルを開くかファイルを書く。</p>
                 </div>
@@ -125,7 +126,7 @@
                 <p>自宅外でのみ接続に失敗する場合は、VPN経路とアドレスをそれぞれテストしてください。ルーターのVPNに正常に接続できれば、トンネルが有効であることを示します。ただし、そのトンネルは引き続きNASへトラフィックを送信する必要があります。</p>
                 <h2 id="a-rejected-login-points-to-the-account-or-service">アカウントまたはサービスへの拒否されたログインポイント</h2>
                 <p>選択したプロトコルとポートをNAS設定に合致します. SMBの場合、iPhoneのファイルアプリで同じNASユーザー名とパスワードを試してみる Connect to Server → Registered User. 他のプロトコルでは、同じサービスのためにクライアントとテストしてください. NASのウェブ管理ページに成功したログインは、Web管理サービスのみを実行します。</p>
-                <p>もし2番目のクライアントが失敗した場合も、サーバーサービスとアカウントに焦点を当てます。成功した場合は、TorchPhotoでプロトコル、住所、ポート、ユーザー名を比較します。</p>
+                <p>もし2番目のクライアントも失敗する場合は、サーバーサービスとアカウントに焦点を当ててください。成功した場合は、TorchPhoto内のプロトコル、アドレス、ポート、ユーザー名を比較してください。1つの項目だけ変更してみて、何が違いを生んだのか確認しましょう。</p>
                 <h2 id="a-blank-folder-points-to-the-path-or-display">空白フォルダはパスまたは表示内容を示しています。</h2>
                 <p>特定の共有にSMB rootを設定した場合、それが共有名で始まり、スペルが一致していることを確認してください。異なるプロトコルの場合は、アカウントが実際にどのrootを参照するのかを確認してください。サポートされているJPEG形式のファイルを持つフォルダを開いてください。アカウントで別のクライアントからファイルが表示される一方で、TorchPhotoギャラリーが空である場合は、選択したフォルダ、メディアフィルター、サムネイル生成状態を確認してください。</p>
                 <h2 id="a-preview-opens-but-the-original-or-upload-fails">プレビューは開くものの、元画像またはアップロードに失敗する</h2>
@@ -134,7 +135,7 @@
                 <li>読み取りは正常に動作するがアップロードに失敗する：同じアカウントで同じ宛先に小さなテストファイルを書き込んでみてください。共有またはサブフォルダの権限、およびNAS上の空き容量を確認してください。</li>
                 <li>大きな転送だけが失敗する:小さなオリジナルのオープンを確認し、安定したWi-Fiをテストし、デバイススペースと前面作業を試す。</li>
                 </ul>
-                <p>エラーメッセージを保持し、失敗した正確なステージを記録します. サポートに連絡する場合は、プロトコル、iOSおよびNASのバージョンを含み、第二のクライアントが通過したかどうかを記録します. パスワードやプライベートメディアをレポートから残します。</p>
+                <p>エラーメッセージを残し、失敗した具体的な段階を記録してください。サポートに連絡する場合は、プロトコル、iOSおよびNASバージョン、第二のクライアントが通過したかどうかを含めてください。パスワードやプライベートメディアは報告から除外してください。</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">参考資料</h2>
                         <ul>
@@ -150,17 +151,17 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">iPhoneからSMBでSynology NASの写真フォルダを開く方法</a></h3>
                     <p>iPhone 用の Synology SMB 写真共有を設定します. 最初のアップロード前に、共有名、DSM 許可、TorchPhoto ルートパスを確認してください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">iPhoneからSMBでQNAP NASの共有写真フォルダを開く方法</a></h3>
                     <p>TorchPhoto を QNAP QTS 写真の共有に接続し、小さな読み書きテストと、ブラウジングできるがアップロードできないアカウントの実用的な修正を行います。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhoneでNASの写真のサムネイルが表示されないとき</a></h3>
                     <p>TorchPhotoにおける空白、欠落、またはぼやけたプレビューを修正してください。オリジナルファイル、サムネイル生成処理、オフラインキャッシュ、および既知のフォルダ内のパス変更を確認してください。</p>
                 </article>

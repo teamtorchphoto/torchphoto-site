@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Krijgt je iPhone geen verbinding met de NAS? Zo vind je de oorzaak",
       "description": "Diagnoseer een iPhone-to-NAS timout, afgewezen login, leeg SMB-aandelen of mislukte uploaden met een stap voor stap checklist en een tweede client test.",
       "url": "https://torchphoto.com/blog/nl/fix-iphone-nas-connection-problems/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/nl/fix-iphone-nas-connection-problems/"
       },
       "inLanguage": "nl",
-      "articleSection": "Oplossen van problemen",
+      "articleSection": "Problemen oplossen",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -102,7 +103,7 @@
                             <li><a href="../#troubleshooting">Problemen oplossen</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Problemen oplossen <span aria-hidden="true">·</span> 2 min leestijd</p>
                     <h1>Krijgt je iPhone geen verbinding met de NAS? Zo vind je de oorzaak</h1>
                     <p class="article-lead">Identificeer de eerste stap die faalt: het NAS bereiken, inschrijven, een map opnemen, een originele map openen of een bestand schrijven. Elk faillissement wijst op een andere setting. Verander één ding tegelijk en gebruik een bekende map om het resultaat te testen.</p>
                 </div>
@@ -121,7 +122,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="a-timeout-usually-starts-with-reachability">Een timeout begint meestal met bereikbaarheid</h2>
-                <p>Bevestig het NAS wakker is, zijn adres is hetzelfde en de geselecteerde service loopt. Probeer uw gewone thuis Wi-Fi. Gasten Wi-Fi isolert vaak apparaten van elkaar. Als TorchPhoto heeft ontkend Local Network toegang, open Settings → Privacy &amp; Security → Local Network en laat het toe. Bij het testen van een SMB-aandelen, probeer het private IP van het NAS als het hostnaam niet opgelost.</p>
+                <p>Controleer of de NAS actief is, of zijn adres nog klopt en of de gekozen service draait. Probeer uw gewone wifi thuis. Op een gastnetwerk kunnen apparaten vaak niet met elkaar communiceren. Als TorchPhoto geen toegang tot het lokale netwerk heeft, zet die dan aan via ‘Instellingen → Privacy en beveiliging → Lokaal netwerk’. Werkt de hostnaam van de NAS niet voor SMB, probeer dan het interne IP-adres.</p>
                 <p>Als het alleen afwijkt bij afstand, test dan de VPN-route en -adres afzonderlijk. Als het succesvol naar de VPN van je router werkt, betekent dat dat de tunnel actief is. De tunnel moet nog wel verkeer naar de NAS vervoeren.</p>
                 <h2 id="a-rejected-login-points-to-the-account-or-service">Een afgewezen loginpunten naar het account of de service</h2>
                 <p>Match de geselecteerde protocol en port naar de NAS-instellingen. voor SMB, test dezelfde NAS-gebruikersnaam en wachtwoord in de iPhone's Files app met Connect to Server → Registerde Gebruiker. voor andere protocollen, test met een client voor precies dezelfde service. Een succesvolle login naar de NAS webadministratie pagina oefent alleen de webadministratie service.</p>
@@ -131,7 +132,7 @@
                 <h2 id="a-preview-opens-but-the-original-or-upload-fails">Een voorstelling opent, maar de originele of upload mislukt.</h2>
                 <ul>
                 <li>Miniatuur zichtbaar, origineel niet beschikbaar: probeer dan handmatig een origineel bestand te downloaden via Wi-Fi. Controleer of de NAS bereikbaar is en of het origineel nog op het opgeslagen pad staat met leesrechten.</li>
-                <li>Lees werken, uploadfouten: probeer een klein testbestand in dezelfde bestemming met hetzelfde account te schrijven. Check share of subfolder permissions and free space on the NAS.</li>
+                <li>Kunt u bestanden wel lezen maar niet uploaden? Probeer met hetzelfde account een klein testbestand naar dezelfde map te schrijven. Controleer de rechten voor de share en submap en kijk hoeveel vrije ruimte de NAS heeft.</li>
                 <li>Alleen grote overdrachten mislukken: bevestigen een kleine oorspronkelijke opening, testen vervolgens stabiele Wi-Fi, beschikbare apparaatruimte en voorgrondse werking.</li>
                 </ul>
                 <p>Houd de foutmelding vast en merk op het exacte stadium dat faalt.Als u contact opneemt met ondersteuning, bevat de protocol, iOS en NAS-versies, en of een tweede client is overgelaten.Laten wachtwoorden en privé-media uit het rapport.</p>
@@ -150,17 +151,17 @@
             <h2 id="related-heading">Gerelateerde handleidingen</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">Vanaf je iPhone via SMB een fotomap op een Synology NAS openen</a></h3>
                     <p>Stel een Synology SMB foto-aandelen voor iPhone op. Controleer de aandeelnaam, DSM-vergunningen en de rootpad van TorchPhoto voordat u uw eerste upload maakt.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">Vanaf je iPhone via SMB een gedeelde fotomap op een QNAP NAS openen</a></h3>
                     <p>Verbind TorchPhoto aan een QNAP QTS foto-aandelen, met een kleine lees- en schrijftest en een praktische fix voor accounts die kunnen browsen maar niet kunnen uploaden.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">Zie je geen miniaturen van NAS-foto’s op je iPhone? Controleer dit eerst</a></h3>
                     <p>Herstel lege, ontbrekende of vlekkerige weergaven in TorchPhoto. Controleer de originele generatie van miniatuurs, de offline cache en wijzigingen in paden in een bekende map.</p>
                 </article>

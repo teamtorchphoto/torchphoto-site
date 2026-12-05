@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "HTTPS WebDAVでTorchPhotoをNASに接続する方法",
       "description": "WebDAVの端点を見つけ、iPhoneから接続し、証明書、サインイン、フォルダーパスワードエラーを区別します。",
       "url": "https://torchphoto.com/blog/ja/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "ja",
-      "articleSection": "接続",
+      "articleSection": "NASに接続する",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -102,7 +103,7 @@
                             <li><a href="../#connections">NASに接続する</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NASに接続する <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>HTTPS WebDAVでTorchPhotoをNASに接続する方法</h1>
                     <p class="article-lead">あなたのNAS管理者が提供するHTTPS WebDAVの端点を使用します. TorchPhotoでは、WebDAVとHTTPSを選択し、その端点に対するホスト、ポート、アカウント、スタートフォルダーをチェックします. NAS ダッシュボード URL と WebDAV ファイルサービス URL は同じように見えるかもしれません。</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">WebDAV アドレスをサーバーから取得する</h2>
-                <p>NASのファイルサービス設定からエンドポイントをコピーしてください。エンドポイントが https://storage.example.com:8443/dav/photos/ の場合、ホストは storage.example.com、ポートは 8443、パスは /dav/photos/ で始まります。例値はプレースホルダーです。パスとアクセス権限は、ご自身のサービスから取得してください。</p>
+                <p>NASのファイルサービス設定でWebDAVのURLを確認します。たとえば https://storage.example.com:8443/dav/photos/ の場合、ホスト名は storage.example.com、ポートは8443、フォルダのパスは /dav/photos/ です。実際に接続するときは、お使いのNASのアドレス、パス、アクセス権を使ってください。</p>
                 <p>HTTPS 証明書がカバーするホスト名を使用します. プライベート IP アドレスは同じボックスに到達し、まだ証明書の確認が失敗します. NAS を管理している場合は、テストアップロード前に証明書または最終点を修正してください。</p>
                 <h2 id="test-the-path-with-one-original">元画像1枚でパスのテストを行ってください。</h2>
                 <ol><li>TorchPhoto で WebDAV を選択し、HTTPS を選択し、ホスト、ポート、スタートパスを入力します。</li><li>ターゲットフォルダーを読む権限を持つアカウントでサインインします。</li><li>接続をテストし、予想されるフォルダーを開き、あなたが認識するオリジナルをアップロードします。</li><li>これがバックアップ目的地である場合は、1つの小さなファイルを書くテストサブフォルダーにアップロードし、NASからコピーを開きます。</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS写真の接続方式を比較：SMB、SFTP、WebDAV、FTP、FTPS</a></h3>
                     <p>SMB、SFTP、HTTPS WebDAV、FTP、FTPSを比較します。TorchPhotoがNAS写真をブラウジングおよびバックアップするために使用できるプロトコルをご覧ください。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhoneがNASに接続できないときの確認ポイント</a></h3>
                     <p>iPhone-to-NASタイムアウト、拒否されたログイン、空のSMBシェア、またはステップ・ステップチェックリストと2番目のクライアントテストでアップロードが失敗したことを診断します。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhoneの写真をNASにバックアップする方法</a></h3>
                     <p>iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。</p>
                 </article>

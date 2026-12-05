@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기 | TorchPhoto</title>
-    <meta name="description" content="Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.">
+    <meta name="description" content="Synology DSM에서 SMB 사진 공유를 설정하고, 아이폰의 TorchPhoto에서 공유 이름과 계정 권한, 시작 경로를 확인하세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기 | TorchPhoto">
-    <meta property="og:description" content="Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.">
+    <meta property="og:description" content="Synology DSM에서 SMB 사진 공유를 설정하고, 아이폰의 TorchPhoto에서 공유 이름과 계정 권한, 시작 경로를 확인하세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기",
-      "description": "Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.",
+      "description": "Synology DSM에서 SMB 사진 공유를 설정하고, 아이폰의 TorchPhoto에서 공유 이름과 계정 권한, 시작 경로를 확인하세요.",
       "url": "https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/"
       },
       "inLanguage": "ko",
-      "articleSection": "연결",
+      "articleSection": "NAS 연결",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">홈</a></li>
                             <li><a href="../">블로그</a></li>
-                            <li><a href="../#connections">NAS 연결하기</a></li>
+                            <li><a href="../#connections">NAS 연결</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS 연결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기</h1>
                     <p class="article-lead">Synology DSM에서 SMB를 활성화하고, 사진 공유에 일반 NAS 계정 접근 권한을 부여하며, iPhone에서 동일 계정으로 테스트하세요. 공유 자체가 작동하면, TorchPhoto에서 루트 경로의 시작 부분으로 해당 공유 이름을 사용하세요.</p>
                 </div>
@@ -149,19 +150,19 @@
             <h2 id="related-heading">관련 가이드</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone 사진을 NAS에 백업하는 방법</a></h3>
-                    <p>iPhone 사진과 동영상을 NAS로 복사한 뒤 안전한 저장 위치를 선택하고 업로드를 확인한 후, 백업을 신뢰하기 전에 소량의 샘플을 복원하세요.</p>
+                    <p>아이폰 사진과 동영상을 NAS에 복사하고, 백업한 곳에서 원본을 열거나 일부를 복원해 확인하는 방법입니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결되지 않을 때 확인할 것</a></h3>
-                    <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
+                    <p>아이폰에서 NAS 접속 시간이 초과되거나 로그인·폴더 열기·파일 업로드가 안 될 때, 단계별로 원인을 찾는 방법입니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">외출 중 iPhone에서 NAS 사진을 보는 방법</a></h3>
-                    <p>iPhone에서 믿을 수 있는 VPN을 사용해 개인 NAS 공유에 접근하고, 셀룰러 네트워크에서 테스트한 뒤 NAS가 이용할 수 없는 상황을 대비해 오프라인 썸네일을 준비하세요.</p>
+                    <p>집 밖에서 아이폰으로 NAS 사진에 접근하는 방법입니다. VPN 연결은 모바일 데이터로 시험하고, 서버가 꺼졌을 때도 볼 사진은 썸네일을 미리 만들어 두세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

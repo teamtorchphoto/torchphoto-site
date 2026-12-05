@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>서버 QR 코드로 다른 기기에 TorchPhoto 설정하기 | TorchPhoto</title>
-    <meta name="description" content="QR에 의해 TorchPhoto 서버 구성을 복사하고, 로그인 세부 사항을 포함하는지 여부를 선택하고, 수신 장치가 NAS에 도달 할 수 있는지 확인합니다.">
+    <meta name="description" content="QR 코드로 TorchPhoto의 서버, 포트, 폴더 설정을 다른 기기에 옮기고, 새 기기에서도 NAS 연결이 되는지 확인하세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/share-torchphoto-server-settings-with-qr/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="서버 QR 코드로 다른 기기에 TorchPhoto 설정하기 | TorchPhoto">
-    <meta property="og:description" content="QR에 의해 TorchPhoto 서버 구성을 복사하고, 로그인 세부 사항을 포함하는지 여부를 선택하고, 수신 장치가 NAS에 도달 할 수 있는지 확인합니다.">
+    <meta property="og:description" content="QR 코드로 TorchPhoto의 서버, 포트, 폴더 설정을 다른 기기에 옮기고, 새 기기에서도 NAS 연결이 되는지 확인하세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/share-torchphoto-server-settings-with-qr/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "서버 QR 코드로 다른 기기에 TorchPhoto 설정하기",
-      "description": "QR에 의해 TorchPhoto 서버 구성을 복사하고, 로그인 세부 사항을 포함하는지 여부를 선택하고, 수신 장치가 NAS에 도달 할 수 있는지 확인합니다.",
+      "description": "QR 코드로 TorchPhoto의 서버, 포트, 폴더 설정을 다른 기기에 옮기고, 새 기기에서도 NAS 연결이 되는지 확인하세요.",
       "url": "https://torchphoto.com/blog/ko/share-torchphoto-server-settings-with-qr/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ko/share-torchphoto-server-settings-with-qr/"
       },
       "inLanguage": "ko",
-      "articleSection": "연결",
+      "articleSection": "NAS 연결",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">홈</a></li>
                             <li><a href="../">블로그</a></li>
-                            <li><a href="../#connections">NAS 연결하기</a></li>
+                            <li><a href="../#connections">NAS 연결</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS 연결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>서버 QR 코드로 다른 기기에 TorchPhoto 설정하기</h1>
                     <p class="article-lead">Share QR을 사용하여 서버 주소, 프로토콜, 포트 및 폴더 설정을 다른 TorchPhoto 설치에 복사하세요. 수신 장치에서는 필요한 로그인 정보를 입력할 수 있습니다. 두 장치 모두 NAS로의 경로가 필요합니다.</p>
                 </div>
@@ -140,19 +141,19 @@
             <h2 id="related-heading">관련 가이드</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">iPhone에서 SMB로 Synology NAS 사진 폴더에 연결하기</a></h3>
-                    <p>Synology SMB 사진 공유를 iPhone용으로 설정하세요. 첫 업로드 전에 공유 이름, DSM 권한 및 TorchPhoto 루트 경로를 확인하세요.</p>
+                    <p>Synology DSM에서 SMB 사진 공유를 설정하고, 아이폰의 TorchPhoto에서 공유 이름과 계정 권한, 시작 경로를 확인하세요.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결되지 않을 때 확인할 것</a></h3>
-                    <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
+                    <p>아이폰에서 NAS 접속 시간이 초과되거나 로그인·폴더 열기·파일 업로드가 안 될 때, 단계별로 원인을 찾는 방법입니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../share-nas-photos-wifi-gallery-iphone/">같은 Wi-Fi에서 NAS 사진 갤러리 공유하기</a></h3>
-                    <p>지역 링크 또는 QR 코드를 사용하여 브라우저에서 일시적인 TorchPhoto 갤러리를 열고 PIN을 설정하고 열리지 않는 갤러리를 고치십시오.</p>
+                    <p>TorchPhoto의 Wi-Fi 갤러리를 링크나 QR 코드로 열고 PIN을 설정하세요. 상대방 브라우저에서 갤러리가 안 열릴 때 무엇을 볼지도 알려드립니다.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

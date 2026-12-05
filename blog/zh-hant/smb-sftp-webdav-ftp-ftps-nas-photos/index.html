@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "NAS 照片連線方式比較：SMB、SFTP、WebDAV、FTP 和 FTPS",
       "description": "比較 SMB、SFTP、HTTPS WebDAV、FTP 和 FTPS. 檢視 TorchPhoto 可以使用哪些協議瀏覽和備份 NAS 照片。",
       "url": "https://torchphoto.com/blog/zh-hant/smb-sftp-webdav-ftp-ftps-nas-photos/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/zh-hant/smb-sftp-webdav-ftp-ftps-nas-photos/"
       },
       "inLanguage": "zh-Hant",
-      "articleSection": "連接",
+      "articleSection": "連線至 NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">首頁</a></li>
                             <li><a href="../">部落格</a></li>
-                            <li><a href="../#connections">連接您的NAS</a></li>
+                            <li><a href="../#connections">連線至 NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">連線至 NAS <span aria-hidden="true">·</span> 約 2 分鐘可讀完</p>
                     <h1>NAS 照片連線方式比較：SMB、SFTP、WebDAV、FTP 和 FTPS</h1>
                     <p class="article-lead">從 SMB 開始，用於您家庭網路上的 NAS 共享。如果您已有 SSH 檔傳輸終點，則使用 SFTP；若您的伺服器提供 HTTPS WebDAV，則使用該服務。TorchPhoto 支援 SMB、SFTP、WebDAV 與普通 FTP。僅支援 FTPS 的終點需要不同的用戶端或伺服器上的不同服務。</p>
                 </div>
@@ -125,7 +126,7 @@
                 <tr><th scope="row">斯特里克</th><td>提供透過 SSH 傳輸檔案的伺服器。</td><td>SSH 終點和 SFTP 帳戶可見的資料夾,其根源可能與系統路徑不同。</td></tr>
                 <tr><th scope="row">網日</th><td>基於 HTTP 的檔案服務. 選擇 HTTPS 終點,以便加密傳輸。</td><td>完整的 WebDAV 終點路徑和有效證書. 瀏覽器登入頁面是不同的 URL。</td></tr>
                 <tr><th scope="row">FTP</th><td>一個由控制的私人網路提供的遺產服務。</td><td>平面 FTP 缺乏交通加密,使用可靠的私人網路或加密隧道。</td></tr>
-                <tr><th scope="row">福特</th><td>提供 FTP 保護的伺服器,使用 TLS。</td><td>TorchPhoto 沒有 FTPS 連線模式。若您的伺服器提供該服務，則使用相容的服務，例如 SFTP 或 HTTPS WebDAV。</td></tr>
+                <tr><th scope="row">福特</th><td>提供 FTP 保護的伺服器,使用 TLS。</td><td>TorchPhoto 不支援 FTPS 連線。如果你的伺服器也提供 SFTP 或使用 HTTPS 的 WebDAV，可以改用其中一種方式連線。</td></tr>
                 </tbody></table></div>
                 <h2 id="make-each-comparison-with-the-same-files">每個人都與相同的檔案進行比較</h2>
                 <p>如果您的 NAS 提供多個協議,請開啟相同的資料夾,並嘗試一個小照片、大影片和上傳到測試目錄。 在您實際使用的網路上嘗試它. 家庭 Wi-Fi、VPN 路線和遠端 HTTPS 服務可以不同,即使所有三個連線到相同儲存。</p>
@@ -148,17 +149,17 @@
             <h2 id="related-heading">相關指南</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">在 iPhone 上透過 SMB 開啟 Synology NAS 的照片資料夾</a></h3>
                     <p>設定 iPhone 的 Synology SMB 照片共享. 在您的第一次上傳之前,請檢查股份名、 DSM 許可和 TorchPhoto 根路徑。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">在 iPhone 上透過 SMB 開啟 QNAP NAS 的共用照片資料夾</a></h3>
                     <p>將 TorchPhoto 連線到 QNAP QTS 照片共享,提供小閱讀/寫作測試和可瀏覽但無法上傳的帳戶的實用修復。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">外出時如何用 iPhone 查看 NAS 照片</a></h3>
                     <p>使用可信的VPN從iPhone連接到私有的NAS共享，在行動網路環境下測試，並準備離線縮圖，以便在NAS無法使用的情況下使用。</p>
                 </article>

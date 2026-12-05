@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Proč se po zkopírování fotek na NAS zobrazuje chybné datum",
       "description": "Zjistěte, zda časová linka používá vestavěný datum zachycení fotografie nebo datum modifikace NAS. Skenujte stávající soubory TorchPhoto a zpracováváte soubory s chybějícími daty.",
       "url": "https://torchphoto.com/blog/cs/fix-wrong-photo-dates-on-nas/",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Úvod</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#troubleshooting">Oprava problému</a></li>
+                            <li><a href="../#troubleshooting">Řešení problémů</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Řešení problémů <span aria-hidden="true">·</span> 2 min čtení</p>
                     <h1>Proč se po zkopírování fotek na NAS zobrazuje chybné datum</h1>
                     <p class="article-lead">Soubor na NAS může mít nové datum úpravy, i když se datum pořízení uložené ve fotografii nezměnilo. Časová osa v TorchPhoto použije ověřené datum pořízení, pokud je k dispozici. Jinak se řídí časem poslední úpravy souboru. Než začnete opravovat celou skupinu, porovnejte obě data u jednoho originálu.</p>
                 </div>
@@ -126,7 +127,7 @@
                 <ol>
                 <li>Připojte se k NAS a potvrďte původní otevření. Pokud média nemá generované miniatury, vytvořte první tak, aby se mohlo objevit v časovém řádku.</li>
                 <li>V seznamu serverů TorchPhoto podržte tlačítko „Prohlížeč časové osy“. Otevře se volba „Skenování metadat“. Po dokončení zkontrolujte počty položek s datem pořízení, s polohou a bez ověřených údajů.</li>
-                <li>Znovu zkontrolujte reprezentativní položku v zobrazení Rok nebo Měsíc. Starší připravené náhledy mohou po skenu získat dostupné informace o snímání a GPS údaje.</li>
+                <li>Znovu se podívejte na reprezentativní položku ve zobrazení roku nebo měsíce. Starší připravené náhledy mohou po skenování získat dostupné data snímku a GPS informace.</li>
                 </ol>
                 <p>Metadata Scan čte originály podle potřeby pro položky, které již mají drobnosti.Některé videa mohou potřebovat dočasné úplné čtení k ověření metadata.Vypečte velký skenování, když je server a síť k dispozici, a nechat skenovací obrazovku otevřené, dokud práce nebude dokončena.</p>
                 <h2 id="decide-how-to-handle-a-missing-timestamp">Jak se vypořádat s chybějící časovou zátěží</h2>
@@ -146,17 +147,17 @@
             <h2 id="related-heading">Související příručky</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../nas-photo-timeline-viewer-iphone/">Fotky z NAS podle data nebo místa v zobrazení časové osy</a></h3>
                     <p>Použijte časový prohlížeč TorchPhoto PRO pro prohlížení po roce, měsíci, dni nebo mapě na serverech. Zjistěte, jak miniatury, data zachycení a GPS ovlivňují zobrazení.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../organize-nas-photo-folders/">Praktické uspořádání složek na NAS pro fotky z iPhonu</a></h3>
                     <p>Organizujte sdílený foto archiv NAS s přístrojovými záložkami, datovými složkami a názvy souborů, které udržují Live Photo stíny a videa spolu.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">Nezobrazují se na iPhonu náhledy fotek z NAS? Co zkontrolovat</a></h3>
                     <p>Opravte prázdné, chybějící nebo rozmazané náhledy v TorchPhoto. Zkontrolujte původní generování náhledů, offline cache a změny cesty v známé složce.</p>
                 </article>

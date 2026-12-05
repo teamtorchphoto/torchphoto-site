@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhone 連不上 NAS？逐步找出原因",
       "description": "診斷 iPhone-to-NAS 時間,拒絕登入,空的 SMB 共享或未成功上傳,並透過步驟檢查列表和第二客戶端測試。",
       "url": "https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/zh-hant/fix-iphone-nas-connection-problems/"
       },
       "inLanguage": "zh-Hant",
-      "articleSection": "問題排除",
+      "articleSection": "疑難排解",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,12 +100,12 @@
                         <ol>
                             <li><a href="../../../">首頁</a></li>
                             <li><a href="../">部落格</a></li>
-                            <li><a href="../#troubleshooting">修復問題</a></li>
+                            <li><a href="../#troubleshooting">疑難排解</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">疑難排解 <span aria-hidden="true">·</span> 約 2 分鐘可讀完</p>
                     <h1>iPhone 連不上 NAS？逐步找出原因</h1>
-                    <p class="article-lead">找出首個失敗步驟：連接到NAS、登入、列出資料夾、開啟原始檔或寫入檔案。每個失敗都指向不同的設定。一次只改變一項，並使用已知的資料夾來測試結果。</p>
+                    <p class="article-lead">找出第一個失敗步驟：連接到 NAS、登入、列出資料夾、開啟原始檔或寫入檔案。每個失敗都指向不同的設定。一次改變一個項目，並使用已知的資料夾來測試結果。</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -113,7 +114,7 @@
                         <h2 id="contents-heading">本頁內容</h2>
                         <ul>
                         <li><a href="#a-timeout-usually-starts-with-reachability">時間出發通常以可訪問性開始</a></li>
-                        <li><a href="#a-rejected-login-points-to-the-account-or-service">拒絕登入點到帳戶或服務</a></li>
+                        <li><a href="#a-rejected-login-points-to-the-account-or-service">拒絕登入指向帳戶或服務</a></li>
                         <li><a href="#a-blank-folder-points-to-the-path-or-display">空白資料夾指向路徑或顯示方式</a></li>
                         <li><a href="#a-preview-opens-but-the-original-or-upload-fails">預覽開啟了但原始檔或上傳失敗</a></li>
                         </ul>
@@ -121,20 +122,20 @@
                 </aside>
                 <div class="prose">
                 <h2 id="a-timeout-usually-starts-with-reachability">時間出發通常以可訪問性開始</h2>
-                <p>確認NAS已啟動、其地址未變更且選定的服務正在運作。嘗試您平常的家庭Wi-Fi。Guest Wi-Fi常常會將裝置彼此隔離。如果TorchPhoto曾被拒絕本地網路存取，請開啟設定 → 隱私與安全 → 本地網路並允許它。在測試SMB共享時，若其主機名無法解析，請嘗試NAS的私有IP。</p>
-                <p>如果只在離家的地方失敗，則分別測試VPN路徑和地址。成功連接到路由器VPN即表示隧道已開啟。該隧道仍需傳輸流量至NAS。</p>
-                <h2 id="a-rejected-login-points-to-the-account-or-service">拒絕登入點到帳戶或服務</h2>
+                <p>確認 NAS 已啟動、其位址沒有變更且所選服務正在運作。嘗試使用你平常的家庭 Wi-Fi。Guest Wi-Fi 常會使裝置彼此隔離。若 TorchPhoto 曾被拒絕 Local Network 存取，請開啟設定 → 隱私與安全 → Local Network 並允許它。測試 SMB 分享時，若其主機名無法解析，請嘗試 NAS 的私有 IP。</p>
+                <p>若問題僅在離家時發生，請分別測試 VPN 路徑與位址。成功連接到路由器 VPN 即表示隧道已建立。但隧道仍需傳輸流量到 NAS。</p>
+                <h2 id="a-rejected-login-points-to-the-account-or-service">拒絕登入指向帳戶或服務</h2>
                 <p>符合所選擇的協議和埠與 NAS 設定. SMB 的,測試相同的 NAS 使用者名稱和密碼在 iPhone 的檔案應用程式與連線到伺服器 → 註冊使用者. 對於其他協議,測試與客戶端為相同的服務。</p>
                 <p>如果第二個客戶端也失敗,請專注於伺服器服務和帳戶;如果成功,則在 TorchPhoto 中比較協議、地址、港口和使用者名稱;同時更改一個欄位,以便您可以看到什麼是區別。</p>
                 <h2 id="a-blank-folder-points-to-the-path-or-display">空白資料夾指向路徑或顯示方式</h2>
-                <p>如果您為特定共享設定SMB根目錄，請確認它以共享名稱開頭且拼法相符。若是不同的協定，請確認帳戶實際所看到的根目錄。開一個已知支援的JPEG資料夾。如果帳戶在其他客戶端中列出檔案，但TorchPhoto圖庫是空的，請檢查選取的資料夾、媒體篩選器和縮圖產生狀態。</p>
+                <p>若為特定分享設定 SMB 根目錄，請確認其以分享名稱開頭且拼寫一致。若使用其他協定，請確認帳戶實際看到的根目錄。開啟已知支援的 JPEG 資料夾。若帳戶在其他客戶端列出檔案，但 TorchPhoto 圖庫為空，請檢查所選資料夾、媒體篩選器和縮圖生成狀態。</p>
                 <h2 id="a-preview-opens-but-the-original-or-upload-fails">預覽開啟了但原始檔或上傳失敗</h2>
                 <ul>
-                <li>縮圖可見、原始檔不可用：在Wi-Fi上嘗試手動下載原始檔。檢查NAS是否可達，且原始檔仍位於已儲存的路徑並具有讀取權限。</li>
+                <li>縮圖可見，原始檔無法取得：請在 Wi-Fi 環境下手動下載原始檔。檢查 NAS 是否可存取，且原始檔仍位於有讀取權限的儲存路徑。</li>
                 <li>讀取正常、上傳失敗：嘗試使用同一帳戶在同一目標位置寫入一個小型測試檔案。檢查共享或子資料夾的許可權以及NAS上的空間。</li>
-                <li>只有大轉移失敗:確認一個小原始開端,然後測試穩定的Wi-Fi,可用的裝置空間和前方操作。</li>
+                <li>僅大規模轉移會失敗：請確認小規模原始檔可開啟，然後測試穩定 Wi-Fi、可用裝置空間及 foreground 操作。重啟批次前，請檢視上傳紀錄中的失敗情況。</li>
                 </ul>
-                <p>保持錯誤訊息並注意到失敗的準確階段. 如果您聯絡支援,則包含協議、iOS 和 NAS 版本以及是否透過了第二個客戶端。</p>
+                <p>保留錯誤訊息並記錄失敗的確切階段。若聯絡支援團隊，請包含協定、iOS 與 NAS 版本，以及是否有第二個客戶端通過。勿將密碼及私密媒體列入報告。</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">參考文件</h2>
                         <ul>
@@ -150,17 +151,17 @@
             <h2 id="related-heading">相關指南</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">在 iPhone 上透過 SMB 開啟 Synology NAS 的照片資料夾</a></h3>
                     <p>設定 iPhone 的 Synology SMB 照片共享. 在您的第一次上傳之前,請檢查股份名、 DSM 許可和 TorchPhoto 根路徑。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">在 iPhone 上透過 SMB 開啟 QNAP NAS 的共用照片資料夾</a></h3>
                     <p>將 TorchPhoto 連線到 QNAP QTS 照片共享,提供小閱讀/寫作測試和可瀏覽但無法上傳的帳戶的實用修復。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約 2 分鐘</p>
+                    <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone 上看不到 NAS 照片縮圖？先檢查這些地方</a></h3>
                     <p>修復 TorchPhoto 中的空白、缺失或模糊預覽圖。檢查原始資料、縮圖生成、離線快取以及已知目錄中的路徑變化。</p>
                 </article>

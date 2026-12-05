@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "TorchPhoto via WebDAV met HTTPS verbinden met een NAS",
       "description": "Vind het WebDAV-endpoint, verbinding ermee vanaf iPhone en onderscheid certificering, inlog-in en mappadfouten.",
       "url": "https://torchphoto.com/blog/nl/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/nl/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "nl",
-      "articleSection": "Verbindingen",
+      "articleSection": "Verbinding maken met uw NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Startpagina</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Verbind je NAS</a></li>
+                            <li><a href="../#connections">Verbinding maken met uw NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Verbinding maken met uw NAS <span aria-hidden="true">·</span> 2 min leestijd</p>
                     <h1>TorchPhoto via WebDAV met HTTPS verbinden met een NAS</h1>
                     <p class="article-lead">Gebruik de HTTPS WebDAV eindpunt dat uw NAS-administrator biedt. In TorchPhoto, kies WebDAV en HTTPS, controleer dan de host, port, account en startmap tegen die eindpunt. Een NAS dashboard URL en een WebDAV bestandservice URL kunnen hetzelfde zien.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Het adres van WebDAV van de server ontvangen</h2>
-                <p>Kopieer het eindpunt van de NAS-bestandserviceinstellingen.Als het eindpunt https://storage.example.com:8443/dav/photos/, is het host storage.example.com, is het port 8443 en begint de route met /dav/photos/.</p>
+                <p>Zoek het WebDAV-adres in de instellingen van de bestandsdienst op de NAS. In https://storage.example.com:8443/dav/photos/ is storage.example.com de hostnaam, 8443 de poort en /dav/photos/ het mappad. Gebruik voor uw verbinding het adres, pad en de toegangsrechten van uw eigen NAS.</p>
                 <p>Gebruik de hostnaam die het HTTPS-certificaat bedekt.Een privé IP-adres kan hetzelfde doos bereiken en nog steeds een certificate verification ontbreekt.Als u de NAS beheert, correct u het certificat of het eindpunt voordat u test uploads.</p>
                 <h2 id="test-the-path-with-one-original">Test de route met een originele</h2>
                 <ol><li>Selecteer WebDAV in TorchPhoto, selecteer HTTPS en voer de host, port en startpad in.</li><li>Meld je aan met het account dat toestemming heeft om de doeltreffende map te lezen.</li><li>Test de verbinding, open de verwachte map en laden een origineel dat u herkent.</li><li>Als dit een backupbestemming is, uploadt één klein bestand naar een geschreven testonderfolder en opent u de kopie van het NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Gerelateerde handleidingen</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP en FTPS voor NAS-foto’s vergeleken</a></h3>
                     <p>Vergelijk SMB, SFTP, HTTPS WebDAV, FTP en FTPS. Bekijk welke protocols TorchPhoto kan gebruiken om te browsen en NAS-foto's te back-up.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">Krijgt je iPhone geen verbinding met de NAS? Zo vind je de oorzaak</a></h3>
                     <p>Diagnoseer een iPhone-to-NAS timout, afgewezen login, leeg SMB-aandelen of mislukte uploaden met een stap voor stap checklist en een tweede client test.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuten lezen</p>
+                    <p class="card-meta">2 min leestijd</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Een back-up van iPhone-foto’s maken op een NAS</a></h3>
                     <p>Kopieer iPhone-foto's en video's naar een NAS, kies een veilige bestemming, controleer de opladen en herstelt een klein monster voordat je vertrouwt op je backup.</p>
                 </article>

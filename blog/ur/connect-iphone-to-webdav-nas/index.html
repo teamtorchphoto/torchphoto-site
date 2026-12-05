@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "HTTPS WebDAV کے ذریعے TorchPhoto کو NAS سے جوڑیں",
       "description": "WebDAV ایپلوئنڈ کو تلاش کریں، iPhone سے اس سے منسلک ہوں، اور سرٹیفیکٹ، سائن-ان اور فولڈر پات خرابیوں میں فرق کریں۔",
       "url": "https://torchphoto.com/blog/ur/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ur/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "ur",
-      "articleSection": "رابطے",
+      "articleSection": "NAS سے جڑیں",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">صفحۂ اول</a></li>
                             <li><a href="../">بلاگ</a></li>
-                            <li><a href="../#connections">اپنے NAS کو منسلک کریں</a></li>
+                            <li><a href="../#connections">NAS سے جڑیں</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS سے جڑیں <span aria-hidden="true">·</span> ۲ منٹ کا مطالعہ</p>
                     <h1>HTTPS WebDAV کے ذریعے TorchPhoto کو NAS سے جوڑیں</h1>
                     <p class="article-lead">آپ کے NAS انتظامیہ کی طرف سے فراہم کردہ HTTPS WebDAV انتہائی نقطہ کا استعمال کریں۔ TorchPhoto میں، WebDAV اور HTTPS کو منتخب کریں، پھر اس انتہائی نقطہ کے مقابلے میں میزبان، بندرگاہ، اکاؤنٹ اور شروع فائل چیک کریں۔ ایک NAS ڈیسک بورڈ URL اور ایک WebDAV فائل سروس URL اسی طرح نظر آ سکتے ہیں۔</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">سرور سے WebDAV ایڈریس حاصل کریں</h2>
-                <p>NAS کی فائل سروس کی ترتیبات سے مکمل سروس کا پتہ کاپی کریں۔ اگر پتہ https://storage.example.com:8443/dav/photos/ ہو تو میزبان storage.example.com، پورٹ 8443 اور پاتھ /dav/photos/ ہے۔ یہ صرف مثال ہے۔ اپنی سروس کا پاتھ اور اس کی رسائی کی اجازتیں استعمال کریں۔</p>
+                <p>WebDAV کا پتہ NAS کی فائل سروس کی ترتیبات سے لیں۔ مثال https://storage.example.com:8443/dav/photos/ میں ہوسٹ کا نام storage.example.com، پورٹ 8443 اور فولڈر کا پاتھ /dav/photos/ ہے۔ اصل کنکشن کے لیے اپنے NAS کا پتہ، پاتھ اور رسائی کی اجازتیں استعمال کریں۔</p>
                 <p>HTTPS سرٹیفیکٹ کے دائرہ میں آنے والے ہوسٹ نام کا استعمال کریں۔ پرائویٹ IP ایڈریس اسی باؤک تک رسائی حاصل کر سکتا ہے اور پھر بھی سرٹیفیکٹ توثیق میں ناکام ہو جاتا ہے۔ اگر آپ NAS کا انتظام کرتے ہیں، تو اپ لوڈز کی ٹیسٹنگ سے پہلے سرٹیفیکٹ یا ایپلوئنڈ درست کریں۔</p>
                 <h2 id="test-the-path-with-one-original">پات کو ایک اصلی فائل کے ساتھ ٹیسٹ کریں۔</h2>
                 <ol><li>TorchPhoto میں WebDAV منتخب کریں، HTTPS منتخب کریں اور میزبان، بندرگاہ اور شروع راستہ درج کریں۔</li><li>اکاؤنٹ کے ساتھ رجسٹر کریں جس میں ہدف فائل کو پڑھنے کی اجازت ہے.</li><li>کنکشن کی جانچ کریں، متوقع فولڈر کھولیں اور ایک ایسی اصلی فائل لوڈ کریں جسے آپ پہچانتے ہیں۔</li><li>اگر یہ ایک بیک اپ ڈیزائن ہے تو، ایک چھوٹا سا فائل کو لکھنے کے قابل ٹیسٹ کے ذیلی فولڈر میں اپ لوڈ کریں اور NAS سے کاپی کھولیں.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">متعلقہ رہنما</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS کی تصاویر کے لیے SMB، SFTP، WebDAV، FTP اور FTPS کا موازنہ</a></h3>
                     <p>SMB، SFTP، HTTPS WebDAV، FTP اور FTPS کی موازنہ کریں۔ دیکھیں کہ TorchPhoto کس پروٹوکول کا استعمال کرسکتا ہے اس کے لئے براؤز کریں اور NAS تصاویر کو محفوظ کریں۔</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone سے NAS نہیں جڑ رہا؟ مسئلے کی وجہ تلاش کریں</a></h3>
                     <p>ایک iPhone-to-NAS ٹائم آؤٹ، منفی لاگ ان، خالی SMB حصص یا ایک مرحلے سے مرحلے کی چیک لسٹ اور ایک دوسرا کلائنٹ ٹیسٹ کے ساتھ ناکام اپ لوڈ کریں.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 منٹ پڑھنا</p>
+                    <p class="card-meta">۲ منٹ کا مطالعہ</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhone کی تصاویر کا NAS پر بیک اپ کیسے لیں</a></h3>
                     <p>ایک NAS پر iPhone تصاویر اور ویڈیوز کاپی کریں، ایک محفوظ مقصد کا انتخاب کریں، اپ لوڈ کی تصدیق کریں، اور آپ کے بیک اپ پر بھروسہ کرنے سے پہلے ایک چھوٹا سا نمونہ واپس لیں.</p>
                 </article>

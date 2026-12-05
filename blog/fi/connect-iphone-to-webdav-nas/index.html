@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Yhdistä TorchPhoto NAS-laitteeseen HTTPS-WebDAV-yhteydellä",
       "description": "Löydä WebDAV-loppu, liity siihen iPhonesta ja erottaa sertifikaatin, kirjautumisen ja kaapelin virheet.",
       "url": "https://torchphoto.com/blog/fi/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/fi/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "fi",
-      "articleSection": "yhteyksiä",
+      "articleSection": "Yhdistä NASiin",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Etusivu</a></li>
                             <li><a href="../">Blogi</a></li>
-                            <li><a href="../#connections">Liitä meidän</a></li>
+                            <li><a href="../#connections">Yhdistä NASiin</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Yhdistä NASiin <span aria-hidden="true">·</span> 2 min lukuaika</p>
                     <h1>Yhdistä TorchPhoto NAS-laitteeseen HTTPS-WebDAV-yhteydellä</h1>
                     <p class="article-lead">Käytä HTTPS WebDAV-tunnusta NAS-hallinnoijan tarjoama. TorchPhoto: ssä valitse WebDAV ja HTTPS, tarkista sitten host, port, tili ja aloituslaatikko vastaan kyseinen loppupiste. NAS-tiedosto URL ja WebDAV-tiedostopalvelun URL voivat näyttää samalta.</p>
                 </div>
@@ -120,12 +121,12 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Valitse WebDAV-osoite palvelimesta</h2>
-                <p>Kopioi loppupiste NAS-tiedostojen palvelun asetuksista. Jos loppupiste on https://storage.example.com:8443/dav/photos/, sen host on storage.example.com, sen portti on 8443 ja reitti alkaa /dav/photos/. Esimerkkinä arvoja ovat paikanhaltijat. Käytä reitistä ja pääsy lupauksia omasta palvelusta.</p>
+                <p>Kopioi WebDAV-osoite NASin tiedostopalvelun asetuksista. Esimerkkiosoitteessa https://storage.example.com:8443/dav/photos/ palvelimen nimi on storage.example.com, portti 8443 ja kansion polku /dav/photos/. Käytä yhteyden muodostamiseen oman NASisi osoitetta, polkua ja käyttöoikeuksia.</p>
                 <p>Käytä host-nimitystä, joka HTTPS-sertifikaatti kattaa. Yksityinen IP-osoite voi saavuttaa saman laatikon ja silti epäonnistuu sertifikaatin todentaminen. Jos hallitset NAS:ää, korjaa sertifikaatti tai loppupiste ennen testin lataamista.</p>
                 <h2 id="test-the-path-with-one-original">Testatkaa reitti yhdellä alkuperäisellä kuvalla.</h2>
                 <ol><li>Valitse WebDAV TorchPhoto, valitse HTTPS ja kirjoita host, portti ja lähtömatka.</li><li>Tunnistautukaa sisään kohdekaappaan lukemisesta oikeutetulla tilillä.</li><li>Testaa yhteys, avaa odotetun tiedoston ja ladata alkuperäinen tunnistat.</li><li>Jos tämä on varmuuskopiointi, lataa yksi pieni tiedosto kirjoitettavalle testialukkeen ja avaa kopio NAS:stä.</li></ol>
                 <h2 id="use-the-error-to-narrow-the-search">Käytä virhettä hakun tiivistämiseksi</h2>
-                <p>A timeout point first to the network, host or port. Sertifikaatti virhe point to the hostname or certificate. Jos palvelu hyväksyy tilisi mutta palautettu kansi on tyhjä, tarkista loppupisteen reitti ja pääsy sen alaluettelot. Jos saavut web-sign-in -sivulle, pyydä ylläpitäjää tiedosto-palvelun loppupisteestä.</p>
+                <p>Jos yhteys aikakatkaistaan, tarkista ensin verkko, palvelimen nimi ja portti. Varmennevirheen kohdalla tarkista palvelimen nimi ja varmenne. Jos kirjautuminen onnistuu mutta kansio jää tyhjäksi, tarkista WebDAV-polku ja alikansioiden käyttöoikeudet. Jos näet selaimen kirjautumissivun, pyydä ylläpitäjältä varsinaisen tiedostopalvelun WebDAV-osoite.</p>
                 <p>Pidä reitti yksityinen, jos NAS on tarkoitettu kotitaloudelle. HTTPS suojaa liikennettä ja ei vaikuta siihen, mihin tiedostoihin tili voidaan lukea tai muuttaa. Anna selailutilille vain tarvittava pääsy.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">Dokumentaatio</h2>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Aiheeseen liittyvät oppaat</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minuutin lukeminen</p>
+                    <p class="card-meta">2 min lukuaika</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">SMB, SFTP, WebDAV, FTP vai FTPS NAS-kuville? Vertailu</a></h3>
                     <p>Vertaa SMB, SFTP, HTTPS WebDAV, FTP ja FTPS. Katso, mitkä protokollat TorchPhoto voi käyttää selaamaan ja tallentaa NAS-kuvia.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuutin lukeminen</p>
+                    <p class="card-meta">2 min lukuaika</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">Eikö iPhone yhdistä NAS-laitteeseen? Selvitä, missä yhteys katkeaa</a></h3>
                     <p>Diagnoosi iPhone-to-NAS-tunniste, kieltäytynyt kirjautuminen, tyhjä SMB-osake tai epäonnistunut lataus askel askeleelta tarkastusluettelon ja toisen asiakkaan testauksen avulla.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minuutin lukeminen</p>
+                    <p class="card-meta">2 min lukuaika</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Näin varmuuskopioit iPhonen kuvat NAS-laitteeseen</a></h3>
                     <p>Kopioi iPhone-kuvat ja videot NAS:lle, valitse turvallinen kohteen, tarkista lataus ja palauta pieni näytö ennen kuin luotat varmuuskopiointiin.</p>
                 </article>

@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhone se nepřipojí k NAS? Jak najít příčinu",
       "description": "Diagnostika iPhone-to-NAS časovku, odmítnutého přihlášení, prázdného podílu SMB nebo neúspěšného nahrávání s kontrolním seznamem krok za krokem a testem druhého klienta.",
       "url": "https://torchphoto.com/blog/cs/fix-iphone-nas-connection-problems/",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Úvod</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#troubleshooting">Oprava problému</a></li>
+                            <li><a href="../#troubleshooting">Řešení problémů</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Řešení problémů <span aria-hidden="true">·</span> 2 min čtení</p>
                     <h1>iPhone se nepřipojí k NAS? Jak najít příčinu</h1>
                     <p class="article-lead">Identifikujte první krok, který selže: dosáhnout NAS, podepsat se, seznamovat složku, otevřít originál nebo psát soubor. Každý selhání ukazuje na jiný nastavení. Změnit jednu věc najednou a použít známou složku testovat výsledek.</p>
                 </div>
@@ -122,7 +123,7 @@
                 <div class="prose">
                 <h2 id="a-timeout-usually-starts-with-reachability">Časový výstup začíná obvykle s přístupností</h2>
                 <p>Potvrďte, že NAS je probouzený, jeho adresa zůstala stejná a vybraná služba běží. Vyzkoušejte si běžný domácí Wi-Fi. Host Wi-Fi často izoluje zařízení od sebe. Pokud TorchPhoto odmítl přístup k místní síti, otevřete nastavení → Ochrana soukromí a bezpečnosti → místní síť a dovolte jej. Při testování podílu SMB vyzkoušejte soukromou IP NAS, pokud se její hostitelské jméno nerozhoduje.</p>
-                <p>Pokud se ztrácí od domova, zkuste VPN trati a adresu samostatně. Úspěšné připojení k VPN routeru ukazuje, že tunel je na vrcholu.</p>
+                <p>Pokud selže pouze mimo domov, otestujte VPN trasu a adresu samostatně. Úspěšné připojení k VPN trase vašeho routeru znamená, že tunel je aktivní. Tunel stále potřebuje přenášet provoz na NAS.</p>
                 <h2 id="a-rejected-login-points-to-the-account-or-service">Odmítnuté přihlášení poukazuje na účet nebo službu</h2>
                 <p>Vhodné pro vybraný protokol a port na nastavení NAS. Pro SMB zkontrolujte stejné uživatelské jméno a heslo NAS v aplikaci soubory iPhone s připojením k serveru → Registrovaným Uživatelem. Pro jiné protokoly zkontrolujte s klientem pro přesnou stejnou službu. Úspěšný přihlášení na stránku správce webu NAS pouze provozuje webovou správu.</p>
                 <p>Pokud druhý klient také selže, soustředěte se na server a účet. Pokud to uskuteční, porovnejte protokol, adresu, port a uživatelské jméno v TorchPhoto. Změňte jedno pole najednou, abyste viděli, co dělá rozdíl.</p>
@@ -150,17 +151,17 @@
             <h2 id="related-heading">Související příručky</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">Připojení iPhonu ke složce fotek na NAS Synology přes SMB</a></h3>
                     <p>Nastavte Synology SMB fotografický sdílení pro iPhone. Ověřte název sdílení, oprávnění v DSM a kořenovou cestu TorchPhoto před prvním nahráváním.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../connect-iphone-to-qnap-nas/">Připojení iPhonu ke sdílené složce fotek na NAS QNAP přes SMB</a></h3>
                     <p>Připojte TorchPhoto k QNAP QTS sdílení fotografií, s malým čtením/písemným testem a praktickým opravou účtů, které mohou prohlížet, ale nemohou nahrát.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 minut čtení</p>
+                    <p class="card-meta">2 min čtení</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">Nezobrazují se na iPhonu náhledy fotek z NAS? Co zkontrolovat</a></h3>
                     <p>Opravte prázdné, chybějící nebo rozmazané náhledy v TorchPhoto. Zkontrolujte původní generování náhledů, offline cache a změny cesty v známé složce.</p>
                 </article>

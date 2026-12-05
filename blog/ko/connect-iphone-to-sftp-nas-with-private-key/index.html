@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>iPhone에서 개인 키로 SFTP 사진 보관함에 연결하기 | TorchPhoto</title>
-    <meta name="description" content="TorchPhoto에서 SFTP 키 인증을 설정하고 거부된 키와 잘못된 파일 경로 사이의 차이를 진단합니다.">
+    <meta name="description" content="TorchPhoto에서 개인 키로 SFTP 서버에 접속하는 방법입니다. 키가 거절된 경우와 NAS 폴더 경로가 잘못된 경우를 구분해 보세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="iPhone에서 개인 키로 SFTP 사진 보관함에 연결하기 | TorchPhoto">
-    <meta property="og:description" content="TorchPhoto에서 SFTP 키 인증을 설정하고 거부된 키와 잘못된 파일 경로 사이의 차이를 진단합니다.">
+    <meta property="og:description" content="TorchPhoto에서 개인 키로 SFTP 서버에 접속하는 방법입니다. 키가 거절된 경우와 NAS 폴더 경로가 잘못된 경우를 구분해 보세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,15 +23,16 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhone에서 개인 키로 SFTP 사진 보관함에 연결하기",
-      "description": "TorchPhoto에서 SFTP 키 인증을 설정하고 거부된 키와 잘못된 파일 경로 사이의 차이를 진단합니다.",
+      "description": "TorchPhoto에서 개인 키로 SFTP 서버에 접속하는 방법입니다. 키가 거절된 경우와 NAS 폴더 경로가 잘못된 경우를 구분해 보세요.",
       "url": "https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/"
       },
       "inLanguage": "ko",
-      "articleSection": "연결",
+      "articleSection": "NAS 연결",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">홈</a></li>
                             <li><a href="../">블로그</a></li>
-                            <li><a href="../#connections">NAS 연결하기</a></li>
+                            <li><a href="../#connections">NAS 연결</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">NAS 연결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>iPhone에서 개인 키로 SFTP 사진 보관함에 연결하기</h1>
                     <p class="article-lead">TorchPhoto에서 SFTP를 선택하고 인증 방법으로 Private Key를 선택하세요. 서버 계정에 이미 승인된 키를 사용하시고, 만약 있으시면 그 키의 암호문을 입력하세요. 썸네일을 생성하기 전에 계정이 사진 아카이브에서 파일을 열 수 있는지 확인하세요.</p>
                 </div>
@@ -141,19 +142,19 @@
             <h2 id="related-heading">관련 가이드</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">NAS 사진 연결 방식 비교: SMB, SFTP, WebDAV, FTP, FTPS</a></h3>
-                    <p>NAS 사진을 보거나 백업할 때 쓰는 SMB, SFTP, HTTPS WebDAV, FTP, FTPS의 차이와 TorchPhoto에서 연결할 수 있는 방식을 살펴봅니다.</p>
+                    <p>SMB·SFTP·WebDAV·FTP·FTPS의 차이와, 집 안이나 외부에서 사진을 볼 때 TorchPhoto로 연결할 수 있는 방식을 정리했습니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone에서 NAS에 연결되지 않을 때 확인할 것</a></h3>
-                    <p>iPhone-to-NAS 타임 밖으로 진단, 거부된 로그인, 빈 SMB 공유 또는 단계별 체크리스트 및 두 번째 클라이언트 테스트로 실패한 업로드.</p>
+                    <p>아이폰에서 NAS 접속 시간이 초과되거나 로그인·폴더 열기·파일 업로드가 안 될 때, 단계별로 원인을 찾는 방법입니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../access-nas-photos-away-from-home-iphone/">외출 중 iPhone에서 NAS 사진을 보는 방법</a></h3>
-                    <p>iPhone에서 믿을 수 있는 VPN을 사용해 개인 NAS 공유에 접근하고, 셀룰러 네트워크에서 테스트한 뒤 NAS가 이용할 수 없는 상황을 대비해 오프라인 썸네일을 준비하세요.</p>
+                    <p>집 밖에서 아이폰으로 NAS 사진에 접근하는 방법입니다. VPN 연결은 모바일 데이터로 시험하고, 서버가 꺼졌을 때도 볼 사진은 썸네일을 미리 만들어 두세요.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "เชื่อมต่อ TorchPhoto กับ NAS ผ่าน WebDAV แบบ HTTPS",
       "description": "ค้นหาจุดปลาย WebDAV, เชื่อมต่อกับมันจาก iPhone และแยกข้อผิดพลาดในการรับรองการลงทะเบียนและโฟลเดอร์",
       "url": "https://torchphoto.com/blog/th/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/th/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "th",
-      "articleSection": "การเชื่อมต่อ",
+      "articleSection": "เชื่อมต่อ NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">หน้าหลัก</a></li>
                             <li><a href="../">บล็อก</a></li>
-                            <li><a href="../#connections">เชื่อมต่อ NAS ของคุณ</a></li>
+                            <li><a href="../#connections">เชื่อมต่อ NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">เชื่อมต่อ NAS <span aria-hidden="true">·</span> อ่านประมาณ 2 นาที</p>
                     <h1>เชื่อมต่อ TorchPhoto กับ NAS ผ่าน WebDAV แบบ HTTPS</h1>
                     <p class="article-lead">ใช้จุดปลาย HTTPS WebDAV ที่ให้โดยผู้ดูแลระบบ NAS ของคุณ ใน TorchPhoto เลือก WebDAV และ HTTPS จากนั้นตรวจสอบโฮสต์พอร์ตบัญชีและโฟลเดอร์เริ่มต้นกับจุดปลายนี้ URL แผงแท็บ NAS และ URL บริการไฟล์ WebDAV สามารถดูเหมือนกัน</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">รับที่อยู่ WebDAV จากเซิร์ฟเวอร์</h2>
-                <p>คัดลอกจุดปลายจากการตั้งค่าบริการไฟล์ NAS หากจุดปลายคือ https://storage.example.com:8443/dav/photos/, ที่โฮสต์คือ storage.example.com, port ของมันคือ 8443 และเส้นทางเริ่มต้นด้วย /dav/photos/. หมายเลขตัวอย่างเป็นผู้ถือสถานที่ ใช้เส้นทางและอนุญาตเข้าถึงจากบริการของคุณเอง</p>
+                <p>ดูที่อยู่ WebDAV จากการตั้งค่าบริการไฟล์ของ NAS เช่น ใน https://storage.example.com:8443/dav/photos/ ชื่อโฮสต์คือ storage.example.com พอร์ตคือ 8443 และพาธของโฟลเดอร์คือ /dav/photos/ ตอนเชื่อมต่อจริงให้ใช้ที่อยู่ พาธ และสิทธิ์เข้าถึงของ NAS คุณ</p>
                 <p>ใช้ชื่อโฮสต์ที่รับรอง HTTPS หมายถึง ที่อยู่ IP ส่วนบุคคลสามารถเข้าถึงกล่องเดียวกันและยังคงไม่สามารถตรวจสอบรับรอง หากคุณจัดการ NAS ปรับรองหรือจุดสิ้นสุดก่อนการทดสอบอัปโหลด</p>
                 <h2 id="test-the-path-with-one-original">ทดสอบเส้นทางด้วยหนึ่งเดิม</h2>
                 <ol><li>เลือก WebDAV ใน TorchPhoto, เลือก HTTPS และเข้าสู่โฮสต์พอร์ตและเส้นทางเริ่มต้น</li><li>ลงชื่อเข้าสู่ระบบด้วยบัญชีที่มีอนุญาตให้อ่านโฟลเดอร์เป้าหมาย</li><li>ตรวจสอบการเชื่อมต่อเปิดโฟลเดอร์ที่คาดหวังและโหลดหนึ่งเดิมที่คุณรับรู้</li><li>หากนี่เป็นจุดหมายปลายทางการสํารองข้อมูลอัปโหลดไฟล์เล็ก ๆ ไปยังโฟลเดอร์ทดสอบที่สามารถเขียนได้และเปิดสําเนาจาก NAS</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">คู่มือที่เกี่ยวข้อง</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">เปรียบเทียบ SMB, SFTP, WebDAV, FTP และ FTPS สำหรับรูปภาพบน NAS</a></h3>
                     <p>การเปรียบเทียบ SMB, SFTP, HTTPS WebDAV, FTP และ FTPS ดูโปรโตคอล TorchPhoto สามารถใช้ในการสํารวจและบันทึกภาพ NAS</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone เชื่อมต่อกับ NAS ไม่ได้ใช่ไหม? ตรวจสอบสาเหตุ</a></h3>
                     <p>การวินิจฉัยการชั่วคราว iPhone-to-NAS, การเข้าสู่ระบบที่ปฏิเสธการแบ่งปัน SMB ว่างเปล่าหรือการอัพโหลดที่ไม่ประสบความสําเร็จด้วยรายการตรวจสอบขั้นตอนและทดสอบลูกค้าครั้งที่สอง</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">อ่านใน 2 นาที</p>
+                    <p class="card-meta">อ่านประมาณ 2 นาที</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">วิธีสำรองรูปภาพจาก iPhone ไปยัง NAS</a></h3>
                     <p>คัดลอกภาพและวิดีโอ iPhone ไปยัง NAS, เลือกจุดหมายปลายทางที่ปลอดภัยตรวจสอบการอัพโหลดและคืนตัวอย่างเล็ก ๆ ก่อนที่จะเชื่อมต่อกับ backup ของคุณ</p>
                 </article>

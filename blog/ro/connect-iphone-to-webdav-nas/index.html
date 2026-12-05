@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Conectează TorchPhoto la un NAS prin WebDAV cu HTTPS",
       "description": "Găsiți punctul de final WebDAV, conectați-vă la acesta de pe iPhone și distingeți erorile de certificat, înregistrare și folder.",
       "url": "https://torchphoto.com/blog/ro/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ro/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "ro",
-      "articleSection": "conexiuni",
+      "articleSection": "Conectarea la NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Pagina principală</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Conectați NAS-ul</a></li>
+                            <li><a href="../#connections">Conectarea la NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Conectarea la NAS <span aria-hidden="true">·</span> 2 min de lectură</p>
                     <h1>Conectează TorchPhoto la un NAS prin WebDAV cu HTTPS</h1>
                     <p class="article-lead">Foloseste punctul de finisare HTTPS WebDAV pe care administratorul tau NAS-ul il furnizeaza. in TorchPhoto, alege WebDAV si HTTPS, apoi verifica hostul, portul, contul si folderul de pornire in fata acestui punct de finisare. URL-ul unui panou NAS si un URL-ul serviciului de fișiere WebDAV pot arata la fel.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Obțineți adresa WebDAV de pe server</h2>
-                <p>Copiați punctul final din setările de serviciu NAS. Dacă punctul final este https://storage.example.com:8443/dav/photos/, gazda sa este storage.example.com, portul său este 8443 și calea începe cu /dav/photos/. Valorile de exemplu sunt deținătorii de locație.</p>
+                <p>Căutați adresa WebDAV în configurările serviciului de fișiere de pe NAS. În exemplul https://storage.example.com:8443/dav/photos/, gazda este storage.example.com, portul este 8443, iar calea dosarului este /dav/photos/. Folosiți adresa, calea și permisiunile propriului server.</p>
                 <p>Utilizați numele de găzduire pe care certificatul HTTPS îl acoperă. o adresă IP privată poate ajunge la aceeași casetă și încă nu verifică certificatul. Dacă gestionați NAS, corectați certificatul sau punctul final înainte de testarea încărcăturilor.</p>
                 <h2 id="test-the-path-with-one-original">Testarea traseului cu un original</h2>
                 <ol><li>Alege WebDAV în TorchPhoto, selectați HTTPS și introduceți host, port și cale de pornire.</li><li>Înregistrați-vă cu contul care are permisiunea de a citi folderul țintă.</li><li>Testarea conexiunii, deschiderea folderului așteptat și încărcarea unuia originală pe care o recunoașteți.</li><li>Dacă acesta este un destin de backup, încărcați un fișier mic într-un subfolder de test scris și deschideți copia din NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Ghiduri conexe</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 min de citire</p>
+                    <p class="card-meta">2 min de lectură</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">Comparație între SMB, SFTP, WebDAV, FTP și FTPS pentru fotografiile de pe NAS</a></h3>
                     <p>Comparați SMB, SFTP, HTTPS WebDAV, FTP și FTPS. Vezi care protocoale TorchPhoto poate utiliza pentru a naviga și a backup-ul fotografiilor NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 min de citire</p>
+                    <p class="card-meta">2 min de lectură</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone-ul nu se conectează la NAS? Află unde este problema</a></h3>
                     <p>Diagnosticarea unui iPhone-to-NAS timout, a refuzului de conectare, a partajului SMB gol sau a încărcării nefolosite cu o listă de verificare pas cu pas și un test al doilea client.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 min de citire</p>
+                    <p class="card-meta">2 min de lectură</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Cum faci copii de rezervă ale fotografiilor de pe iPhone pe NAS</a></h3>
                     <p>Copiați fotografiile și videoclipurile iPhone într-un NAS, alegeți un destinație sigură, verificați încărcarea și restaurați o mică amprentă înainte de a vă baza pe backup.</p>
                 </article>

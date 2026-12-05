@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>NAS의 대용량 동영상에 썸네일 대신 아이콘이 뜨는 이유 | TorchPhoto</title>
-    <meta name="description" content="TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.">
+    <meta name="description" content="큰 동영상에 썸네일 대신 아이콘이 뜰 때 확인할 크기 제한과, 원본 재생 문제를 구분하는 방법을 알아보세요.">
     <link rel="canonical" href="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="NAS의 대용량 동영상에 썸네일 대신 아이콘이 뜨는 이유 | TorchPhoto">
-    <meta property="og:description" content="TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.">
+    <meta property="og:description" content="큰 동영상에 썸네일 대신 아이콘이 뜰 때 확인할 크기 제한과, 원본 재생 문제를 구분하는 방법을 알아보세요.">
     <meta property="og:url" content="https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -23,8 +23,9 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "NAS의 대용량 동영상에 썸네일 대신 아이콘이 뜨는 이유",
-      "description": "TorchPhoto의 비디오 썸네일 크기 제한을 확인하고 열리지 않는 비디오에서 스키프 프리뷰를 구별합니다.",
+      "description": "큰 동영상에 썸네일 대신 아이콘이 뜰 때 확인할 크기 제한과, 원본 재생 문제를 구분하는 방법을 알아보세요.",
       "url": "https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">홈</a></li>
                             <li><a href="../">블로그</a></li>
-                            <li><a href="../#troubleshooting">문제 해결하기</a></li>
+                            <li><a href="../#troubleshooting">문제 해결</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">문제 해결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>NAS의 대용량 동영상에 썸네일 대신 아이콘이 뜨는 이유</h1>
                     <p class="article-lead">일반 동영상 아이콘은 대용량 파일에 대해 TorchPhoto가 자동 썸네일 생성을 건너뛰었을 수 있음을 의미합니다. 재생 상태를 확인하려면 원본 파일을 열어보고, 그다음 비디오 썸네일 제한 사항을 별도로 검토해 주세요. 갤러리 타일에 프레임이 캐시되지 않았더라도 동영상은 정상 재생될 수 있습니다.</p>
                 </div>
@@ -140,19 +141,19 @@
             <h2 id="related-heading">관련 가이드</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../fix-missing-nas-photo-thumbnails-iphone/">iPhone에서 NAS 사진 썸네일이 보이지 않을 때</a></h3>
-                    <p>TorchPhoto의 빈, 누락된 또는 흐릿한 미리보기를 수정하세요. 원본, 썸네일 생성 과정, 오프라인 캐시 및 알려진 폴더 내 경로 변경 사항을 확인하세요.</p>
+                    <p>NAS 사진 썸네일이 보이지 않거나 흐릿하다면, 원본 파일을 먼저 열어 보고 폴더 경로와 캐시를 확인하세요.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
-                    <h3><a href="../browse-nas-photos-offline-iphone/">iPhone에서 NAS 사진을 오프라인으로 보는 방법</a></h3>
-                    <p>NAS가 켜져 있을 때 TorchPhoto에서 썸네일을 만들어 두세요. 서버를 꺼도 저장된 미리보기를 볼 수 있고, 원본이 필요하면 연결이 될 때 별도로 다운로드할 수 있습니다.</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
+                    <h3><a href="../browse-nas-photos-offline-iphone/">NAS 전원을 꺼도 아이폰에서 NAS 사진을 보는 방법</a></h3>
+                    <p>TorchPhoto에서 썸네일을 만들어 두면 NAS 전원이 꺼져도 아이폰에서 사진을 둘러볼 수 있습니다. 오프라인에서 원본이 필요할 때 준비하는 방법도 설명합니다.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">약 2분</p>
+                    <p class="card-meta">읽는 데 약 2분</p>
                     <h3><a href="../prevent-mobile-data-downloads-nas-iphone/">iPhone에서 NAS 사진을 볼 때 모바일 데이터 사용 줄이기</a></h3>
-                    <p>TorchPhoto의 자동 로드 원본 및 모바일 데이터 설정을 사용하여 모바일에서 자동 원본 다운로드를 피하십시오.</p>
+                    <p>TorchPhoto에서 Wi-Fi로만 원본을 자동으로 불러오거나, 필요한 원본만 직접 내려받도록 설정하는 방법입니다.</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">모든 가이드 보기</a>

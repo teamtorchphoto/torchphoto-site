@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "Hubungkan TorchPhoto ke NAS melalui WebDAV dengan HTTPS",
       "description": "Temukan titik akhir WebDAV, sambungkan ke itu dari iPhone, dan membedakan kesilapan sertifikat, login dan folder.",
       "url": "https://torchphoto.com/blog/id/connect-iphone-to-webdav-nas/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/id/connect-iphone-to-webdav-nas/"
       },
       "inLanguage": "id",
-      "articleSection": "Koneksi",
+      "articleSection": "Menghubungkan NAS",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">Beranda</a></li>
                             <li><a href="../">Blog</a></li>
-                            <li><a href="../#connections">Terhubung ke NAS Anda</a></li>
+                            <li><a href="../#connections">Menghubungkan NAS</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Connections <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">Menghubungkan NAS <span aria-hidden="true">·</span> 2 menit membaca</p>
                     <h1>Hubungkan TorchPhoto ke NAS melalui WebDAV dengan HTTPS</h1>
                     <p class="article-lead">Dalam TorchPhoto, pilih WebDAV dan HTTPS, kemudian periksa host, port, akun dan folder mulai terhadap titik akhir itu. URL dashboard NAS dan URL layanan file WebDAV dapat terlihat sama.</p>
                 </div>
@@ -120,7 +121,7 @@
                 </aside>
                 <div class="prose">
                 <h2 id="get-the-webdav-address-from-the-server">Dapatkan alamat WebDAV dari server</h2>
-                <p>Salin endpoint dari pengaturan layanan file NAS. Jika endpointnya adalah https://storage.example.com:8443/dav/photos/, maka host-nya adalah storage.example.com, portnya adalah 8443 dan path-nya dimulai dengan /dav/photos/. Nilai contoh merupakan placeholder. Gunakan path dan izin akses dari layanan Anda sendiri.</p>
+                <p>Cari alamat WebDAV di pengaturan layanan file NAS. Pada contoh https://storage.example.com:8443/dav/photos/, nama host-nya storage.example.com, port-nya 8443, dan jalur foldernya /dav/photos/. Gunakan alamat, jalur, dan izin akses dari server Anda sendiri.</p>
                 <p>Gunakan nama host yang ditutupi oleh sertifikat HTTPS. alamat IP pribadi dapat mencapai kotak yang sama dan masih gagal verifikasi sertifikat. Jika Anda mengelola NAS, perbaiki sertifikat atau titik akhir sebelum menguji upload.</p>
                 <h2 id="test-the-path-with-one-original">Menguji jalur dengan satu original</h2>
                 <ol><li>Pilih WebDAV di TorchPhoto, pilih HTTPS dan masukkan host, port dan jalan mulai.</li><li>Tandakan dengan akun yang memiliki izin untuk membaca folder target.</li><li>Uji koneksi, buka folder yang diharapkan dan muat satu asli yang Anda kenal.</li><li>Jika ini adalah tujuan sandaran, muat naik satu file kecil ke subfolder tes yang dapat ditulis dan buka salinan dari NAS.</li></ol>
@@ -141,17 +142,17 @@
             <h2 id="related-heading">Panduan terkait</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">2 menit baca</p>
+                    <p class="card-meta">2 menit membaca</p>
                     <h3><a href="../smb-sftp-webdav-ftp-ftps-nas-photos/">Perbandingan SMB, SFTP, WebDAV, FTP, dan FTPS untuk foto di NAS</a></h3>
                     <p>Bandingkan SMB, SFTP, HTTPS WebDAV, FTP dan FTPS. lihat protokol apa yang dapat digunakan TorchPhoto untuk melayari dan menyimpan gambar NAS.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 menit baca</p>
+                    <p class="card-meta">2 menit membaca</p>
                     <h3><a href="../fix-iphone-nas-connection-problems/">iPhone tidak bisa terhubung ke NAS? Cari penyebabnya</a></h3>
                     <p>Diagnosis timout iPhone-to-NAS, login yang ditolak, partisipasi SMB kosong atau upload gagal dengan checklist langkah demi langkah dan tes klien kedua.</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">2 menit baca</p>
+                    <p class="card-meta">2 menit membaca</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">Cara mencadangkan foto iPhone ke NAS</a></h3>
                     <p>Kopi foto dan video iPhone ke NAS, pilih tujuan yang aman, verifikasi upload, dan kembalikan sampel kecil sebelum bergantung pada sandaran Anda.</p>
                 </article>

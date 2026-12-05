@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "iPhoneの一部の写真がNASにアップロードされないとき",
       "description": "写真のアクセス、選択した日付範囲、メディアオプション、TorchPhoto アップロードログ をチェックして、部分的なバックアップをリリースします。",
       "url": "https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/",
@@ -31,7 +32,7 @@
         "@id": "https://torchphoto.com/blog/ja/fix-missing-iphone-photos-in-nas-backup/"
       },
       "inLanguage": "ja",
-      "articleSection": "トラブルシューティング",
+      "articleSection": "困ったとき",
       "author": {
         "@type": "Organization",
         "name": "TorchPhoto",
@@ -99,10 +100,10 @@
                         <ol>
                             <li><a href="../../../">ホーム</a></li>
                             <li><a href="../">ブログ</a></li>
-                            <li><a href="../#troubleshooting">問題を解決する</a></li>
+                            <li><a href="../#troubleshooting">困ったとき</a></li>
                         </ol>
                     </nav>
-                    <p class="article-meta">Troubleshooting <span aria-hidden="true">·</span> 2 min read</p>
+                    <p class="article-meta">困ったとき <span aria-hidden="true">·</span> 約2分で読めます</p>
                     <h1>iPhoneの一部の写真がNASにアップロードされないとき</h1>
                     <p class="article-lead">バッチを送る前に、TorchPhotoがどの写真を見ることができるかをチェックします. iOS はアプリに選択した写真のセットへのアクセスを提供することができます. 日付範囲、アップロードオプションまたはスカップされた複製も、予想されるファイルが目的地に表示されない理由を説明することができます。</p>
                 </div>
@@ -112,19 +113,19 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">この記事の内容</h2>
                         <ul>
-                        <li><a href="#pick-one-missing-item-and-one-that-arrived">欠けている物件と到着した物件を1つ選びました。</a></li>
+                        <li><a href="#pick-one-missing-item-and-one-that-arrived">欠けている項目の1つと正常に届いた項目の1つを選択してください</a></li>
                         <li><a href="#check-access-dates-and-saved-upload-options">アクセス、日付、保存されたアップロードオプションをチェック</a></li>
                         <li><a href="#review-the-log-and-retry-only-the-affected-items">ログを確認し、影響を受けた項目のみ再試行してください</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="pick-one-missing-item-and-one-that-arrived">欠けている物件と到着した物件を1つ選びました。</h2>
+                <h2 id="pick-one-missing-item-and-one-that-arrived">欠けている項目の1つと正常に届いた項目の1つを選択してください</h2>
                 <p>写真の両方を見つけ、その日付やメディアタイプを記録します. TorchPhoto が欠けている写真を見ることができ、あなたが検査している目的地がアップロードに合致するかどうかを確認してください. デバイスフォルダーが1つしか影響を受けていない場合は、すべてのアーカイブをリリースする代わりにそこからスタートします。</p>
                 <h2 id="check-access-dates-and-saved-upload-options">アクセス、日付、保存されたアップロードオプションをチェック</h2>
-                <ul><li>写真アクセス:日付ベースのアクションは許可されたライブラリを読みます. 限定アクセスが与えられた場合は、行方不明のアイテムがTorchPhotoと共有したセットにありますか? を確認してください。</li><li>日付範囲: あなたが選択した日付を確認します. 今日の設定の短縮は、自動的に失われた日を回復しません. 特定の前の日付のために日付によってアップロードすることを使用します。</li><li>メディアオプション:保存されたアップロード設定をチェックします. Live Photo の欠けているファイルが MOV の同伴者である場合は、 Live Photo Video をアップロードすることを確認します。</li></ul>
+                <ul><li>写真アクセス:日付ベースのアクションは許可されたライブラリを読みます. 限定アクセスが与えられた場合は、行方不明のアイテムがTorchPhotoと共有したセットにありますか? を確認してください。</li><li>日付範囲：選択した撮影日を確認してください。今日に設定されたショートカットでは、見逃した日数は自動復旧されません。特定の前日を指定するには「日付でアップロード」を使用してください。</li><li>メディアオプション:保存されたアップロード設定をチェックします. Live Photo の欠けているファイルが MOV の同伴者である場合は、 Live Photo Video をアップロードすることを確認します。</li></ul>
                 <h2 id="review-the-log-and-retry-only-the-affected-items">ログを確認し、影響を受けた項目のみ再試行してください</h2>
-                <p>アップロードログでスキップまたは失敗の記録がないか確認してください。スキップされた重複ファイルは既に宛先に存在している可能性があります。それを開いて、再試行するかどう決める前にファイル内容を比較してください。Wi-Fiのみモードが有効だった間に手動アップロードが停止した場合は、再接続して、アップロードページで進行中の実行処理があるか確認してください</p>
+                <p>アップロードログでスキップや失敗をチェックしてください。スキップされた重複ファイルは宛先に既に存在する可能性があります。それを開いてファイルを比較し、再試行するかどうかを決定してください。Wi-Fiのみモードが有効だった間に手動アップロードが停止した場合は、再接続して、アップロードページで保留中の実行があるか確認してください。</p>
                 <p>欠けている画像を再びアップロードして、関連する変更を行った後、NASからオリジナルを開きます。成功したサンプルは、残りのデータに適切な日程範囲または手動選択を選択することを容易にします。</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">参考資料</h2>
@@ -140,19 +141,19 @@
             <h2 id="related-heading">関連ガイド</h2>
             <div class="card-grid">
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../back-up-iphone-photos-to-nas/">iPhoneの写真をNASにバックアップする方法</a></h3>
                     <p>iPhoneの写真やビデオをNASにコピーし、安全な目的地を選択し、アップロードを確認し、バックアップに頼る前に小さなサンプルを復元します。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../automate-iphone-nas-backups-with-shortcuts/">ショートカットでiPhoneの写真をNASに自動バックアップする</a></h3>
                     <p>TorchPhoto PRO の日付ベースのバックアップを iOS ショートカットに設定し、目的地を確認し、ログをアップロードし、失われた日を復元します。</p>
                 </article>
                 <article class="guide-card">
-                    <p class="card-meta">約2分</p>
+                    <p class="card-meta">約2分で読めます</p>
                     <h3><a href="../back-up-live-photos-to-nas/">Live PhotosをNASにバックアップして復元する方法</a></h3>
-                    <p>あなたのNASで静かな画像とMOVを組み合わせて、TorchPhoto PROでそれらをカップルし、Apple Photosでリセットされたライブ写真を確認します。</p>
+                    <p>NAS上で静止画とMOVファイルを一緒に保持し、TorchPhoto PROでペアにして、Apple Photosで復元されたLive Photoを確認する。</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">すべてのガイドを見る</a>
