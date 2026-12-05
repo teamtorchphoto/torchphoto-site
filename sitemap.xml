@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url><loc>https://torchphoto.com/blog/</loc></url>
+    <url><loc>https://torchphoto.com/blog/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/access-nas-photos-away-from-home-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ar/</loc></url>
     <url><loc>https://torchphoto.com/blog/ar/access-nas-photos-away-from-home-iphone/</loc></url>
@@ -30,7 +30,7 @@
     <url><loc>https://torchphoto.com/blog/ar/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ar/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ar/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ar/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ar/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ar/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ar/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ar/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -51,7 +51,7 @@
     <url><loc>https://torchphoto.com/blog/automate-iphone-nas-backups-with-shortcuts/</loc></url>
     <url><loc>https://torchphoto.com/blog/back-up-iphone-photos-to-nas/</loc></url>
     <url><loc>https://torchphoto.com/blog/back-up-iphone-photos-while-traveling-without-laptop/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/back-up-live-photos-to-nas/</loc></url>
+    <url><loc>https://torchphoto.com/blog/back-up-live-photos-to-nas/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/back-up-photos-from-two-iphones-on-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/back-up-travel-photos-with-slow-hotel-wifi/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/</loc></url>
@@ -82,7 +82,7 @@
     <url><loc>https://torchphoto.com/blog/bn/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/bn/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/bn/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/bn/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -100,7 +100,7 @@
     <url><loc>https://torchphoto.com/blog/bn/verify-travel-photo-backup-before-deleting/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/view-travel-photos-offline-on-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/bn/where-to-store-iphone-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/browse-nas-photos-offline-iphone/</loc></url>
+    <url><loc>https://torchphoto.com/blog/browse-nas-photos-offline-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/connect-iphone-to-qnap-nas/</loc></url>
     <url><loc>https://torchphoto.com/blog/connect-iphone-to-sftp-nas-with-private-key/</loc></url>
     <url><loc>https://torchphoto.com/blog/connect-iphone-to-synology-nas/</loc></url>
@@ -133,7 +133,7 @@
     <url><loc>https://torchphoto.com/blog/cs/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/cs/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/cs/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/cs/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/cs/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/cs/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/cs/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/cs/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -179,7 +179,7 @@
     <url><loc>https://torchphoto.com/blog/da/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/da/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/da/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/da/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/da/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/da/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/da/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/da/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -225,7 +225,7 @@
     <url><loc>https://torchphoto.com/blog/de/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/de/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/de/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/de/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/de/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/de/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/de/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/de/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -271,7 +271,7 @@
     <url><loc>https://torchphoto.com/blog/el/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/el/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/el/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/el/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/el/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/el/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/el/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/el/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -317,7 +317,7 @@
     <url><loc>https://torchphoto.com/blog/es-419/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/es-419/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/es-419/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/es-419/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/es-419/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/es-419/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/es-419/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/es-419/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -364,7 +364,7 @@
     <url><loc>https://torchphoto.com/blog/fi/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fi/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/fi/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/fi/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/fi/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fi/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fi/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fi/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -415,7 +415,7 @@
     <url><loc>https://torchphoto.com/blog/fr/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fr/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/fr/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/fr/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/fr/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fr/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fr/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/fr/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -462,7 +462,7 @@
     <url><loc>https://torchphoto.com/blog/he/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/he/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/he/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/he/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/he/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/he/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/he/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/he/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -508,7 +508,7 @@
     <url><loc>https://torchphoto.com/blog/hi/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hi/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/hi/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/hi/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/hi/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hi/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hi/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hi/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -554,7 +554,7 @@
     <url><loc>https://torchphoto.com/blog/hu/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hu/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/hu/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/hu/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/hu/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hu/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hu/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/hu/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -601,7 +601,7 @@
     <url><loc>https://torchphoto.com/blog/id/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/id/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/id/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/id/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/id/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/id/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/id/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/id/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -649,7 +649,7 @@
     <url><loc>https://torchphoto.com/blog/it/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/it/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/it/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/it/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/it/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/it/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/it/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/it/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -695,7 +695,7 @@
     <url><loc>https://torchphoto.com/blog/ja/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ja/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ja/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ja/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ja/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ja/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ja/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ja/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -714,15 +714,15 @@
     <url><loc>https://torchphoto.com/blog/ja/view-travel-photos-offline-on-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ja/where-to-store-iphone-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/keep-live-photos-when-backing-up-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/ko/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ko/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/access-nas-photos-away-from-home-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/automate-iphone-nas-backups-with-shortcuts/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/back-up-iphone-photos-to-nas/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/back-up-iphone-photos-while-traveling-without-laptop/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/ko/back-up-live-photos-to-nas/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ko/back-up-live-photos-to-nas/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/back-up-photos-from-two-iphones-on-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/back-up-travel-photos-with-slow-hotel-wifi/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/ko/browse-nas-photos-offline-iphone/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ko/browse-nas-photos-offline-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/connect-iphone-to-qnap-nas/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/connect-iphone-to-sftp-nas-with-private-key/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/connect-iphone-to-synology-nas/</loc></url>
@@ -734,7 +734,7 @@
     <url><loc>https://torchphoto.com/blog/ko/fix-missing-nas-photo-thumbnails-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/fix-wrong-photo-dates-on-nas/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/generate-thumbnails-for-large-nas-videos/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ko/icloud-photos-nas-backup/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ko/icloud-photos-nas-backup/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/iphone-travel-photo-backup-checklist/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/iphone-travel-video-backup-original-quality/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/keep-live-photos-when-backing-up-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
@@ -742,7 +742,7 @@
     <url><loc>https://torchphoto.com/blog/ko/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ko/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ko/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ko/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ko/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -791,7 +791,7 @@
     <url><loc>https://torchphoto.com/blog/ms/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ms/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ms/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ms/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ms/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ms/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ms/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ms/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -838,7 +838,7 @@
     <url><loc>https://torchphoto.com/blog/nb/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nb/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/nb/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/nb/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/nb/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nb/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nb/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nb/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -884,7 +884,7 @@
     <url><loc>https://torchphoto.com/blog/nl/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/nl/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/nl/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/nl/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -902,7 +902,7 @@
     <url><loc>https://torchphoto.com/blog/nl/verify-travel-photo-backup-before-deleting/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/view-travel-photos-offline-on-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/nl/where-to-store-iphone-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
-    <url><loc>https://torchphoto.com/blog/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pl/</loc></url>
     <url><loc>https://torchphoto.com/blog/pl/access-nas-photos-away-from-home-iphone/</loc></url>
@@ -932,7 +932,7 @@
     <url><loc>https://torchphoto.com/blog/pl/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pl/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/pl/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/pl/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/pl/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pl/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pl/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pl/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -980,7 +980,7 @@
     <url><loc>https://torchphoto.com/blog/pt-br/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pt-br/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/pt-br/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/pt-br/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/pt-br/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pt-br/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pt-br/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/pt-br/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1028,7 +1028,7 @@
     <url><loc>https://torchphoto.com/blog/ro/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ro/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ro/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ro/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ro/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ro/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ro/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ro/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1074,7 +1074,7 @@
     <url><loc>https://torchphoto.com/blog/ru/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ru/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ru/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ru/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ru/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ru/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ru/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ru/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1127,7 +1127,7 @@
     <url><loc>https://torchphoto.com/blog/sv/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/sv/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/sv/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/sv/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/sv/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/sv/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/sv/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/sv/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1173,7 +1173,7 @@
     <url><loc>https://torchphoto.com/blog/th/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/th/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/th/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/th/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/th/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/th/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/th/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/th/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1219,7 +1219,7 @@
     <url><loc>https://torchphoto.com/blog/tr/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/tr/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/tr/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/tr/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/tr/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/tr/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/tr/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/tr/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1266,7 +1266,7 @@
     <url><loc>https://torchphoto.com/blog/uk/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/uk/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/uk/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/uk/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/uk/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/uk/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/uk/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/uk/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1312,7 +1312,7 @@
     <url><loc>https://torchphoto.com/blog/ur/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ur/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/ur/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/ur/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/ur/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ur/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ur/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/ur/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1360,7 +1360,7 @@
     <url><loc>https://torchphoto.com/blog/vi/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/vi/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/vi/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/vi/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/vi/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/vi/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/vi/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/vi/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1408,7 +1408,7 @@
     <url><loc>https://torchphoto.com/blog/zh-hans/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hans/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/zh-hans/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/zh-hans/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/zh-hans/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hans/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hans/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hans/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1454,7 +1454,7 @@
     <url><loc>https://torchphoto.com/blog/zh-hant/move-old-travel-albums-off-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/move-torchphoto-thumbnail-cache-to-new-iphone/</loc></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/nas-photo-timeline-viewer-iphone/</loc></url>
-    <url><loc>https://torchphoto.com/blog/zh-hant/organize-nas-photo-folders/</loc></url>
+    <url><loc>https://torchphoto.com/blog/zh-hant/organize-nas-photo-folders/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/organize-travel-photos-after-a-trip/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/prepare-travel-photo-backup-if-iphone-is-lost/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/prevent-mobile-data-downloads-nas-iphone/</loc></url>
@@ -1472,4 +1472,12 @@
     <url><loc>https://torchphoto.com/blog/zh-hant/verify-travel-photo-backup-before-deleting/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/view-travel-photos-offline-on-iphone/</loc><lastmod>2026-12-05</lastmod></url>
     <url><loc>https://torchphoto.com/blog/zh-hant/where-to-store-iphone-travel-photos/</loc><lastmod>2026-12-05</lastmod></url>
+    <url><loc>https://torchphoto.com/</loc><lastmod>2026-12-05</lastmod></url>
+    <url><loc>https://torchphoto.com/guide.html</loc><lastmod>2026-12-05</lastmod></url>
+    <url><loc>https://torchphoto.com/privacy-policy.html</loc></url>
+    <url><loc>https://torchphoto.com/pro</loc></url>
+    <url><loc>https://torchphoto.com/qa.html</loc><lastmod>2026-12-05</lastmod></url>
+    <url><loc>https://torchphoto.com/shortcuts.html</loc></url>
+    <url><loc>https://torchphoto.com/shortcutsetting.html</loc></url>
+    <url><loc>https://torchphoto.com/update.html</loc></url>
 </urlset>

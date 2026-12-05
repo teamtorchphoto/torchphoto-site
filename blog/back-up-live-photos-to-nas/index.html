@@ -23,6 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
+      "dateModified": "2026-12-05",
       "headline": "How to back up and restore Live Photos from a NAS",
       "description": "Keep the still image and MOV together on your NAS, pair them in TorchPhoto PRO, and verify the restored Live Photo in Apple Photos.",
       "url": "https://torchphoto.com/blog/back-up-live-photos-to-nas/",
@@ -105,7 +106,7 @@
                     </nav>
                     <p class="article-meta">Backup <span aria-hidden="true">·</span> 2 min read</p>
                     <h1>How to back up and restore Live Photos from a NAS</h1>
-                    <p class="article-lead">Keep both parts of each Live Photo in the same NAS folder, with matching names before the extension. With JPEG conversion enabled, a pair might be IMG_4821.JPG and IMG_4821.MOV. TorchPhoto PRO can pair compatible files and save a valid pair back to Apple Photos.</p>
+                    <p class="article-lead">Keep the still image and matching MOV from each Live Photo together on your NAS. For a JPEG backup, the pair might be IMG_4821.JPG and IMG_4821.MOV. With both files accessible, TorchPhoto PRO can pair compatible files and save a valid pair as one Live Photo in Apple Photos.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -141,11 +142,13 @@
                 <li>Press and hold the playing paired video, then choose <strong>Save Live Photo</strong>. Allow Photos access if prompted.</li>
                 <li>Open the saved item in Apple Photos and press and hold it. Check that it plays the motion you expected. Do this once for each export or upload workflow you plan to use.</li>
                 </ol>
+                <p>The <a href="/guide.html#Save-Live-Photo">Save Live Photo guide</a> shows where to find this control in TorchPhoto PRO.</p>
                 <h2 id="troubleshoot-a-still-that-won-t-move">Troubleshoot a still that won’t move</h2>
                 <p>If the MOV is missing from the server, check the Live Photo upload option and recopy both parts from the library. If both files exist but the pairing control is absent, compare their base names and parent folders. After pairing is enabled, the matching MOV may be reached through the photo viewer instead of appearing as a second item in the grid.</p>
                 <p>If the pairing control works but saving fails, check that the server is reachable, both files are readable and TorchPhoto can save to Photos. Cached thumbnails can help you find the still while the server is down. Restoring it needs the two accessible originals.</p>
                 <h2 id="use-the-right-shortcut-or-mac-export">Use the right shortcut or Mac export</h2>
                 <p><strong>Upload by Date</strong> reads permitted items from your photo library and follows the saved Live Photo video option. <strong>Upload Files</strong> receives whatever earlier actions supply. It can group matching still and motion files when both are passed in and the video option is enabled. If it receives only a still, there is no motion file to upload. On a Mac, Photos’ <em>Export Unmodified Original</em> exports a Live Photo as separate still and video files. Test a restore when adding files from a new source.</p>
+                    <p><a href="../back-up-iphone-photos-to-nas/">Start with a verified iPhone-to-NAS backup</a></p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">Documentation</h2>
                         <ul>
