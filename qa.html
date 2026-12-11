@@ -546,8 +546,24 @@
                     <summary>How can I upload over Wi-Fi only?</summary>
                     <div class="guide-content">
                         <p>On the <b>Upload</b> screen, turn on <b>Upload over Wi-Fi only</b>, below <b>Screenshot Upload</b>. This option is off by default.</p>
-                        <p>When it is enabled, an upload requires Wi-Fi. If Wi-Fi disconnects, the upload stops instead of switching to cellular data. Reconnect to Wi-Fi, then resume the upload from the Upload screen.</p>
-                        <p>This setting applies <b>only to uploads started on the Upload screen</b>. It does not restrict uploads started by Apple Shortcuts, and it is separate from Allow Mobile Data in Media Settings, which controls automatic original downloads in the viewer.</p>
+                        <p>It applies to uploads from the Upload screen and to <a href="#upload-with-auto-detection">Upload with Auto Detection</a>. If Wi-Fi disconnects during an upload, reconnect to Wi-Fi before starting it again. Apple Shortcuts uploads use their own options. The <b>Allow Mobile Data</b> setting in Media Settings controls automatic original downloads in the viewer.</p>
+                        <p>To require Wi-Fi only for automatic detection and uploads started from its count, use the separate <b>Upload over Wi-Fi only</b> switch inside <b>Upload with Auto Detection</b>.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="upload-with-auto-detection">
+                    <summary>How do I set up Upload with Auto Detection? (PRO)</summary>
+                    <div class="guide-content">
+                        <p>Open <b>Upload</b> and tap <b>Upload with Auto Detection</b> below <b>Upload over Wi-Fi only</b>. Tap <b>Add Folder</b> and choose a server, a destination folder, and a photo library album. You can add several of these combinations.</p>
+                        <p>The upload button on the server list shows the number of photos and videos waiting to be uploaded. Tap the number once to start uploading them without selecting each item. The ring shows progress as the count goes down. To stop an active upload, tap the button again and confirm.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="automatic-upload-count">
+                    <summary>What does the number on the upload button count?</summary>
+                    <div class="guide-content">
+                        <p>The number combines pending items for all reachable destinations. TorchPhoto uses its usual upload duplicate checks to exclude items already in the destination folder. The same item in multiple albums counts once for the same destination, and once per destination when it needs to be uploaded to several folders. The button shows up to 999 even if more items are waiting.</p>
+                        <p>Unavailable servers and missing folders are skipped. If you remove a server from TorchPhoto, its entries are removed from both <b>Upload with Auto Detection</b> and <b>Thumbnails for New Files</b>.</p>
                     </div>
                 </details>
 
@@ -1112,6 +1128,15 @@
                     </div>
                 </details>
 
+                <details class="guide-item" id="thumbnails-for-new-files">
+                    <summary>Can TorchPhoto generate thumbnails for my folders when the app opens? (PRO)</summary>
+                    <div class="guide-content">
+                        <p>In <b>Settings</b>, open <b>Thumbnails for New Files</b> under <b>Thumbnail Generation</b> and add the server folders you want TorchPhoto to check. Drag the entries to set the order. To check a subfolder as well, add it separately.</p>
+                        <p>When you launch the app, TorchPhoto checks those folders in order and generates missing thumbnails for photos and videos, using your existing thumbnail and cache settings. Turn on <b>Generate on Wi-Fi Only</b> to run the task only over Wi-Fi. Unavailable servers and missing folders are skipped.</p>
+                        <p>Tap the progress bar on the server list and confirm to stop the current task and skip the remaining folders for that run. TorchPhoto checks the saved folders again the next time you launch the app.</p>
+                    </div>
+                </details>
+
                 <details class="guide-item">
                     <summary>Why can thumbnail generation pause when I open a preview?</summary>
                     <div class="guide-content">
@@ -1196,10 +1221,11 @@
                     </div>
                 </details>
 
-                <details class="guide-item">
+                <details class="guide-item" id="pro-backup-restore">
                     <summary>What is included in PRO Backup &amp; Restore?</summary>
                     <div class="guide-content">
                         <p>A backup can include generated thumbnails for the selected server, captions, timeline and supported metadata records, folder tags, metadata display and Custom Popup preferences, Timeline search presets, recent upload history, supported app settings, and an eligible widget folder selection associated with that server. Supported settings include app language and theme, Image Background, original auto-loading and mobile data permission, Download countdown, Photo Prefetch, image enhancement, video pairing, HDR display, TimeMapStamp, and Quick Start.</p>
+                        <p>It can also include your <a href="#thumbnails-for-new-files">Thumbnails for New Files</a> folders, <a href="#upload-with-auto-detection">Upload with Auto Detection</a> destinations and albums, and their Wi-Fi-only settings. For automatic upload settings to be restored, TorchPhoto needs to match the saved servers and albums on your device.</p>
                         <p>It is not a backup of the original photos, videos, NAS contents, server credentials, or every temporary screen state in the app.</p>
                     </div>
                 </details>
@@ -1523,10 +1549,11 @@
                     </div>
                 </details>
 
-                <details class="guide-item">
-                    <summary>Is there a fast way to select recent photos for upload?</summary>
+                <details class="guide-item" id="quick-upload-selection">
+                    <summary>Can I select media by date or choose a whole album for upload?</summary>
                     <div class="guide-content">
-                        <p>Yes. Long-press the upload button in the server list to choose media from Today, Yesterday, This Week, This Month, or a custom date range.</p>
+                        <p>Yes. Touch and hold the upload button on the server list. Choose <b>Today</b>, <b>Yesterday</b>, <b>This Week</b>, <b>This Month</b>, or <b>Select Date Range</b>.</p>
+                        <p>Choose <b>Select Album</b> to select everything in a photo library album or a category such as Favorites, Videos, Screenshots, or Panoramas. The selected items are ready to review on the Upload screen.</p>
                     </div>
                 </details>
 
@@ -1844,7 +1871,21 @@
                 }
             };
 
+            const openLinkedAnswer = () => {
+                const id = window.location.hash.slice(1);
+                const item = id && qaItems.find((entry) => entry.id === id);
+                if (!item) return;
+                if (item.hidden) {
+                    qaSearch.value = '';
+                    updateQuestionResults();
+                }
+                item.open = true;
+                item.scrollIntoView();
+            };
+
             qaSearch.addEventListener('input', updateQuestionResults);
+            window.addEventListener('hashchange', openLinkedAnswer);
+            openLinkedAnswer();
 
             document.addEventListener('keydown', (event) => {
                 if (event.key === '/' && document.activeElement !== qaSearch) {
