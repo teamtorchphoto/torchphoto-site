@@ -592,6 +592,7 @@
                     <summary>Can I share photos and videos directly?</summary>
                     <div class="guide-content">
                         <p>Yes. It supports sharing through the iOS share sheet, and you can also share directly from the video preview screen.</p>
+                        <p>To share photos with motion, see <a href="#live-photo-sharing">sharing Live Photos and regular photos together</a>.</p>
                     </div>
                 </details>
 
@@ -688,10 +689,29 @@
                     </div>
                 </details>
 				
-                <details class="guide-item">
+                <details class="guide-item" id="live-photo-sharing">
+                    <summary>How do I share Live Photos and regular photos together? (PRO)</summary>
+                    <div class="guide-content">
+                        <p>In TorchPhoto 19.6 or later, turn on <b>Settings &gt; Media Settings &gt; Video Pairing</b> and connect to your server. Keep the original photo and its matching video in the same folder with the same base filename, such as <code>IMG_0001.HEIC</code> and <code>IMG_0001.MOV</code>.</p>
+                        <p>For one photo, swipe up in the image viewer or tap <b>Share</b> at the bottom. For several photos, select them in a folder, Favorites, or the Timeline and tap <b>Share</b>. You can mix Live Photos and regular photos. Select just the photos and TorchPhoto will find their matching videos automatically.</p>
+                        <p>The share sheet shows a thumbnail and the item count. Each Live Photo counts as one photo. If TorchPhoto can’t prepare a pair, it shares that photo as a still image and continues with the others. Offline thumbnails don’t include motion.</p>
+                        <p>If the motion is missing after sharing, see <a href="#live-photo-still-image">why a Live Photo may appear as a still image</a>.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="live-photo-still-image">
+                    <summary>Why did my Live Photo become a still image after sharing or using Save Image?</summary>
+                    <div class="guide-content">
+                        <p>The receiving app or the iOS <b>Save Image</b> action may use only the still image. To keep the motion in your Photos library, use <a href="#save-live-photo">Save in TorchPhoto</a> while connected to the server.</p>
+                        <p>If the photo is still missing its motion, check that both original files are available. Matching filenames help TorchPhoto find the video, but iOS also needs to recognize the two files as a valid Live Photo pair.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="save-live-photo">
                     <summary>How can I save a Live Photo stored on the server?</summary>
                     <div class="guide-content">
-                        <p>In the pairing video viewer, press and hold the Live Photo video, then tap Save Live Photo at the bottom. (The pairing viewer feature is available in PRO.)</p>
+                        <p>With <b>Video Pairing</b> enabled in PRO and your server online, open the photo and tap <b>Save</b> (the down arrow) at the bottom of the image viewer. To save several photos, select them in a folder and tap <b>Save</b>. TorchPhoto tries to save each valid pair as a Live Photo in Photos.</p>
+                        <p>You can also press and hold the video in the pairing viewer and tap <b>Save Live Photo</b>.</p>
                     </div>
                 </details>
 
