@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-14",
       "headline": "외출 중 iPhone에서 NAS 사진을 보는 방법",
       "description": "집 밖에서 아이폰으로 NAS 사진에 접근하는 방법입니다. VPN 연결은 모바일 데이터로 시험하고, 서버가 꺼졌을 때도 볼 사진은 썸네일을 미리 만들어 두세요.",
       "url": "https://torchphoto.com/blog/ko/access-nas-photos-away-from-home-iphone/",
@@ -105,7 +105,7 @@
                     </nav>
                     <p class="article-meta">NAS 연결 <span aria-hidden="true">·</span> 읽는 데 약 2분</p>
                     <h1>외출 중 iPhone에서 NAS 사진을 보는 방법</h1>
-                    <p class="article-lead">NAS가 집에서 SMB로 작동하는 경우, 원격 접근을 위해 믿을 수 있는 VPN 경로를 사용해 가정 네트워크로 들어가세요. 떠나기 전에 셀룰러 네트워크에서 테스트하세요. 서버가 절전 상태이거나 경로가 이용 불가한 경우, 썸네일을 준비하고 필요한 원본 사진이나 동영상을 별도로 저장하세요.</p>
+                    <p class="article-lead">집에서는 잘 열리던 NAS 사진이 밖에서만 안 열린다면, 먼저 집 Wi-Fi에서 사진 한 장을 연 뒤 모바일 데이터와 VPN으로 바꿔 같은 사진을 열어 보세요. 어디서 연결이 끊기는지 좁힐 수 있습니다.</p>
                 </div>
             </header>
             <div class="wrap article-layout">
@@ -113,28 +113,28 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">이 글에서 다루는 내용</h2>
                         <ul>
-                        <li><a href="#start-from-a-working-home-connection">일하는 집 연결에서 시작</a></li>
-                        <li><a href="#test-with-wi-fi-switched-off">Wi-Fi를 사용하여 테스트가 중지되었습니다.</a></li>
+                        <li><a href="#start-from-a-working-home-connection">집 Wi-Fi에서 원본 한 장 열어 보기</a></li>
+                        <li><a href="#test-with-wi-fi-switched-off">Wi-Fi를 끄고 외부 접속 시험하기</a></li>
                         <li><a href="#when-the-vpn-connects-but-files-don-t-open">VPN이 연결되지만 파일이 열리지 않을 때</a></li>
-                        <li><a href="#prepare-a-small-offline-collection">작은 오프라인 컬렉션을 준비하십시오.</a></li>
+                        <li><a href="#prepare-a-small-offline-collection">오프라인에서 볼 폴더 미리 준비하기</a></li>
                         </ul>
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="start-from-a-working-home-connection">일하는 집 연결에서 시작</h2>
-                <p>홈 Wi-Fi에서, 당신과 함께 가져갈 계획 서버 계정과 폴더를 사용하십시오.TorchPhoto에서 원본 하나를 열어보십시오.이것은 당신에게 기본 라인을 제공합니다 : 같은 사진이 집에서 열리지만 시간은 집에서 멀리 떨어져 있다면, 암호 또는 폴더 허가를 변경하기 전에 원격 경로를 확인하십시오.</p>
-                <p>귀하의 라우터, NAS 또는 네트워크에 있는 다른 신뢰할 수 있는 장치에서 지원되는 VPN을 사용하여 원격 액세스를 설정합니다. iPhone은 NAS 주소로 경로가 필요하며, 그 경로는 귀하가 사용하는 서비스를 허용해야 합니다. SMB 서비스를 개인적으로 유지합니다. 정기적인 홈 공유를 위해 TCP 포트 445를 닫아 인터넷 트래픽을 삽입하도록 하십시오.</p>
-                <h2 id="test-with-wi-fi-switched-off">Wi-Fi를 사용하여 테스트가 중지되었습니다.</h2>
+                <h2 id="start-from-a-working-home-connection">집 Wi-Fi에서 원본 한 장 열어 보기</h2>
+                <p>밖에서도 사용할 계정으로 TorchPhoto에 연결하세요. 사진 한 장을 열어 보고 폴더 이름과 파일명을 기억해 두세요. 같은 파일이 집에서만 열린다면 외부에서 NAS까지 연결되는 경로부터 살펴보면 됩니다.</p>
+                <p>집에 있는 공유기나 NAS 등에서 지원하는 VPN으로 집 네트워크에 연결하세요. VPN에 연결한 iPhone에서 NAS 주소와 사용 중인 파일 서비스에 접근할 수 있어야 합니다.</p>
+                <h2 id="test-with-wi-fi-switched-off">Wi-Fi를 끄고 외부 접속 시험하기</h2>
                 <ol>
-                <li>iPhone에서 Wi-Fi를 끄고 모바일을 통해 VPN을 연결합니다.VPN 경로가 NAS 네트워크를 포함하는지 확인하십시오.</li>
-                <li>VPN에서 해결되는 주소를 사용하여 TorchPhoto에서 동일한 서버를 열어보십시오.현지 호스팅 이름이 집에서만 작동하는 경우, 접근 가능한 개인 주소 또는 VPN 구성에 제공되는 이름을 시도하십시오.</li>
-                <li>폴더로 이동하고 원본을 요청하십시오. 먼저 작은 파일을 사용하십시오. 현재 네트워크가 NAS에 도달 할 수없는 경우에도 캐시 된 네트워크가 나타날 수 있습니다.</li>
-                <li>업로드 할 것으로 예상되면, 하나의 테스트 사진을 작성 가능한 폴더로 복사하고 다시 읽으십시오.</li>
+                <li>iPhone에서 Wi-Fi를 끈 뒤 모바일 데이터로 VPN에 연결하세요. 집에 있는 NAS의 네트워크가 VPN 연결 범위에 포함돼 있는지 확인합니다.</li>
+                <li>TorchPhoto에서 같은 서버를 여세요. 집에서만 인식되는 이름이라면 VPN에서 쓸 수 있는 내부 IP 주소나 호스트 이름으로 확인해 보세요.</li>
+                <li>앞서 확인한 폴더에서 용량이 작은 원본을 열어 보세요. 저장된 썸네일은 NAS에 연결되지 않아도 보일 수 있습니다.</li>
+                <li>밖에서 백업도 할 예정이라면 쓰기 권한이 있는 폴더에 시험용 사진 한 장을 올리고 다시 열어 보세요.</li>
                 </ol>
                 <h2 id="when-the-vpn-connects-but-files-don-t-open">VPN이 연결되지만 파일이 열리지 않을 때</h2>
-                <p>NAS가 깨어 있는지 확인하고 VPN이 실제로 하위 네트워크로 이동하는지 확인하십시오. 홈 하위 네트워크와 방문하는 Wi-Fi 네트워크는 개인 주소를 덮는 데 사용할 수 있습니다. 연결이 모바일을 통해 작동하지만 특정 Wi-Fi 네트워크에서 실패하면, 그 덮개 또는 네트워크의 제한이 확인할 가치가 있습니다. 시청자를 문제 해결하기 전에 캐시 브라우징과 직접 원본 다운로드를 비교하십시오.</p>
-                <h2 id="prepare-a-small-offline-collection">작은 오프라인 컬렉션을 준비하십시오.</h2>
-                <p>비행 전이나 예정된 서버 종료 전에 연결 상태에서 관심 있는 폴더의 썸네일을 생성하세요. 필요할 것이라고 확실히 아는 몇 장의 풀레졸루션 사진이나 동영상을 저장하세요. 공항에서는 저장된 원본 사진들이 보내거나 편집할 수 있는 복사본이 됩니다. 캐시된 그리드는 서버가 다시 가동될 때까지 다른 이미지를 찾고 다시 확인하는 데 도움이 됩니다.</p>
+                <p>NAS가 켜져 있고 VPN을 통해 해당 네트워크에 접근할 수 있는지 확인하세요. 모바일 데이터에서는 되는데 특정 Wi-Fi에서만 안 된다면 두 네트워크의 내부 IP 주소 범위가 겹치는지도 살펴보세요.</p>
+                <h2 id="prepare-a-small-offline-collection">오프라인에서 볼 폴더 미리 준비하기</h2>
+                <p>비행기를 타거나 NAS 전원을 끄기 전에 필요한 폴더의 썸네일을 만들어 두세요. 연결을 끊고 미리보기가 보이는지 확인한 뒤, 확대하거나 공유할 원본은 iPhone에 따로 저장하세요.</p>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">참고 문서</h2>
                         <ul>

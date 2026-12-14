@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-14",
       "headline": "NAS 照片連線方式比較：SMB、SFTP、WebDAV、FTP 和 FTPS",
       "description": "比較 SMB、SFTP、HTTPS WebDAV、FTP 和 FTPS. 檢視 TorchPhoto 可以使用哪些協議瀏覽和備份 NAS 照片。",
       "url": "https://torchphoto.com/blog/zh-hant/smb-sftp-webdav-ftp-ftps-nas-photos/",
@@ -132,7 +132,7 @@
                 <p>如果您的 NAS 提供多個協議,請開啟相同的資料夾,並嘗試一個小照片、大影片和上傳到測試目錄。 在您實際使用的網路上嘗試它. 家庭 Wi-Fi、VPN 路線和遠端 HTTPS 服務可以不同,即使所有三個連線到相同儲存。</p>
                 <h2 id="keep-the-path-tied-to-the-protocol">保持路徑與通訊協定相關</h2>
                 <p>FamilyPhotos/Trips 可能是正確的 SMB 根,而相同的檔案可以透過 SFTP 或 WebDAV 終點下顯示為 /archive/trips. 從伺服器配置複製終點詳細資訊. 在測試替代連線時,比較資料夾內容,閱讀原始檔案並嘗試寫入僅用於上傳的資料夾。</p>
-                <aside class="note"><strong>變更現有連線</strong><p>在移除該連線之前，請檢查您的應用程式設定與準備好的縮圖如何與舊伺服器及路徑相關聯。在確認可以透過替代方案開啟原始檔案之前，請保留舊設定。</p></aside>
+                <aside class="note"><p>先確認哪些設定和縮圖與原來的伺服器和路徑相關。等新連線能開啟原檔後，再移除舊連線。</p></aside>
                     <section class="sources" aria-labelledby="sources-heading">
                         <h2 id="sources-heading">參考文件</h2>
                         <ul>
@@ -151,7 +151,7 @@
                 <article class="guide-card">
                     <p class="card-meta">約 2 分鐘可讀完</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">在 iPhone 上透過 SMB 開啟 Synology NAS 的照片資料夾</a></h3>
-                    <p>設定 iPhone 的 Synology SMB 照片共享. 在您的第一次上傳之前,請檢查股份名、 DSM 許可和 TorchPhoto 根路徑。</p>
+                    <p>透過 SMB 在 iPhone 瀏覽 Synology NAS 上的相片。首次上傳前，請檢查共用資料夾名稱、DSM 權限和 TorchPhoto 的起始路徑。</p>
                 </article>
                 <article class="guide-card">
                     <p class="card-meta">約 2 分鐘可讀完</p>

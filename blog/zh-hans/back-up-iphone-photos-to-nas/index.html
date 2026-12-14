@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-14",
       "headline": "如何将 iPhone 照片备份到 NAS",
       "description": "将 iPhone 照片和视频复制到 NAS,选择安全目的地,验证上传,并在依靠您的备份之前恢复一个小样本。",
       "url": "https://torchphoto.com/blog/zh-hans/back-up-iphone-photos-to-nas/",
@@ -123,7 +123,7 @@
                 <div class="prose">
                 <h2 id="give-uploads-their-own-folder">为上传的文件单独建一个文件夹</h2>
                 <p>创建目标文件夹，例如Photos/Incoming/Alex-iPhone。单独的文件夹可将新上传内容与家庭归档分离，并明确哪些文件来自哪部手机。为该文件夹授予账户读写权限。仅查看主归档的家庭成员可使用拥有读权限的不同账户。</p>
-                <p>在您的家用Wi-Fi上,在TorchPhoto中添加服务器,并将 NAS 已经提供的协议。对于一个典型的 SMB 设置,您需要 NAS 地址、帐户认证和股份名称以及您想要的任何子文件夹作为起点。</p>
+                <p>在您的家用Wi-Fi上,在TorchPhoto中添加服务器,并将 NAS 已经提供的协议。对于一个典型的 SMB 设置,您需要 NAS 地址、帐户认证和共享文件夹名称以及您想要的任何子文件夹作为起点。</p>
                 <h2 id="upload-a-batch-small-enough-to-check">上传足够小以便检查的一批照片</h2>
                 <ol>
                 <li>选择三个不同的项目. 最近的照片,视频与声音和一个现场照片覆盖了三个不同的恢复案例。</li>
@@ -133,7 +133,7 @@
                 </ol>
                 <h2 id="open-a-copy-from-the-destination">打开来自目标位置的副本</h2>
                 <p>打开全分辨率照片，并使用NAS播放带声音的视频，最好从第二设备播放。检查照片的尺寸和拍摄日期是否与预期相符。接下来，使用计划要依赖的工作流将样本保存回Photos。TorchPhoto缩略图可帮助你找到该文件。恢复取决于原始文件是否可读。</p>
-                <aside class="note"><strong>清理空间之前</strong><p>保持 iPhone 副本,直到您检查了 NAS 原件并创建了不可替代文件的第二个独立副本. 如果 iCloud Photos 已启用,在照片中删除一个项目也会同步该删除到使用图书馆的其他设备。</p></aside>
+                <aside class="note"><p>从 iPhone 删除照片之前，先打开 NAS 上的原图，重要照片再另外备份一份。开启 iCloud 照片后，删除操作会同步到使用同一图库的其他设备。</p></aside>
                 <h2 id="set-a-routine-you-can-check">设置可定期检查的例行程序</h2>
                 <p>样本通过验证后，分批转移较旧的月份照片，并在继续之前审查每一批。对于持续拍摄的内容，可使用手动日期范围，或使用TorchPhoto PRO设置基于日期的快捷方式。记下目标位置和你最后一次验证的日期，以便轻松恢复遗漏的运行。</p>
                     <section class="sources" aria-labelledby="sources-heading">
@@ -161,7 +161,7 @@
                 <article class="guide-card">
                     <p class="card-meta">约 2 分钟读完</p>
                     <h3><a href="../connect-iphone-to-synology-nas/">通过 SMB 在 iPhone 上打开群晖 Synology NAS 的照片文件夹</a></h3>
-                    <p>设置 iPhone 的 Synology SMB 照片共享. 在您的第一次上传之前,请检查股份名、 DSM 许可和 TorchPhoto 根路径。</p>
+                    <p>通过 SMB 在 iPhone 上访问群晖 NAS 的照片。首次上传前，请检查共享文件夹名称、DSM 权限和 TorchPhoto 的起始路径。</p>
                 </article>
             </div>
             <a class="back-to-blog" href="../">查看全部指南</a>

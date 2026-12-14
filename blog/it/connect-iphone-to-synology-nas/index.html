@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>Aprire su iPhone una cartella foto di un NAS Synology tramite SMB | TorchPhoto</title>
-    <meta name="description" content="Configurare una condivisione foto di Synology SMB per iPhone. Verificare il nome della condivisione, le autorizzazioni DSM e la strada radicale TorchPhoto prima del primo caricamento.">
+    <meta name="description" content="Collega iPhone alla cartella condivisa di Synology tramite SMB. Prima del primo invio controlla il nome della cartella, i permessi in DSM e il percorso iniziale in TorchPhoto.">
     <link rel="canonical" href="https://torchphoto.com/blog/it/connect-iphone-to-synology-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="it_IT">
     <meta property="og:title" content="Aprire su iPhone una cartella foto di un NAS Synology tramite SMB | TorchPhoto">
-    <meta property="og:description" content="Configurare una condivisione foto di Synology SMB per iPhone. Verificare il nome della condivisione, le autorizzazioni DSM e la strada radicale TorchPhoto prima del primo caricamento.">
+    <meta property="og:description" content="Collega iPhone alla cartella condivisa di Synology tramite SMB. Prima del primo invio controlla il nome della cartella, i permessi in DSM e il percorso iniziale in TorchPhoto.">
     <meta property="og:url" content="https://torchphoto.com/blog/it/connect-iphone-to-synology-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -24,7 +24,7 @@
     {
       "@type": "BlogPosting",
       "headline": "Aprire su iPhone una cartella foto di un NAS Synology tramite SMB",
-      "description": "Configurare una condivisione foto di Synology SMB per iPhone. Verificare il nome della condivisione, le autorizzazioni DSM e la strada radicale TorchPhoto prima del primo caricamento.",
+      "description": "Collega iPhone alla cartella condivisa di Synology tramite SMB. Prima del primo invio controlla il nome della cartella, i permessi in DSM e il percorso iniziale in TorchPhoto.",
       "url": "https://torchphoto.com/blog/it/connect-iphone-to-synology-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -45,7 +45,8 @@
           "@type": "ImageObject",
           "url": "https://torchphoto.com/logo.png"
         }
-      }
+      },
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",
@@ -112,7 +113,7 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">In questa pagina</h2>
                         <ul>
-                        <li><a href="#prepare-the-share-in-dsm">Preparare la quota in DSM</a></li>
+                        <li><a href="#prepare-the-share-in-dsm">Configurare la cartella condivisa in DSM</a></li>
                         <li><a href="#check-it-from-the-iphone-first">Scopri prima l’iPhone</a></li>
                         <li><a href="#add-the-same-connection-in-torchphoto">Aggiungi la stessa connessione a TorchPhoto</a></li>
                         <li><a href="#match-the-fix-to-the-symptom">Correggere il problema in base al sintomo</a></li>
@@ -120,7 +121,7 @@
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="prepare-the-share-in-dsm">Preparare la quota in DSM</h2>
+                <h2 id="prepare-the-share-in-dsm">Configurare la cartella condivisa in DSM</h2>
                 <p>Per DSM 7, apri il pannello di controllo → File Services → SMB e verifica che SMB è attivato. In Folder condiviso, identificare la quota che vuoi davvero utilizzare. Una quota chiamata FamilyPhotos può contenere una cartella Incoming per nuovi upload telefonico. Questi esempi utilizzano nomi separati in modo che sia facile raccontare la quota da una cartella all'interno di esso.</p>
                 <p>Utilizzare un account DSM non amministratore per il telefono.Garanti accesso a una visualizzazione-solo condivisione o leggere/scrivere l'accesso dove le upload dovrebbero essere sbarcate.Se si utilizza Synology Photos, verificare quale cartella o spazio condiviso effettivamente tiene i file che si desidera.Un nome di album in Synology Photos può differire dalla via SMB condivisione o directory.</p>
                 <h2 id="check-it-from-the-iphone-first">Scopri prima l’iPhone</h2>

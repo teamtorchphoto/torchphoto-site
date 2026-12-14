@@ -45,7 +45,8 @@
           "@type": "ImageObject",
           "url": "https://torchphoto.com/logo.png"
         }
-      }
+      },
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",
@@ -114,7 +115,7 @@
                         <ul>
                         <li><a href="#use-a-reader-account-and-a-dedicated-key">Use a reader account and a dedicated key</a></li>
                         <li><a href="#add-the-connection-on-the-iphone">Add the connection on the iPhone</a></li>
-                        <li><a href="#distinguish-sign-in-from-folder-access">Distinguish sign-in from folder access</a></li>
+                        <li><a href="#distinguish-sign-in-from-folder-access">Did sign-in fail, or did the folder fail to open?</a></li>
                         </ul>
                     </nav>
                 </aside>
@@ -124,7 +125,7 @@
                 <p>For a viewing-only archive, a restricted account with read access is enough. If the iPhone will also back up photos, confirm write access to its intended destination rather than granting the account access everywhere.</p>
                 <h2 id="add-the-connection-on-the-iphone">Add the connection on the iPhone</h2>
                 <ol><li>In TorchPhoto, add a server using <strong>SFTP</strong>.</li><li>Enter the hostname, port, account name and the starting path visible to the SFTP account.</li><li>Choose <strong>Private Key</strong> in the authentication settings. Use the private key input or import option, then enter the passphrase if required.</li><li>Test the connection and verify the destination with a known original before preparing a larger folder.</li></ol>
-                <h2 id="distinguish-sign-in-from-folder-access">Distinguish sign-in from folder access</h2>
+                <h2 id="distinguish-sign-in-from-folder-access">Did sign-in fail, or did the folder fail to open?</h2>
                 <p>If the server rejects authentication, test the same account and key in another SFTP client and confirm they were authorized together. If sign-in succeeds and the folder fails, compare the account’s visible file tree with the path you entered. Some SFTP accounts have an isolated root, so a folder name on the administrator’s system can differ from what the phone should enter.</p>
                 <p>Keep the key and passphrase out of screenshots, support messages and shared setup notes. A different account or device may need its own authorization.</p>
                     <section class="sources" aria-labelledby="sources-heading">

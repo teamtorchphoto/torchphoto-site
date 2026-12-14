@@ -23,7 +23,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-14",
       "headline": "เปิดโฟลเดอร์รูปภาพที่แชร์บน QNAP NAS จาก iPhone ผ่าน SMB",
       "description": "เชื่อมต่อ TorchPhoto ไปยัง QNAP QTS Photo Sharing ด้วยการทดสอบอ่าน/เขียนขนาดเล็กและแก้ไขที่ใช้งานง่ายสําหรับบัญชีที่สามารถสํารวจ แต่ไม่สามารถอัพโหลดได้",
       "url": "https://torchphoto.com/blog/th/connect-iphone-to-qnap-nas/",
@@ -114,7 +114,7 @@
                         <h2 id="contents-heading">ในหน้านี้</h2>
                         <ul>
                         <li><a href="#confirm-smb-and-set-up-two-destinations">ตรวจสอบ SMB และตั้งค่าสองจุดหมายปลายทาง</a></li>
-                        <li><a href="#prove-the-basic-connection-before-backing-up">ตรวจสอบการเชื่อมต่อพื้นฐานก่อนที่จะสนับสนุน</a></li>
+                        <li><a href="#prove-the-basic-connection-before-backing-up">ทดสอบการเชื่อมต่อก่อนสำรองข้อมูล</a></li>
                         <li><a href="#fix-a-share-you-can-browse-but-can-t-write-to">เปิดโฟลเดอร์แชร์ได้ แต่อัปโหลดไฟล์ไม่ได้</a></li>
                         <li><a href="#keep-the-connection-predictable">ปรับการเชื่อมต่อที่คาดการณ์ได้</a></li>
                         </ul>
@@ -124,7 +124,7 @@
                 <h2 id="confirm-smb-and-set-up-two-destinations">ตรวจสอบ SMB และตั้งค่าสองจุดหมายปลายทาง</h2>
                 <p>QTS จะเรียกว่า SMB Microsoft Networking ดูภายใต้บริการเครือข่ายและไฟล์ของแผงควบคุมสําหรับบริการนี้และอนุญาตให้การแบ่งปันไฟล์อยู่ที่นี่ การจัดกลุ่มที่ถูกต้องแตกต่างกันกับรุ่น QTS และบริการ SMB ที่ติดตั้ง ตรวจสอบคู่มือสําหรับการปล่อยของคุณหากคุณไม่สามารถหาตัวเลือกได้</p>
                 <p>หาก NAS ที่เดียวกันยังคงเก็บเอกสารครอบครัวและโทรศัพท์ใหม่อัปโหลดให้พิจารณาสองส่วน ตัวอย่างเช่นให้โทรศัพท์เข้าถึง FamilyArchive อ่าน / เขียนเข้าถึง PhoneImports ซึ่งทําให้ชุดใหม่ง่ายที่จะค้นหาและลดโอกาสในการเปลี่ยนเอกสารเมื่อเลือกจุดหมายปลายทางการอัปโหลด</p>
-                <h2 id="prove-the-basic-connection-before-backing-up">ตรวจสอบการเชื่อมต่อพื้นฐานก่อนที่จะสนับสนุน</h2>
+                <h2 id="prove-the-basic-connection-before-backing-up">ทดสอบการเชื่อมต่อก่อนสำรองข้อมูล</h2>
                 <ol>
                 <li>จาก iPhone บน Wi-Fi ภายในของคุณใช้ไฟล์ Apple เพื่อเชื่อมต่อกับที่อยู่ NAS เป็นผู้ใช้ลงทะเบียน ใช้บัญชี QNAP ที่คุณต้องการเข้าสู่ TorchPhoto</li>
                 <li>เปิดส่วนและอ่านภาพที่คุณรับรู้ สําหรับ PhoneImports ลองคัดลอกไฟล์ขนาดเล็กที่สามารถใช้ได้ลงในโฟลเดอร์เป้าหมายที่ถูกต้อง</li>

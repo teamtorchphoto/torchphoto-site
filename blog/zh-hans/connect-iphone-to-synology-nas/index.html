@@ -4,13 +4,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f8fd">
     <title>通过 SMB 在 iPhone 上打开群晖 Synology NAS 的照片文件夹 | TorchPhoto</title>
-    <meta name="description" content="设置 iPhone 的 Synology SMB 照片共享. 在您的第一次上传之前,请检查股份名、 DSM 许可和 TorchPhoto 根路径。">
+    <meta name="description" content="通过 SMB 在 iPhone 上访问群晖 NAS 的照片。首次上传前，请检查共享文件夹名称、DSM 权限和 TorchPhoto 的起始路径。">
     <link rel="canonical" href="https://torchphoto.com/blog/zh-hans/connect-iphone-to-synology-nas/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="TorchPhoto">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:title" content="通过 SMB 在 iPhone 上打开群晖 Synology NAS 的照片文件夹 | TorchPhoto">
-    <meta property="og:description" content="设置 iPhone 的 Synology SMB 照片共享. 在您的第一次上传之前,请检查股份名、 DSM 许可和 TorchPhoto 根路径。">
+    <meta property="og:description" content="通过 SMB 在 iPhone 上访问群晖 NAS 的照片。首次上传前，请检查共享文件夹名称、DSM 权限和 TorchPhoto 的起始路径。">
     <meta property="og:url" content="https://torchphoto.com/blog/zh-hans/connect-iphone-to-synology-nas/">
     <meta property="og:image" content="https://torchphoto.com/blog/assets/photo-folders.webp">
     <meta name="twitter:card" content="summary">
@@ -24,7 +24,7 @@
     {
       "@type": "BlogPosting",
       "headline": "通过 SMB 在 iPhone 上打开群晖 Synology NAS 的照片文件夹",
-      "description": "设置 iPhone 的 Synology SMB 照片共享. 在您的第一次上传之前,请检查股份名、 DSM 许可和 TorchPhoto 根路径。",
+      "description": "通过 SMB 在 iPhone 上访问群晖 NAS 的照片。首次上传前，请检查共享文件夹名称、DSM 权限和 TorchPhoto 的起始路径。",
       "url": "https://torchphoto.com/blog/zh-hans/connect-iphone-to-synology-nas/",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -45,7 +45,8 @@
           "@type": "ImageObject",
           "url": "https://torchphoto.com/logo.png"
         }
-      }
+      },
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",
@@ -112,7 +113,7 @@
                     <nav class="contents" aria-labelledby="contents-heading">
                         <h2 id="contents-heading">本页内容</h2>
                         <ul>
-                        <li><a href="#prepare-the-share-in-dsm">准备 DSM 的股份</a></li>
+                        <li><a href="#prepare-the-share-in-dsm">在 DSM 中设置共享文件夹</a></li>
                         <li><a href="#check-it-from-the-iphone-first">首先,从iPhone上查看</a></li>
                         <li><a href="#add-the-same-connection-in-torchphoto">在 TorchPhoto 中添加相同的连接</a></li>
                         <li><a href="#match-the-fix-to-the-symptom">与症状相匹配的修复</a></li>
@@ -120,7 +121,7 @@
                     </nav>
                 </aside>
                 <div class="prose">
-                <h2 id="prepare-the-share-in-dsm">准备 DSM 的股份</h2>
+                <h2 id="prepare-the-share-in-dsm">在 DSM 中设置共享文件夹</h2>
                 <p>对于 DSM 7 ,打开控制面板 → 文件服务 → SMB 并确认 SMB 已启用。 在共享文件夹中,识别您实际上想要使用的份额. 名为 FamilyPhotos 的份额可以包含新电话上传的即将到来的文件夹. 这些例子使用单独的名称,所以很容易从内部的文件夹中提交份额。</p>
                 <p>使用非管理 DSM 帐户为手机. 允许阅读访问一个单独共享或阅读/写入上传应该登陆的地方. 如果您使用 Synology Photos, 检查哪个文件夹或共享空间实际上保留您想要的文件。</p>
                 <h2 id="check-it-from-the-iphone-first">首先,从iPhone上查看</h2>
@@ -130,7 +131,7 @@
                 <li>打开共享并预览已知的照片. 如果您计划上传,创建可用的测试文件夹或复制小样本文件到目的地检查写入访问。</li>
                 </ol>
                 <h2 id="add-the-same-connection-in-torchphoto">在 TorchPhoto 中添加相同的连接</h2>
-                <p>选择 SMB,输入地址和帐户,并以股份名开始根路径. 一个 FamilyPhotos/Incoming scopes 根浏览到该子文件夹. 使用 FamilyPhotos 如果您想浏览整个股份. 服务器侧路径如 /volume1/FamilyPhotos 是一个 DSM 存储路径. 一个 SMB 客户端从发布的股份名称工作。</p>
+                <p>选择 SMB，输入 NAS 地址和账号。起始路径填 FamilyPhotos 可以浏览整个共享文件夹，填 FamilyPhotos/Incoming 则直接进入子文件夹。SMB 使用共享文件夹名称，不需要输入 DSM 内部的 /volume1/FamilyPhotos 路径。</p>
                 <p>测试连接，保存测试结果，若iOS提示，则授予本地网络访问权限。文件夹打开后，为小样本生成缩略图，或进行一次测试上传，并在DSM文件站中验证文件。</p>
                 <h2 id="match-the-fix-to-the-symptom">与症状相匹配的修复</h2>
                 <p>NAS超时：检查当前地址、网络和SMB服务。登录成功但文件夹为空：检查根路径、共享权限以及该文件夹是否包含支持的媒体。文件可以读取，但TorchPhoto无法上传：使用同一账户在确切的目标子文件夹上验证写入权限。</p>
