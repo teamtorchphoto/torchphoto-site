@@ -109,9 +109,13 @@ h1, h2, h3 { line-height: 1.13; text-wrap: balance; }
     font-weight: 590;
     text-decoration: none;
 }
-.site-nav a:hover, .site-nav a[aria-current], .blog-languages summary:hover {
-    color: #145fc9;
-    background: rgba(22, 119, 255, .07);
+.site-nav a:not(.download), .blog-languages summary {
+    transition: color .22s ease;
+}
+.site-nav a:not(.download):is(:hover, :active, [aria-current]),
+.blog-languages summary:is(:hover, :active) {
+    color: #172033;
+    background: transparent;
 }
 .site-nav a.download {
     margin-inline-start: 6px;
