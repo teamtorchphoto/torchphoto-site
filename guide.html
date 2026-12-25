@@ -338,7 +338,6 @@
                                 <p><b>Back up with Shortcuts (PRO):</b> Open <b>Settings → Set Up Shortcut</b> and choose today’s captures or selected items in the popup. Choose a saved <b>Server</b> and <b>Folder</b> when adding the shortcut, then review your options on the Upload page.</p>
                                 <p>Today’s shortcut uses the current date and can run from a Personal Automation. The selected-items shortcut asks you to choose photos and videos every time, without filtering by date. For a custom period, use <b>Upload by Date</b>; for files passed from other shortcut steps, use <b>Upload Files</b>. Both require PRO.</p>
                                 <p><a href="shortcutsetting.html">Set up a backup shortcut</a> · <a href="shortcuts.html">Shortcuts, Live Photos, and automation guide</a></p>
-                                <p><a href="blog/where-to-store-iphone-travel-photos/">Compare iPhone travel photo storage options</a> · <a href="blog/iphone-travel-photo-backup-checklist/">Use the travel photo backup checklist</a></p>
                             </div>
                         </div>
                     </div>
@@ -377,7 +376,6 @@
                                     <li>Browse cached previews while preserving the server folder structure</li>
                                     <li>Reconnect to the server when you need an original file</li>
                                 </ul>
-                                <p><a href="blog/browse-nas-photos-offline-iphone/">Test offline NAS browsing on your iPhone</a></p>
                             </div>
                         </div>
                     </div>
@@ -524,6 +522,8 @@
                             <div class="guide-copy">
                                 <h3>Browse Generated Thumbnails by Date or Location</h3>
                                 <p>Tap the Timeline Viewer button on the server list to browse generated thumbnails across your registered servers. Choose <b>Year</b>, <b>Month</b>, or <b>Day</b> to change the date grouping, or choose <b>Location</b> to explore items that contain GPS metadata on a map.</p>
+                                <p>Choose <b>Insights</b> to browse by camera, lens, file extension, or server protocol. Open <b>Missing metadata</b> and select <b>Scan needed</b> to see which items still need a metadata scan.</p>
+                                <p>To find a photo by name or keyword, open <b>Search</b> in Timeline Viewer. You can also type the term on the server list and tap <b>Timeline Search</b> (PRO). Both routes search the same library.</p>
                                 <p>To jump to another date, tap the date heading at the top of Timeline Viewer. In Year view, select a year. In Month view, select a year and then a month. In Day view, select a year, month, and day in order. The picker shows only dates that actually contain generated thumbnails, so unavailable dates are not presented as empty destinations.</p>
                                 <p>TorchPhoto sorts an item by its embedded capture date when that date has been verified. If no usable capture date is available, it uses the file modification date instead. Recently captured items appear first. Newly generated or regenerated thumbnails save available capture-date and location information immediately; run Metadata Scan to fill this information for older thumbnails.</p>
                                 <p>The Location view groups nearby items according to the map zoom level. A marker shows a representative thumbnail and the total item count; zooming in separates the group into smaller areas, and tapping it opens a regional timeline with Year, Month, and Day views. Items without GPS metadata remain available in the date timeline but do not appear on the map.</p>
@@ -545,15 +545,15 @@
                         <div class="guide-body">
                             <img src="Guide/Guide22.jpg" alt="Metadata Scan">
                             <div class="guide-copy">
-                                <h3>Update Capture Dates and Locations for Existing Thumbnails</h3>
-                                <p>On the server list, <b>long-press the Timeline Viewer button</b>. TorchPhoto first prepares the list of eligible items, then opens Metadata Scan and begins working. You can cancel during preparation. The scan includes photos and videos that already have generated thumbnails; it does not crawl every original file on the server or add items that have no thumbnail.</p>
-                                <p>Metadata Scan records an available capture date and GPS location in TorchPhoto's local thumbnail metadata index. It normally reads only the parts of an original that are needed. For a video whose metadata cannot be confirmed from a partial read, TorchPhoto can temporarily download the complete original once for a deeper check and remove the temporary file afterward. A completed full check is remembered so a video that genuinely has no such metadata is not downloaded in full on every scan.</p>
-                                <p>Keep the scan page open until it finishes. TorchPhoto prevents the screen from sleeping while work is active and shows counts for <b>Capture Date</b>, <b>Location</b>, and <b>Unable to Verify</b>. Tap <b>Stop</b> when necessary; after the current work stops safely, the button changes to <b>Close</b>. Missing metadata is normal—TorchPhoto never invents a date or location that is not present in the original.</p>
+                                <h3>Make Photos and Videos Easier to Find</h3>
+                                <p>Metadata Scan reads details such as capture dates, GPS coordinates, and keywords from the original files. TorchPhoto saves these details locally for Timeline Search, date sorting, and the map. Your originals stay unchanged.</p>
+                                <p>Make sure the server is reachable and the items you want to search have thumbnails. You can keep the thumbnails you already have.</p>
                                 <ul>
-                                    <li>Use it after updating from an older version, or when dates and map locations for existing thumbnails look incomplete</li>
-                                    <li>Only thumbnail-backed items are scanned</li>
-                                    <li>Items without a verified capture date use their file modification date for sorting</li>
-                                    <li>The scan also removes stale metadata records whose matching thumbnails no longer exist and rebuilds timeline data</li>
+                                    <li>On the server list, press and hold the <b>Timeline Viewer</b> button. The <b>Metadata Scan</b> page opens and prepares the items automatically.</li>
+                                    <li>Keep the page open. The screen stays awake during the scan, and an estimate of the time remaining appears once TorchPhoto can measure the scanning speed.</li>
+                                    <li>If keywords or other details are still missing, tap <b>Deep Scan</b> above <b>OK</b> on the completion screen. This option appears only when there are files to check further.</li>
+                                    <li>Review the file counts and sizes. If both photos and videos are listed, turn on <b>Videos</b> to include videos in the scan. Tap <b>Start Scan</b>.</li>
+                                    <li>When the scan finishes, try your keyword again in <b>Timeline Search</b>.</li>
                                 </ul>
                             </div>
                         </div>
