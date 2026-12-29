@@ -790,38 +790,80 @@
                 <details class="guide-item" id="duplicate-photo-cleanup">
                     <summary>How do I start Duplicate Photo Cleanup?</summary>
                     <div class="guide-content">
-                        <p>Duplicate Photo Cleanup groups photos that look similar using thumbnails already saved in TorchPhoto. You can start it in either of these ways:</p>
+                        <p>Start with an online server and photos that already have thumbnails in TorchPhoto. Choose where to start based on what you want to check.</p>
                         <ul>
-                            <li><b>From Settings:</b> Open <b>Settings &gt; Data &gt; Duplicate Photo Cleanup</b>. Choose a server, browse its folders, and mark the folders you want to check. Save your selection with the checkmark, then tap <b>Find Similar Photos</b>.</li>
-                            <li><b>From the server list:</b> Long-press a server and choose <b>Duplicate Photo Cleanup</b>, below the slideshow option. The search starts automatically for photos with saved thumbnails within that server entry’s registered folder and its subfolders.</li>
+                            <li><b>One folder.</b> Open the folder and choose <b>Duplicate Photo Cleanup</b> from the More (…) menu or Quick Tools.</li>
+                            <li><b>One server.</b> Press and hold the server in the server list and choose <b>Duplicate Photo Cleanup</b> to scan its registered folder and subfolders with saved thumbnails.</li>
+                            <li><b>Several folders or servers.</b> Open <b>Settings &gt; Data &gt; Duplicate Photo Cleanup</b>. Choose a scan mode, tap each server to select folders, save with the checkmark, then tap <b>Search</b>.</li>
                         </ul>
-                        <p>Results appear in groups of two or more similar photos. Searching does not delete anything automatically.</p>
+                        <p>The folder and server shortcuts start a similar-photo scan. To choose a different mode, tap the folder button when the scan finishes. See the <a href="guide.html#duplicate-photo-cleanup">step-by-step guide</a>.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" id="duplicate-photo-cleanup-deletion">
-                    <summary>How do I review the results, and what gets deleted?</summary>
+                <details class="guide-item" id="duplicate-photo-scan-modes">
+                    <summary>Should I choose Exact duplicates, Similar photos, or Burst shots?</summary>
                     <div class="guide-content">
-                        <p>Tap a photo to open a larger preview. Use the selection circle to mark only the photos you want to delete, or use <a href="#duplicate-photo-auto-select"><b>Auto Select</b></a> to prepare a selection across the groups. Review your choices, then tap <b>Delete Selected</b> and confirm in the popup.</p>
-                        <p><b>Confirming deletion removes the selected photos’ original files from the server</b>, together with their saved thumbnails and related data in TorchPhoto. This is not just a thumbnail or cache cleanup, and TorchPhoto cannot undo the deletion.</p>
-                        <p>If you use PRO with <b>Video Pairing</b> enabled, eligible paired videos are also deleted. A paired video shared with a photo you are keeping is preserved. With Video Pairing off, paired videos are kept.</p>
-                        <p>The cleanup screen stays open after deletion. Successfully deleted photos are removed, and groups with fewer than two remaining photos disappear from the results. You can continue reviewing the other groups; photos that could not be deleted remain in the results.</p>
+                        <ul>
+                            <li><b>Exact duplicates</b> finds identical files even if their names differ. TorchPhoto downloads originals with matching file sizes to compare their contents. This can take longer and use more data.</li>
+                            <li><b>Similar photos</b> compares saved thumbnails. Use it to find photos that look alike, such as a full-size photo and a smaller copy.</li>
+                            <li><b>Burst shots</b> uses saved capture times and thumbnails to group similar shots taken within a few seconds of one another.</li>
+                        </ul>
+                        <p>Two similar photos can capture different moments. Tap a photo to compare expressions or focus before deciding which one to keep.</p>
                     </div>
                 </details>
 
                 <details class="guide-item" id="duplicate-photo-auto-select">
-                    <summary>How does Auto Select work in Duplicate Photo Cleanup?</summary>
+                    <summary>Which duplicate photos does Auto Select mark for deletion?</summary>
                     <div class="guide-content">
-                        <p>After searching, tap <b>Auto Select</b> above <b>Delete Selected</b>. TorchPhoto leaves <b>one photo unselected in each group</b> and selects the rest for deletion, whether the group contains two photos or many more.</p>
-                        <p>Use this as a starting point, then quickly review the selections and change any checkmarks you want. Similar photos may be different shots, and automatic selection does not guarantee that the photo you personally prefer is the one kept. Nothing is deleted until you tap <b>Delete Selected</b> and confirm.</p>
+                        <p><b>You choose which photo to keep.</b> TorchPhoto marks the other unprotected photos for deletion. For example, if a group contains three unprotected photos, choosing <b>Keep the recommended photo</b> keeps the recommendation and marks the other two for deletion. Nothing is deleted at this point.</p>
+                        <p>You can also keep the highest-resolution photo, the largest file, the oldest photo, or the newest photo. If you set a preferred folder, you can choose to keep a photo from that folder.</p>
+                        <p>To override the recommendation, open the comparison and tap <b>Keep</b> on your preferred photo. This clears its deletion mark without selecting any other photo. Tap <b>Keep</b> again to release your choice, or choose another photo in the group.</p>
+                        <p>Check the green <b>Keep</b> and red <b>Marked for deletion</b> labels, then tap <b>Review</b> to check the files and their locations.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="duplicate-photo-protection">
+                    <summary>How do I protect a server or folder during Duplicate Photo Cleanup?</summary>
+                    <div class="guide-content">
+                        <p>After selecting your folders, open <b>Protect from deletion</b>. Tap the lock beside a folder, or use the server heading to lock all selected folders on that server. Protected photos still appear in comparisons. TorchPhoto also protects your favorites.</p>
+                        <p>The star sets a <b>Preferred folder</b> for choosing which copy to keep. Use the lock if you want to protect every photo in that folder.</p>
+                        <p>For example, to clean up copies on a second server, select both servers’ folders, lock the folders on the first server, then scan. Use <b>Across servers</b> to focus on groups spanning both servers.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="duplicate-photo-comparison">
+                    <summary>How can I compare duplicate photos and see how much space I could free up?</summary>
+                    <div class="guide-content">
+                        <p>Tap a photo in a group to compare it side by side with another. Pinch to zoom and drag to move both photos together. Switch to the slider view to compare the same area, or tap <b>Load originals</b> to see finer detail.</p>
+                        <p>Check the server, folder, file size, and available details such as resolution, capture date, camera, and lens. You can filter groups by folder or server and sort by potential savings, photo count, similarity, or date.</p>
+                        <p><b>Potential savings</b> estimates how much space you could free up. The size shown with <b>Review</b> reflects the photos you’ve actually marked. It changes as you adjust your selection.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="duplicate-photo-cleanup-deletion">
+                    <summary>Does Duplicate Photo Cleanup delete server originals or paired videos?</summary>
+                    <div class="guide-content">
+                        <p><b>Confirming Delete Selected removes the selected original photos from the server</b> along with their thumbnails and related app data. TorchPhoto can’t undo this. Scanning, using Auto Select, and opening Review are safe ways to inspect your choices.</p>
+                        <p><b>Paired videos are kept by default.</b> If you use PRO with Video Pairing enabled and eligible videos are available, turn on <b>Delete paired videos</b> in Review to include them. Check the video filenames before confirming. Videos shared with a photo you keep are preserved.</p>
+                        <p>TorchPhoto checks the files on the server again before deletion and keeps at least one photo in each group. If a file has changed or the copy you plan to keep can’t be verified, TorchPhoto skips that deletion. You can continue reviewing the remaining groups.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="duplicate-photo-scan-resume">
+                    <summary>Can I pause a duplicate scan or retry a folder that was offline?</summary>
+                    <div class="guide-content">
+                        <p>Groups appear as the scan runs. An estimated time remaining appears once TorchPhoto has enough information. Tap <b>Pause</b> to take a break and <b>Continue</b> to resume.</p>
+                        <p>If you close the app during a scan, reopen Duplicate Photo Cleanup and tap <b>Continue</b> when offered. TorchPhoto checks the folders again and reuses available analysis for unchanged photos. Your previous deletion selections are cleared.</p>
+                        <p>If a folder couldn’t be checked, reconnect to the server and tap <b>Retry</b> on the results screen.</p>
                     </div>
                 </details>
 
                 <details class="guide-item" id="duplicate-photo-cleanup-coverage">
                     <summary>Why are some folders or photos missing from the duplicate search?</summary>
                     <div class="guide-content">
-                        <p>The search requires a connection to the server and uses photos with usable thumbnails already saved in TorchPhoto. Generate thumbnails for the folders you want to check first. Photos without usable thumbnails and folders that cannot be reached are not included in the results.</p>
-                        <p>The search compares still photos. Videos and animated images are excluded. Similar-looking photos may be different shots, so review the results before selecting anything to delete.</p>
+                        <p>Make sure the server is reachable and the folders you want to compare are selected. Generate thumbnails for missing photos first. All three scan modes require usable thumbnails. Videos and animated images are excluded from the photo scan.</p>
+                        <p><b>Burst shots</b> also needs a saved capture time. If that information is missing, run a <a href="guide.html#metadata-scan">Metadata Scan</a> or try <b>Similar photos</b> instead.</p>
+                        <p>If you expected a resized or edited copy to appear under <b>Exact duplicates</b>, try <b>Similar photos</b>. Even a small edit can change the file’s contents.</p>
                     </div>
                 </details>
 
