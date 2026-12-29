@@ -58,6 +58,15 @@
             border-radius: 50%;
             background-color: #176ee4;
         }
+        @keyframes release-dot-breathe {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .58; }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .update-page-body .review-status::before {
+                animation: release-dot-breathe 3.4s ease-in-out infinite;
+            }
+        }
         @media (max-width: 420px) {
             .update-page-body .release-date,
             .update-page-body .review-status {
