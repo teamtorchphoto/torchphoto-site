@@ -57,6 +57,102 @@
                 font-size: 0.8125rem;
             }
         }
+        .release-calendar {
+            --calendar-blue: #135fcf;
+            width: min(100%, 440px);
+            margin: 26px auto 0;
+            padding: 10px clamp(8px, 3vw, 18px) 16px;
+            background: #fff;
+            border: 1px solid #e2e9f3;
+            border-radius: 22px;
+            box-shadow: 0 8px 26px rgba(31, 50, 81, .055);
+            color: #1b2840;
+            font-variant-numeric: tabular-nums;
+            text-align: center;
+        }
+        .release-calendar [hidden] { display: none; }
+        .release-calendar button, .release-calendar a {
+            cursor: pointer;
+            font: inherit;
+            text-decoration: none;
+            color: var(--calendar-blue);
+            background: transparent;
+            border: 0;
+            border-radius: 12px;
+            transition: background-color .16s ease;
+        }
+        .release-calendar button:disabled { color: #c5d0e0; cursor: default; }
+        .calendar-heading {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .calendar-heading h2 {
+            font-size: 1.05rem;
+            letter-spacing: -.02em;
+            line-height: 1.3;
+        }
+        .calendar-heading button { display: grid; place-items: center; height: 44px; }
+        .calendar-heading svg {
+            width: 18px;
+            height: 18px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .calendar-week, .calendar-days {
+            display: grid;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+            align-items: center;
+        }
+        .calendar-week {
+            color: #66748b;
+            font-size: .75rem;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        .calendar-days { font-size: .94rem; color: #66748b; }
+        .calendar-days > * {
+            position: relative;
+            display: grid;
+            place-items: center;
+            height: 44px;
+            width: min(100%, 44px);
+            justify-self: center;
+        }
+        .calendar-days :is(a, button) { font-weight: 650; }
+        .calendar-days :is(a, button)::after {
+            content: "";
+            position: absolute;
+            bottom: 5px;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: currentColor;
+        }
+        .calendar-days button::after { margin-left: -7px; box-shadow: 7px 0 currentColor; }
+        .calendar-choices {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding-top: 10px;
+            margin-top: 8px;
+            border-top: 1px solid #e8eef7;
+            font-size: .9rem;
+        }
+        .calendar-choices a { padding: 9px 12px; font-weight: 600; background: #eff5ff; }
+        .release-calendar button[aria-expanded="true"] { background: #e7f1ff; }
+        @media (hover: hover) {
+            .release-calendar :is(a, button:enabled):hover { background: #edf4ff; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html:has(.release-calendar) { scroll-behavior: auto; }
+        }
     </style>
 </head>
 <body class="subpage-body update-page-body">
@@ -87,6 +183,22 @@
                 <span class="page-eyebrow">Support</span>
                 <h1>Update</h1>
                 <p>TorchPhoto update notes are organized by version below.</p>
+                <section class="release-calendar" aria-label="Release calendar" hidden>
+                    <div class="calendar-heading">
+                        <button type="button" aria-label="Previous month with releases">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                        </button>
+                        <h2 aria-live="polite" aria-atomic="true"></h2>
+                        <button type="button" aria-label="Next month with releases">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                    <div class="calendar-week" aria-hidden="true">
+                        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                    </div>
+                    <div class="calendar-days"></div>
+                    <div class="calendar-choices" id="calendar-choices" role="group" hidden></div>
+                </section>
             </div>
 
             <div class="guide-list">
@@ -2204,6 +2316,111 @@
         } else {
             updateItems.forEach((item) => item.classList.add('is-visible'));
         }
+
+        function setupReleaseCalendar() {
+            const calendar = document.querySelector('.release-calendar');
+            const releases = new Map();
+            for (const item of updateItems) {
+                const date = item.querySelector('summary time.release-date')?.dateTime;
+                if (!date) continue;
+                const version = item.querySelector('summary').firstChild.textContent.trim();
+                if (!item.id) item.id = version.replaceAll('.', '-');
+                if (!releases.has(date)) releases.set(date, []);
+                releases.get(date).push({ version, item });
+            }
+            if (!releases.size) return;
+
+            const months = [...new Set([...releases.keys()].map(date => date.slice(0, 7)))].sort();
+            let index = months.length - 1;
+            const [previous, next] = calendar.querySelectorAll('.calendar-heading button');
+            const heading = calendar.querySelector('h2');
+            const days = calendar.querySelector('.calendar-days');
+            const choices = calendar.querySelector('.calendar-choices');
+            const monthName = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric' });
+            const fullDate = new Intl.DateTimeFormat('en-US', { dateStyle: 'full' });
+
+            function releaseLink({ item, version }, label, text) {
+                const link = document.createElement('a');
+                link.href = '#' + item.id;
+                link.textContent = text;
+                link.setAttribute('aria-label', label + ', version ' + version.slice(1));
+                link.title = version;
+                link.addEventListener('click', event => {
+                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                    item.open = true;
+                    item.classList.add('is-visible');
+                });
+                return link;
+            }
+
+            function closeChoices() {
+                days.querySelector('[aria-expanded="true"]')?.setAttribute('aria-expanded', 'false');
+                choices.hidden = true;
+                choices.replaceChildren();
+            }
+
+            function drawMonth() {
+                closeChoices();
+                const key = months[index];
+                const [year, month] = key.split('-').map(Number);
+                const first = new Date(year, month - 1, 1);
+                const count = new Date(year, month, 0).getDate();
+                heading.textContent = monthName.format(first);
+                previous.disabled = index === 0;
+                next.disabled = index === months.length - 1;
+                days.replaceChildren();
+                for (let day = 1; day <= count; day++) {
+                    const entries = releases.get(key + '-' + String(day).padStart(2, '0'));
+                    let cell;
+                    if (!entries) {
+                        cell = document.createElement('span');
+                        cell.textContent = day;
+                        cell.setAttribute('aria-hidden', 'true');
+                    } else {
+                        const label = fullDate.format(new Date(year, month - 1, day));
+                        if (entries.length === 1) {
+                            cell = releaseLink(entries[0], label, day);
+                        } else {
+                            cell = document.createElement('button');
+                            cell.type = 'button';
+                            cell.textContent = day;
+                            cell.setAttribute('aria-label', label + ', ' + entries.length + ' releases');
+                            cell.setAttribute('aria-expanded', 'false');
+                            cell.setAttribute('aria-controls', choices.id);
+                            cell.addEventListener('click', () => {
+                                const expanded = cell.getAttribute('aria-expanded') === 'true';
+                                closeChoices();
+                                if (expanded) return;
+                                cell.setAttribute('aria-expanded', 'true');
+                                choices.setAttribute('aria-label', label);
+                                choices.append(...entries.map(entry => releaseLink(entry, label, entry.version)));
+                                choices.hidden = false;
+                            });
+                        }
+                    }
+                    if (day === 1) cell.style.gridColumnStart = first.getDay() + 1;
+                    days.append(cell);
+                }
+            }
+
+            previous.addEventListener('click', () => { index--; drawMonth(); });
+            next.addEventListener('click', () => { index++; drawMonth(); });
+            calendar.addEventListener('keydown', event => {
+                if (event.key === 'Escape' && !choices.hidden) {
+                    days.querySelector('[aria-expanded="true"]')?.focus();
+                    closeChoices();
+                }
+            });
+            drawMonth();
+            calendar.hidden = false;
+            const target = document.getElementById(location.hash.slice(1));
+            if (target?.matches('.guide-item')) {
+                target.open = true;
+                target.classList.add('is-visible');
+            }
+        }
+
+        setupReleaseCalendar();
     </script>
 
 </body>
