@@ -32,8 +32,10 @@
         .update-page-body .guide-item summary {
             display: flex;
             align-items: center;
-            flex-wrap: wrap;
-            gap: 4px 12px;
+            flex-wrap: nowrap;
+            white-space: nowrap;
+            gap: clamp(6px, 2.5vw, 12px);
+            font-size: clamp(1.125rem, 5vw, 1.25rem);
         }
         .update-page-body .release-date,
         .update-page-body .review-status {
@@ -67,6 +69,14 @@
         @media (prefers-reduced-motion: no-preference) {
             .update-page-body .review-status::before {
                 animation: release-dot-breathe 3.4s ease-in-out infinite;
+            }
+        }
+        @media (max-width: 359px) {
+            .update-page-body .guide-item summary {
+                padding-inline: 14px 48px;
+            }
+            .update-page-body .guide-item summary::after {
+                right: 9px;
             }
         }
         @media (max-width: 420px) {
