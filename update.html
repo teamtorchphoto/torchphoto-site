@@ -85,6 +85,16 @@
                 font-size: 0.8125rem;
             }
         }
+        .update-page-body .release-panel {
+            overflow: hidden;
+        }
+        .update-page-body .release-panel > .guide-content {
+            animation: none;
+        }
+        .update-page-body .guide-item.is-closing summary::after {
+            content: "+";
+            transform: translateY(-50%);
+        }
     </style>
 </head>
 <body class="subpage-body update-page-body">
@@ -144,7 +154,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-6" open>
+                <details class="guide-item" id="v20-6">
                     <summary>v20.6 <time class="release-date" datetime="2026-12-28">December 28, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Smoother video playback during rotation</strong> : Switching between portrait and landscape is now smoother. Playback is more stable, and TorchPhoto does a better job of keeping the screen awake while you watch.</p>
@@ -157,7 +167,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-5" open>
+                <details class="guide-item" id="v20-5">
                     <summary>v20.5 <time class="release-date" datetime="2026-12-26">December 26, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Portrait videos on Chromecast</strong> : Fixed an issue where some portrait videos played sideways on Chromecast.</p>
@@ -170,7 +180,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-4" open>
+                <details class="guide-item" id="v20-4">
                     <summary>v20.4 <time class="release-date" datetime="2026-12-24">December 24, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Deep Scan for metadata</strong> : After a standard metadata scan, you can run Deep Scan to check for missing details. TorchPhoto automatically skips files it has already verified unless they have changed.</p>
@@ -183,7 +193,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-3" open>
+                <details class="guide-item" id="v20-3">
                     <summary>v20.3 <time class="release-date" datetime="2026-12-23">December 23, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Insights in the Timeline</strong> : Browse photos and videos by category, including screenshots, RAW files, and items with location data. You can also explore your library by camera, lens, focal length, resolution, and shooting settings.</p>
@@ -198,7 +208,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-2" open>
+                <details class="guide-item" id="v20-2">
                     <summary>v20.2 <time class="release-date" datetime="2026-12-20">December 20, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. More reliable loading over SMB</strong> : TorchPhoto now detects incomplete downloads from SMB servers, making photos and videos load more reliably.</p>
@@ -209,14 +219,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-1" open>
+                <details class="guide-item" id="v20-1">
                     <summary>v20.1 <time class="release-date" datetime="2026-12-18">December 18, 2026</time></summary>
                     <div class="guide-content">
                         <p>Bug fixes and usability improvements.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" id="v20-0" open>
+                <details class="guide-item" id="v20-0">
                     <summary>v20.0 <time class="release-date" datetime="2026-12-17">December 17, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. More efficient uploads</strong> : TorchPhoto makes fewer server requests and checks file information faster during uploads, especially in folders that already contain many files.</p>
@@ -229,7 +239,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v19-9" open>
+                <details class="guide-item" id="v19-9">
                     <summary>v19.9 <time class="release-date" datetime="2026-12-16">December 16, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Video thumbnails</strong> : We fixed an issue that caused thumbnail generation to take longer than expected for some small video files.</p>
@@ -250,7 +260,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v19-8" open>
+                <details class="guide-item" id="v19-8">
                     <summary>v19.8 <time class="release-date" datetime="2026-12-15">December 15, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Server and folder selection in Shortcuts</strong> : We fixed an issue that prevented some servers and folders from appearing in Shortcuts. Large lists now load faster and take less time to search.</p>
@@ -265,7 +275,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v19-7" open>
+                <details class="guide-item" id="v19-7">
                     <summary>v19.7 <time class="release-date" datetime="2026-12-13">December 13, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Faster thumbnail generation</strong> : TorchPhoto now generates thumbnails for large collections of photos and videos more efficiently by reducing repeated work and unnecessary server connections.</p>
@@ -280,7 +290,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v19-6" open>
+                <details class="guide-item" id="v19-6">
                     <summary>v19.6 <time class="release-date" datetime="2026-12-12">December 12, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Live Photo sharing and previews</strong> : With Video Pairing (PRO) on and your server online, TorchPhoto now tries to share each paired photo as a Live Photo. Share from the image viewer or select Live Photos and regular photos together. The share sheet shows a thumbnail and the item count. Some apps may receive only the still image.</p>
@@ -303,7 +313,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" id="v19-5" open>
+                <details class="guide-item" id="v19-5">
                     <summary>v19.5 <time class="release-date" datetime="2026-12-11">December 11, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Thumbnails for New Files (PRO)</strong> : Choose which server folders to check when TorchPhoto starts. The app generates missing previews for photos and videos in those folders without opening each one. Follow or stop the task from the server list, and choose whether it runs only on Wi-Fi.</p>
@@ -320,7 +330,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v19.4 <time class="release-date" datetime="2026-12-10">December 10, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. AirPlay and Chromecast playback</strong> : Switch between photos on your TV while staying connected. Supported videos on your NAS can start streaming before the full file downloads. Playback now starts more reliably, and seeking within longer videos is smoother. Casting ends when you leave the app or lock your screen, and continues when you briefly open Control Center or the AirPlay picker.</p>
@@ -333,7 +343,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v19.3 <time class="release-date" datetime="2026-12-09">December 9, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Video streaming</strong> : Improved video streaming from your server to reduce interruptions and resume playback sooner after you jump to a different point.</p>
@@ -344,7 +354,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v19.2 <time class="release-date" datetime="2026-12-08">December 8, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Folder caching</strong> : The folder browser saves more folder listings and prioritizes recently opened folders. Thumbnails appear faster when you revisit a folder, and the list updates when files are added or deleted.</p>
@@ -359,14 +369,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v19.1 <time class="release-date" datetime="2026-12-07">December 7, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v19.0 <time class="release-date" datetime="2026-12-05">December 5, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Server thumbnail settings</strong> : Long-press a server in the server list to show random thumbnails, hide them, or choose one photo from a folder on that server.</p>
@@ -377,7 +387,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.9 <time class="release-date" datetime="2026-12-04">December 4, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline position</strong> : The Timeline Viewer now keeps your place when you return from the Home Screen or Control Center. The date bar at the top also stays steady as you return.</p>
@@ -394,7 +404,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.8 <time class="release-date" datetime="2026-12-03">December 3, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Live Photo downloads</strong> : When video pairing is enabled, supported photos downloaded from the image viewer can now be saved as Live Photos in the Photos app.</p>
@@ -417,7 +427,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.7 <time class="release-date" datetime="2026-12-02">December 2, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Continuous photo browsing</strong> : You can now swipe between the first and last photos in the image viewer for continuous browsing.</p>
@@ -434,7 +444,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.6 <time class="release-date" datetime="2026-12-01">December 1, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. PRO plan design</strong> : Updated the design of the PRO plan screen and the PRO plan button in Settings.</p>
@@ -449,28 +459,28 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.5 <time class="release-date" datetime="2026-11-30">November 30, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.4 <time class="release-date" datetime="2026-11-29">November 29, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.3 <time class="release-date" datetime="2026-11-26">November 26, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.2 <time class="release-date" datetime="2026-11-25">November 25, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Duplicate selection</strong> : Added Auto Select to Duplicate Photo Cleanup. Quickly select all but one photo in each group.</p>
@@ -487,7 +497,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.1 <time class="release-date" datetime="2026-11-24">November 24, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Duplicate Photo Cleanup</strong> : Review similar photos together and delete selected photos from your server along with their associated app data.</p>
@@ -502,7 +512,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v18.0 <time class="release-date" datetime="2026-11-23">November 23, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Slideshow transitions</strong> : Added more slideshow transition effects. Select multiple effects to enjoy different transitions as the slideshow plays.</p>
@@ -521,7 +531,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.9 <time class="release-date" datetime="2026-11-23">November 23, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Cellular prefetching</strong> : Added an option to prefetch photos over cellular data.</p>
@@ -544,14 +554,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.8 <time class="release-date" datetime="2026-11-19">November 19, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.7 <time class="release-date" datetime="2026-11-18">November 18, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Hotspot support</strong> : Wi-Fi Gallery now also supports hotspot connections.</p>
@@ -566,7 +576,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.6 <time class="release-date" datetime="2026-11-17">November 17, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Swipe transitions</strong> : Improved photo transitions so photos move smoothly with your finger as you swipe left or right.</p>
@@ -579,14 +589,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.5 <time class="release-date" datetime="2026-11-16">November 16, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.4 <time class="release-date" datetime="2026-11-15">November 15, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Photo Prefetch (PRO)</strong> : With “Auto-Load Original” enabled, you can preload the photos before and after the current photo over Wi-Fi for faster, smoother browsing.</p>
@@ -599,7 +609,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.3 <time class="release-date" datetime="2026-11-13">November 13, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Batch uploads</strong> : Optimized server connections for more efficient and reliable bulk uploads. These improvements also apply to uploads via Shortcuts.</p>
@@ -612,7 +622,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.2 <time class="release-date" datetime="2026-11-12">November 12, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SMB1 detection</strong> : Improved automatic protocol detection for SMB1 servers to retain the previously confirmed protocol when a server check temporarily fails.</p>
@@ -623,21 +633,21 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.1 <time class="release-date" datetime="2026-11-11">November 11, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v17.0 <time class="release-date" datetime="2026-11-10">November 10, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.9 <time class="release-date" datetime="2026-11-09">November 9, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Background uploads</strong> : Added support for background uploads on iOS 26 and later, with upload progress shown in the Dynamic Island on supported devices.</p>
@@ -650,7 +660,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.8 <time class="release-date" datetime="2026-11-06">November 6, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Connection screens</strong> : Added a glass-style design to the server connection method dialog and cards on the local network discovery screen.</p>
@@ -661,7 +671,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.7 <time class="release-date" datetime="2026-11-05">November 5, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SFTP stability</strong> : Fixed a crash that could occur while handling SFTP connections.</p>
@@ -674,21 +684,21 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.6 <time class="release-date" datetime="2026-11-04">November 4, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.5 <time class="release-date" datetime="2026-11-03">November 3, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed various bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.4 <time class="release-date" datetime="2026-11-02">November 2, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SMB1 support</strong> : Added support for SMB1, expanding compatibility with older NAS and network storage devices.</p>
@@ -703,7 +713,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.3 <time class="release-date" datetime="2026-11-01">November 1, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Shortcut upload destination</strong> : Fixed an issue where uploads through Shortcuts could be saved to a different folder than the one selected.</p>
@@ -718,7 +728,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.2 <time class="release-date" datetime="2026-10-29">October 29, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Liquid Glass</strong> : Extended Liquid Glass styling to more screens.</p>
@@ -733,7 +743,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.1 <time class="release-date" datetime="2026-10-28">October 28, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Liquid Glass</strong> : Applied Liquid Glass styling to key screens throughout the app.</p>
@@ -748,7 +758,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v16.0 <time class="release-date" datetime="2026-10-27">October 27, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Original photo countdown</strong> : Added a countdown for original photo downloads. Choose a delay of 0–5 seconds and swipe between photos during the countdown.</p>
@@ -761,7 +771,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.9 <time class="release-date" datetime="2026-10-26">October 26, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SFTP authentication</strong> : Added support for additional SFTP authentication methods, including ECDSA private keys and one-time passwords (OTP).</p>
@@ -774,7 +784,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.8 <time class="release-date" datetime="2026-10-25">October 25, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Server setup</strong> : Fixed connection issues that could occur when adding a server.</p>
@@ -783,7 +793,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.7 <time class="release-date" datetime="2026-10-24">October 24, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Server connection checks</strong> : TorchPhoto checks the connection and folder access before you save a new or edited FTP, SFTP, SMB, or WebDAV server.</p>
@@ -796,7 +806,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.6 <time class="release-date" datetime="2026-10-23">October 23, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Subfolder thumbnails (PRO)</strong> : Open the … menu in a folder and choose “Generate All Thumbnails” to generate thumbnails for the current folder and all its subfolders. This feature is available in online mode.</p>
@@ -805,14 +815,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.5 <time class="release-date" datetime="2026-10-22">October 22, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Performance and stability</strong> : We've fixed reported issues and improved the app's performance and stability. We'll continue to address any issues or critical errors promptly with updates.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.4 <time class="release-date" datetime="2026-10-21">October 21, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. First slideshow photo</strong> : Improved original photo loading for the first slide, reducing cases where the slideshow advances before the original image appears.</p>
@@ -831,14 +841,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.3 <time class="release-date" datetime="2026-10-19">October 19, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed other bugs and improved overall usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.2 <time class="release-date" datetime="2026-10-13">October 13, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Settings layout</strong> : The settings screen has a cleaner layout. Expand or collapse sections individually or all at once, and your choices are saved.</p>
@@ -863,7 +873,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.1 <time class="release-date" datetime="2026-10-10">October 10, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Original photos over Wi-Fi</strong> : Improved the reliability of automatically loading original photos over Wi-Fi.</p>
@@ -878,7 +888,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v15.0 <time class="release-date" datetime="2026-10-05">October 5, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Upload calendar</strong> : Added a monthly calendar to the upload log so you can view successful upload counts by date.</p>
@@ -891,14 +901,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.9 <time class="release-date" datetime="2026-10-03">October 3, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.8 <time class="release-date" datetime="2026-10-01">October 1, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Server backup and restore</strong> : You can now choose your device or a saved server when backing up and restoring. Select a destination folder on the server or create a new one. We’ve strengthened transfer completion checks and file validation, with clear error messages when a connection fails or the server stops responding. The existing .tpb backup format remains unchanged.</p>
@@ -915,7 +925,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.7 <time class="release-date" datetime="2026-09-29">September 29, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Offline mode loading</strong> : Fixed an issue that caused long loading times when entering offline mode.</p>
@@ -924,7 +934,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.6 <time class="release-date" datetime="2026-09-28">September 28, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. WebDAV settings</strong> : Fixed an issue where HTTPS WebDAV servers appeared as HTTP when editing their settings.</p>
@@ -949,7 +959,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.5 <time class="release-date" datetime="2026-09-23">September 23, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Memories slideshows</strong> : You can now enjoy photos from a selected country as a slideshow in Memories. The Memories screen now shows all memories when you first open it.</p>
@@ -958,14 +968,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.4 <time class="release-date" datetime="2026-09-19">September 19, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.3 <time class="release-date" datetime="2026-09-15">September 15, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline search (PRO)</strong> : PRO users can now start a timeline search directly from the server list using the text they’ve entered. Find photos and videos by file name or metadata.</p>
@@ -982,7 +992,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.2 <time class="release-date" datetime="2026-09-12">September 12, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Memories</strong> : TorchPhoto 14.2 introduces Memories, a new way to rediscover your photos and videos. Photos and videos are automatically organized into meaningful periods using their capture dates and locations. Select your country of residence to separate everyday moments from visited countries, then explore collections by country, larger region, and season. Seasonal groupings account for the Northern and Southern Hemispheres, while tropical or uncertain locations use date ranges. You can also revisit “One Year Ago Today,” “On This Day,” and “Around This Time.”.</p>
@@ -997,28 +1007,28 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.1 <time class="release-date" datetime="2026-09-06">September 6, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed additional bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v14.0 <time class="release-date" datetime="2026-08-29">August 29, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed additional bugs and improved usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.9 <time class="release-date" datetime="2026-08-28">August 28, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Fixed other bugs and improved overall usability.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.8 <time class="release-date" datetime="2026-08-27">August 27, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Search stability</strong> : Fixed an issue that could cause the app to close when editing or removing Timeline search conditions.</p>
@@ -1035,7 +1045,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.7 <time class="release-date" datetime="2026-08-26">August 26, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline search shortcuts</strong> : Improved Timeline search results so you can press and hold a date or map in Time Map Stamp to jump directly to that date or location.</p>
@@ -1048,7 +1058,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.6 <time class="release-date" datetime="2026-08-25">August 25, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline Search</strong> : You can now search by file name as well as photo and video metadata, including EXIF and IPTC.</p>
@@ -1073,7 +1083,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.5 <time class="release-date" datetime="2026-08-21">August 21, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Date navigation</strong> : Updated long-pressing the date or time in a timeline item's timestamp to open the corresponding date view. (PRO).</p>
@@ -1088,7 +1098,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.4 <time class="release-date" datetime="2026-08-20">August 20, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timestamp controls</strong> : Tap the timestamp to hide it, then tap the lower area of the screen to show it again. Its visibility remains unchanged as you swipe between photos and videos, and it no longer disappears automatically.</p>
@@ -1105,7 +1115,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.3 <time class="release-date" datetime="2026-08-19">August 19, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline performance</strong> : Improved Timeline Viewer loading speed and reduced stuttering when scrolling through large photo libraries.</p>
@@ -1126,7 +1136,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.2 <time class="release-date" datetime="2026-08-18">August 18, 2026</time></summary>
                     <div class="guide-content">
                         <p style="color: red;"><strong>1. FTP and WebDAV thumbnails</strong> : Fixed an issue where thumbnail generation could stop after processing only a few items on FTP and WebDAV servers.</p>
@@ -1149,7 +1159,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.1 <time class="release-date" datetime="2026-08-17">August 17, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline stability</strong> : Fixed blank screens when switching between Year, Month, and Day views in the location timeline, as well as crashes when opening Timeline Viewer.</p>
@@ -1174,7 +1184,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v13.0 <time class="release-date" datetime="2026-08-16">August 16, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. IPTC metadata</strong> : Added IPTC metadata support with customizable field visibility and ordering alongside EXIF data.</p>
@@ -1187,7 +1197,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.9 <time class="release-date" datetime="2026-08-15">August 15, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. TimeMapStamp shortcuts (PRO)</strong> : Tap the date in TimeMapStamp to open the corresponding daily timeline, or tap the map to open the location page for that place.</p>
@@ -1202,7 +1212,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.8 <time class="release-date" datetime="2026-08-14">August 14, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline grouping</strong> : Photos and videos are now organized more accurately by year, month, and day. Tap the date at the top to quickly navigate to years, months, and dates that contain actual items.</p>
@@ -1215,7 +1225,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.7 <time class="release-date" datetime="2026-08-13">August 13, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Timeline Viewer (PRO)</strong> : View thumbnails from all registered servers on one screen without opening each folder, grouped by day, month, or year based on the original capture date.</p>
@@ -1228,7 +1238,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.6 <time class="release-date" datetime="2026-08-12">August 12, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Backup format</strong> : Backups are now created as a single file and can be restored on another device. Backups created using the previous method can still be restored.</p>
@@ -1239,7 +1249,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.5 <time class="release-date" datetime="2026-08-11">August 11, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Upload order</strong> : Photos are now uploaded from the oldest capture date first, while items selected from the Files app retain the order chosen by the user.</p>
@@ -1258,7 +1268,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.4 <time class="release-date" datetime="2026-08-11">August 11, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SMB stability</strong> : Based on received crash reports, we fixed a crash affecting the SMB protocol and improved stability.</p>
@@ -1269,7 +1279,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.3 <time class="release-date" datetime="2026-08-05">August 5, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. SFTP streaming</strong> : Fixed an issue where SFTP videos fell back to full downloads, improving streaming playback.</p>
@@ -1282,14 +1292,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.2 <time class="release-date" datetime="2026-08-04">August 4, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>Interface fixes</strong> : Fixed other bugs and improved the user interface.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.1 <time class="release-date" datetime="2026-08-03">August 3, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Photo and video captions</strong> : You can now add or edit captions for individual items in Metadata. Saved captions appear as text at the top center of the viewer.</p>
@@ -1302,7 +1312,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v12.0 <time class="release-date" datetime="2026-07-30">July 30, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Media format support</strong> : TorchPhoto now supports additional image and video formats.<br>Previously supported formats: jpg, jpeg, png, gif, bmp, tif, tiff, heic, heif, webp, avif, raw, dng, mp4, mov, m4v, 3gp, 3g2, mpg, mpeg, m2v, webm.<br>Newly added formats:<br>Images: jpe, jfif, apng, dib, hif, jxl, jp2, j2k, jpf, jpx, psd, psb, exr, tga, targa, hdr, pic, ico, cur, svg, dds, ppm, pgm, pbm, pnm, crw, srf, sr2, rwl, 3fr, mef, mos, kdc, dcr, erf, x3f, iiq<br>Videos: mkv, avi, qt, ts, mts, m2ts, m1v, mxf, wmv, asf, flv, f4v, vob, ogv, rm, rmvb, divx, xvid, mod, tod, dv, mjpeg, mjpg, y4m, hevc, h265, h264, avc</p>
@@ -1313,7 +1323,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.9 <time class="release-date" datetime="2026-07-29">July 29, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Favorites slideshows</strong> : Improved the Favorites experience and added slideshows for favorite items.</p>
@@ -1324,7 +1334,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.8 <time class="release-date" datetime="2026-07-28">July 28, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Offline Thumbnail Enhancement</strong> : When your server is powered off or the internet is unavailable, TorchPhoto can enhance lower-quality cached thumbnails directly on your device, making Offline Mode more useful for browsing prepared memories anywhere.</p>
@@ -1335,7 +1345,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.7 <time class="release-date" datetime="2026-07-27">July 27, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. Uploads from Files</strong> : Long-press the Photo Selection button to open the Files app. You can select and upload supported photos and videos from external storage and removable drives.</p>
@@ -1346,7 +1356,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.6 <time class="release-date" datetime="2026-07-24">July 24, 2026</time></summary>
                     <div class="guide-content">
                         <p><strong>1. HDR viewing</strong> : HDR viewing support has been added.</p>
@@ -1361,7 +1371,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.5</summary>
                     <div class="guide-content">
                         <p><strong>1. Sun and moon information</strong> : Timestamp now shows sunrise, sunset, and moon phase information. Each feature can be turned on or off separately.</p>
@@ -1370,14 +1380,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.4</summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Improved usability and fixed other bugs.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.3</summary>
                     <div class="guide-content">
                         <p><strong>1. Thumbnail quality</strong> : Added an option to independently enable or disable quality enhancement for thumbnails without affecting original image enhancement.</p>
@@ -1388,7 +1398,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.2</summary>
                     <div class="guide-content">
                         <p><strong>1. Original photo enhancement</strong> : Automatic preview quality enhancement now also works with original photos. When you zoom an original photo beyond a certain level, lightweight AI deep-learning noise reduction and automatic quality enhancement are applied and overlaid smoothly. All photos are processed locally on your device and are never sent externally.</p>
@@ -1403,7 +1413,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.1</summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Improved usability and fixed other bugs.</p>
@@ -1411,14 +1421,14 @@
                 </details>
 
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v11.0</summary>
                     <div class="guide-content">
                         <p><strong>Thumbnail enhancement</strong> : Thumbnail previews have been improved. A new option uses image-enhancement technology to make low-quality thumbnails clearer and easier to view. It works offline and can be turned on or off anytime in Settings.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.9</summary>
                     <div class="guide-content">
                         <p><strong>1. Upload date ranges</strong> : Added a custom date range option. Weekly and monthly quick selections now show the selected period.</p>
@@ -1433,14 +1443,14 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.8</summary>
                     <div class="guide-content">
                         <p><strong>Maintenance</strong> : Improved usability and fixed other bugs.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.7</summary>
                     <div class="guide-content">
                         <p><strong>1. Video streaming</strong> : Video streaming playback has been added for SFTP, SMB, and WebDAV, with autoplay controlled by the original auto-load and cellular data settings, plus metadata viewing and download-to-share support for streaming videos.</p>
@@ -1455,21 +1465,21 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.6</summary>
                     <div class="guide-content">
                         <p><strong>WebDAV thumbnails and interface fixes</strong> : Improved usability, updated the UI, and fixed other bugs. Fixed an issue where thumbnails for large video items on WebDAV were not generated and were treated as failures.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.5</summary>
                     <div class="guide-content">
                         <p><strong>Interface fixes</strong> : Improved usability, updated the UI, and fixed other bugs.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.4</summary>
                     <div class="guide-content">
                         <p><strong>1. Server color tags</strong> : Improved the server color tag feature.</p>
@@ -1478,7 +1488,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.3</summary>
                     <div class="guide-content">
                         <p><strong>1. Wi-Fi Gallery performance</strong> : Improved large photo browsing and thumbnail display performance in Wi-Fi Local Gallery.</p>
@@ -1489,7 +1499,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.2</summary>
                     <div class="guide-content">
                         <p><strong>1. Uploaded thumbnails</strong> : Fixed an issue where thumbnails did not appear immediately in the directory viewer after uploading files within a folder.</p>
@@ -1498,7 +1508,7 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.1</summary>
                     <div class="guide-content">
                         <p><strong>1. Large video placeholders</strong> : Improved an issue where Skip thumbnails for large videos could be deleted automatically.</p>
@@ -1521,21 +1531,21 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v10.0</summary>
                     <div class="guide-content">
                         <p><strong>Server protocols</strong> : Added SFTP, SMB, and WebDAV support alongside FTP, so you can choose the connection method that fits your NAS or personal server. Browsing, uploads, backup, and Shortcuts workflows now reflect the expanded server options.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v6.6</summary>
                     <div class="guide-content">
                         <p><strong>Folder covers</strong> : Folders with thumbnails now show a cover image, making photo folders easier to recognize.</p>
                     </div>
                 </details>
 			
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v6.5</summary>
                     <div class="guide-content">
                         <p><strong>1. Large file transfers</strong> : Improved reliability for large file uploads and downloads.</p>
@@ -1560,21 +1570,21 @@
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v6.4</summary>
                     <div class="guide-content">
                         <p><strong>Server health and offline mode</strong> : Enhanced the server health check feature and improved errors that may occur in offline mode.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v6.3</summary>
                     <div class="guide-content">
                         <p><strong>Upload thumbnails</strong> : Fixed an issue where thumbnails were not generated during uploads and Shortcuts automatic backups.</p>
                     </div>
                 </details>
 
-                <details class="guide-item" open>
+                <details class="guide-item">
                     <summary>v6.2</summary>
                     <div class="guide-content">
                         <p><strong>1. Offline detection</strong> : Improved the reliability of offline mode detection.</p>
@@ -2210,7 +2220,57 @@
 
         const updateItems = document.querySelectorAll('.guide-list .guide-item');
 
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+        function enableReleaseMotion(item) {
+            const summary = item.querySelector('summary');
+            const content = item.querySelector('.guide-content');
+            if (!summary || !content || !item.animate) return;
+
+            let panel;
+            let motion;
+            summary.addEventListener('click', event => {
+                if (event.defaultPrevented || (reduceMotion.matches && !motion)) return;
+                event.preventDefault();
+
+                if (!panel) {
+                    panel = document.createElement('div');
+                    panel.className = 'release-panel';
+                    content.before(panel);
+                    panel.append(content);
+                }
+
+                const opening = !item.open || item.classList.contains('is-closing');
+                const current = getComputedStyle(panel);
+                const start = item.open
+                    ? { height: current.height, opacity: current.opacity }
+                    : { height: '0px', opacity: 0 };
+
+                if (motion) motion.cancel();
+                item.classList.toggle('is-closing', !opening);
+                item.open = true;
+                const end = opening
+                    ? { height: getComputedStyle(panel).height, opacity: 1 }
+                    : { height: '0px', opacity: 0 };
+
+                const transition = panel.animate([start, end], {
+                    duration: reduceMotion.matches ? 0 : (opening ? 320 : 250),
+                    easing: opening ? 'cubic-bezier(.22, 1, .36, 1)' : 'cubic-bezier(.4, 0, .2, 1)',
+                    fill: 'both'
+                });
+                motion = transition;
+                transition.onfinish = () => {
+                    if (motion !== transition) return;
+                    item.open = opening;
+                    item.classList.remove('is-closing');
+                    transition.cancel();
+                    motion = null;
+                };
+            });
+        }
+
         updateItems.forEach((item, index) => {
+            enableReleaseMotion(item);
             item.classList.add('update-reveal');
             item.style.setProperty('--update-delay', `${Math.min(index, 8) * 55}ms`);
         });
