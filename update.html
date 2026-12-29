@@ -45,11 +45,18 @@
             color: #53647a;
         }
         .update-page-body .review-status {
-            color: #154fa8;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #26354b;
             font-weight: 600;
-            border-radius: 999px;
-            background: #e7f1ff;
-            padding: 3px 11px;
+        }
+        .update-page-body .review-status::before {
+            content: "";
+            flex: 0 0 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #176ee4;
         }
         @media (max-width: 420px) {
             .update-page-body .release-date,
@@ -92,7 +99,7 @@
             <div class="guide-list">
 
                 <details class="guide-item" id="v20-7" open>
-                    <summary>v20.7 <span class="review-status">In Review</span></summary>
+                    <summary>v20.7 <span class="review-status">In Development</span></summary>
                     <div class="guide-content">
                         <p><strong>1. More accurate metadata search</strong> : Improved Timeline search accuracy for IPTC keywords, capture dates and times, exposure modes, focal lengths, resolutions, and video durations. Fixed an issue where some photos could be missing from search results after their metadata was updated.</p>
 
