@@ -15,11 +15,11 @@
     <meta name="twitter:title" content="TorchPhoto Q&amp;A">
     <meta name="twitter:description" content="Find answers about TorchPhoto timelines, metadata, diagnostics, servers, thumbnails, and more.">
     <meta name="twitter:image" content="https://torchphoto.com/main.jpg">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=support-heading-208">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 	<link rel="icon" type="image/png" href="logo.png">
 </head>
-<body class="subpage-body">
+<body class="subpage-body support-doc">
     <nav>
         <div class="container">
             <div class="logo">
@@ -59,7 +59,15 @@
                 <details class="guide-item">
                     <summary>Where can I ask new questions or get in touch?</summary>
                     <div class="guide-content">
-                        <p>Please email us at <a href="mailto:teamtorchphoto@gmail.com"><b>teamtorchphoto@gmail.com</b></a>, and we will review it and reply as soon as possible.</p>
+                        <p>Tap <b>Contact Us</b> at the bottom of Settings to ask a question without attaching a diagnostic report. You can also email us at <a href="mailto:teamtorchphoto@gmail.com"><b>teamtorchphoto@gmail.com</b></a>, and we will review it and reply as soon as possible.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="settings-and-updates">
+                    <summary>Where can I find Settings and check for updates?</summary>
+                    <div class="guide-content">
+                        <p>Once you’ve added a server, tap <b>More (…)</b> at the top right of the server list. Choose <b>Settings</b> or <b>Check for Updates</b>. When TorchPhoto finds a newer version, the update button shows its version number. Tap it to open the App Store.</p>
+                        <p>If the list is empty, tap <b>+</b> to add your first server. You can also open <b>Settings</b> from the menu inside a server folder.</p>
                     </div>
                 </details>
 				
@@ -105,8 +113,9 @@
                 <details class="guide-item">
                     <summary>What file extensions are supported?</summary>
                     <div class="guide-content">
-                        <p>Supports formats natively recognized by the iOS Photos app, photos and videos captured with the camera, and a wide range of specialized image and video file extensions.</p>
-						<br><p><b>jpg, jpeg, png, gif, bmp, tif, tiff, heic, heif, webp, avif, raw, dng, mp4, mov, m4v, 3gp, 3g2, mpg, mpeg, m2v, webm, jpe, jfif, apng, dib, hif, jxl, jp2, j2k, jpf, jpx, psd, psb, exr, tga, targa, hdr, pic, ico, cur, svg, dds, ppm, pgm, pbm, pnm, crw, srf, sr2, rwl, 3fr, mef, mos, kdc, dcr, erf, x3f, iiq, mkv, avi, qt, ts, mts, m2ts, m1v, mxf, wmv, asf, flv, f4v, vob, ogv, rm, rmvb, divx, xvid, mod, tod, dv, mjpeg, mjpg, y4m, hevc, h265, h264, avc</b></p>
+                        <p>TorchPhoto recognizes the following file extensions when browsing folders. Whether a particular file opens depends on its encoding and the decoders available on your device.</p>
+                        <p><b>Photos and images</b><br>jpg, jpeg, jpe, jfif, png, apng, gif, bmp, dib, tif, tiff, heic, heif, hif, webp, avif, jxl, jp2, j2k, jpf, jpx, psd, psb, exr, tga, targa, ico, cur, svg, dds, hdr, pic, ppm, pgm, pbm, pnm, raw, dng, cr2, cr3, crw, nef, nrw, arw, srf, sr2, raf, orf, rw2, rwl, pef, srw, 3fr, mef, mos, kdc, dcr, erf, x3f, iiq</p>
+                        <p><b>Videos</b><br>mp4, mov, m4v, 3gp, 3g2, mpg, mpeg, m2v, webm, mkv, avi, qt, ts, mts, m2ts, m1v, wmv, asf, flv, f4v, vob, ogv, mxf, rm, rmvb, divx, xvid, mod, tod, dv, mjpeg, mjpg, y4m, hevc, h265, h264, avc</p>
                     </div>
                 </details>
 				
@@ -129,14 +138,14 @@
                 <details class="guide-item">
                     <summary>Can user-generated thumbnail cache be deleted automatically?</summary>
                     <div class="guide-content">
-                        <p>User-generated thumbnails are now stored locally on the iOS device as app data instead of temporary cache files. <b>This prevents TorchPhoto thumbnails from being automatically removed by iOS storage cleanup.</b> When launching the latest version, TorchPhoto will automatically migrate existing thumbnail data from the previous cache location to the new app data location. You can still use the Backup & Restore feature in Settings to move or recover thumbnail data when needed.</p>
+                        <p>TorchPhoto keeps generated thumbnails in app storage. If you reach your thumbnail cache limit, older previews may be removed to make room for new ones. Clearing the thumbnail cache leaves your server files and saved Torch Storage originals intact.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why can Database Optimization appear on the server list?</summary>
                     <div class="guide-content">
-                        <p>After updating to the latest version, TorchPhoto may migrate existing local index data to a more efficient database format when you open the server list. This one-time optimization helps the app find thumbnail and timeline information more efficiently. After the migration completes successfully, it does not run again. If the app closes before completion, TorchPhoto can safely continue the remaining work the next time you open the server list. The process affects only TorchPhoto's local app data and does not modify original files on your server.</p>
+                        <p>After an update, you may see <b>Database Optimization</b> while TorchPhoto prepares your library. Let it finish. If you close the app, the work can continue when you return to the server list. Your server files stay unchanged.</p>
                     </div>
                 </details>
 
@@ -182,11 +191,19 @@
                     </div>
                 </details>
 
+                <details class="guide-item" id="video-subtitles">
+                    <summary>How do I keep subtitles off when I open another video?</summary>
+                    <div class="guide-content">
+                        <p>Tap the video to show the controls. Open <b>More (…)</b> at the top and select <b>Disable Subtitles</b>. A checkmark means the setting is on. TorchPhoto remembers it for future videos. Tap it again to allow subtitles.</p>
+                        <p>Text embedded directly in the video image cannot be turned off.</p>
+                    </div>
+                </details>
+
                 <details class="guide-item" id="airplay-google-cast">
                     <summary>How do I cast photos and videos with AirPlay or Google Cast?</summary>
                     <div class="guide-content">
-                        <p>Starting in TorchPhoto 19.3, you can cast to a compatible TV, monitor, or other device on the same local network as your iPhone or iPad.</p>
-                        <p>Open a photo or video and tap the screen to show the viewer controls. Tap <b>Cast</b> in the bottom toolbar of the photo viewer or near the top left of the video viewer. Choose <b>AirPlay</b> or <b>Google Cast</b>, then select the device you want to use.</p>
+                        <p>Connect your iPhone or iPad and the receiving device to the same local network. Tap the photo or video to show the viewer controls.</p>
+                        <p>For photos, tap <b>Cast</b> in the bottom toolbar. For videos, open <b>More (…)</b> at the top and tap <b>Cast</b>. Choose <b>AirPlay</b> or <b>Google Cast</b>, then select your device.</p>
                     </div>
                 </details>
 
@@ -209,9 +226,7 @@
                 <details class="guide-item" id="natural-name-sorting">
                     <summary>How are numbers in filenames sorted?</summary>
                     <div class="guide-content">
-                        <p>Choose <b>Name</b> and ascending order in the directory’s sort menu. Numeric parts of names are compared as numbers, so files appear as <code>1.jpg, 2.jpg, 3.jpg, 10.jpg</code> rather than <code>1.jpg, 10.jpg, 2.jpg, 3.jpg</code>.</p>
-                        <p>The same applies to names such as <code>Torch1.jpg, Torch2.jpg, Torch10.jpg</code>. Names with leading zeros, such as <code>Torch01.jpg, Torch02.jpg, Torch03.jpg</code>, also sort naturally. You do not need to rename files just to add leading zeros.</p>
-                        <p>This describes name sorting within the displayed groups. Choosing Date or Size still sorts by that value.</p>
+                        <p>Choose <b>Name</b> and ascending order. For example, you’ll see <b>1.jpg</b>, <b>2.jpg</b>, <b>3.jpg</b>, then <b>10.jpg</b>.</p>
                     </div>
                 </details>
 
@@ -266,14 +281,14 @@
                 <details class="guide-item">
                     <summary>What is Timeline Viewer?</summary>
                     <div class="guide-content">
-                        <p>Timeline Viewer is a thumbnail-based gallery that brings together generated thumbnails from your registered servers. It lets you browse them by <b>Year</b>, <b>Month</b>, <b>Day</b>, or <b>Location</b> without navigating each server folder separately.</p>
+                        <p><b>Timeline Viewer</b> (PRO) brings together generated thumbnails from your registered servers. Browse by year, month, day, or location. Open <b>Insights</b> to explore your library by camera, lens, file type, or server protocol.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>How do I open Timeline Viewer?</summary>
                     <div class="guide-content">
-                        <p>Tap the Timeline Viewer button on the server list. Tap once to browse your timeline. Press and hold to open Metadata Scan.</p>
+                        <p>With PRO and at least one server added, tap <b>Timeline Viewer</b> at the bottom left of the server list to browse your library. Press and hold the same button to start <b>Metadata Scan</b>.</p>
                     </div>
                 </details>
 
@@ -282,15 +297,15 @@
                     <div class="guide-content">
                         <p>Touch and hold a photo to enter selection mode. Tap other items to select or deselect them, or drag across the thumbnails to select several at once. You can select <b>up to 100 items</b> at a time.</p>
                         <p>This works in the photo lists for <b>Year, Month, Day, Location, Search, and Memories</b>. In Location view, open a location group first to see its photo list.</p>
-                        <p>The bottom bar shows the selected count, followed by <b>Share</b>, <b>Delete</b>, and <b>X</b>. Tap X to leave selection mode without sharing or deleting anything.</p>
+                        <p>The bottom bar shows the selected count and controls for <b>Save</b> (down arrow), <b>Share</b>, <b>Delete</b>, and <b>X</b>. Save sends the selection to the Photos app. To add items to Torch Storage, select them in a folder. Tap X to leave selection mode without sharing or deleting anything.</p>
                     </div>
                 </details>
 
                 <details class="guide-item" id="timeline-multiple-sharing">
                     <summary>Can I share several timeline photos together, including when offline?</summary>
                     <div class="guide-content">
-                        <p>Yes. Select up to <b>100 items</b> and tap <b>Share</b> in the bottom bar. For items on reachable servers, TorchPhoto downloads the originals and prepares them together for the iOS share sheet. A progress counter shows how many items are ready; tap X during preparation if you want to cancel.</p>
-                        <p>If any selected items are offline, a popup explains that <b>those items will be shared as thumbnails instead of originals</b>. Confirm to continue. When the selection includes both online and offline items, reachable items use their originals and offline items use their saved thumbnails.</p>
+                        <p>Yes. Select up to <b>100 items</b> and tap <b>Share</b>. TorchPhoto uses originals saved in Torch Storage when available, even offline. For other items, it retrieves the originals from reachable servers.</p>
+                        <p>If an offline item has no saved original, TorchPhoto asks before sharing its thumbnail. You can mix saved originals and thumbnails in one selection. Tap <b>X</b> during preparation to cancel.</p>
                     </div>
                 </details>
 
@@ -361,10 +376,18 @@
                     </div>
                 </details>
 
+                <details class="guide-item" id="timeline-search-date">
+                    <summary>How do I filter Timeline Search results by year, month, or day?</summary>
+                    <div class="guide-content">
+                        <p>Tap the calendar next to the results. Choose a year and tap <b>All</b> for the entire year, or select a month and tap <b>All</b> for that month. Choose a specific day to see only matches from that day.</p>
+                        <p>Tap the selected date beside the results to clear the date filter and return to your original matches. In the regular timeline, tapping the date heading jumps to a date without filtering your library.</p>
+                    </div>
+                </details>
+
                 <details class="guide-item">
                     <summary>Why did an item move to a different place in the timeline?</summary>
                     <div class="guide-content">
-                        <p>An older thumbnail may initially be arranged by its file modification date. After thumbnail regeneration or Metadata Scan verifies its original capture date, Timeline Viewer rebuilds the relevant data and places the item at the correct capture date and time.</p>
+                        <p>A photo may move to its capture date after a scan. When the capture date is missing, the timeline shows the file under its modification date.</p>
                     </div>
                 </details>
 
@@ -378,8 +401,8 @@
                 <details class="guide-item">
                     <summary>Can I browse Timeline Viewer when a server is offline?</summary>
                     <div class="guide-content">
-                        <p>Generated thumbnails and the local timeline catalog allow the gallery to remain useful when the original server is unavailable. Opening, saving, or sharing a full original still requires access to that server unless the original is already available locally.</p>
-                        <p>You can also select multiple items and share their saved thumbnails while offline. TorchPhoto shows a notice before proceeding; see <a href="#timeline-multiple-sharing">sharing selected timeline photos</a>.</p>
+                        <p>Yes. You can browse generated thumbnails offline. For full quality, save the originals in Torch Storage from a folder before going offline. The Timeline’s <b>Save</b> button copies items to Photos.</p>
+                        <p>If only a thumbnail is available offline, TorchPhoto asks before using that preview for saving or <a href="#timeline-multiple-sharing">sharing</a>.</p>
                     </div>
                 </details>
 
@@ -407,14 +430,14 @@
                 <details class="guide-item">
                     <summary>Is the Location map fully available offline?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto stores the indexed coordinates and generated thumbnails locally, so known location groups can still be prepared without reconnecting to every original. The map imagery itself is supplied by Apple MapKit and depends on the map tiles currently available to iOS; a complete offline map is therefore not guaranteed.</p>
+                        <p>You may still see photos grouped by location while offline. Some map details may be unavailable until you reconnect.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>How do I start Metadata Scan?</summary>
                     <div class="guide-content">
-                        <p>On the server list, press and hold the <b>Timeline Viewer</b> button. The <b>Metadata Scan</b> page opens, prepares the list of items with thumbnails, and starts scanning automatically. Keep the server accessible until the scan finishes.</p>
+                        <p>With PRO, press and hold <b>Timeline Viewer</b> at the bottom left of the server list. TorchPhoto prepares the list of items with thumbnails and starts scanning automatically. Keep your servers accessible until the scan finishes.</p>
                     </div>
                 </details>
 
@@ -435,14 +458,15 @@
                 <details class="guide-item">
                     <summary>Do newly generated thumbnails need a separate Metadata Scan?</summary>
                     <div class="guide-content">
-                        <p>Thumbnail generation saves available details such as capture dates and locations. If you can see a thumbnail but a keyword is missing from search results, run <b>Metadata Scan</b>. You can keep the existing thumbnail.</p>
+                        <p>Only if information you expect to find is missing. If a photo doesn’t appear in a keyword search, connect to the server, open the original, and try again. For multiple items, run <b>Metadata Scan</b>, then <b>Deep Scan</b> if offered.</p>
                     </div>
                 </details>
 
                 <details class="guide-item" id="deep-scan">
                     <summary>When should I use Deep Scan, and why is the button sometimes missing?</summary>
                     <div class="guide-content">
-                        <p>Use <b>Deep Scan</b> if a standard Metadata Scan leaves out details you expect to find, such as keywords. After a standard scan finishes, the button appears above <b>OK</b> only if some files need a closer check. TorchPhoto skips files it has already verified unless they have changed.</p>
+                        <p>Use <b>Deep Scan</b> when details such as keywords or camera information are still missing after a standard scan. The button appears above <b>OK</b> when there are eligible files left to check.</p>
+                        <p>You can stop and continue later. Some photos have no keywords or location information, even after a successful scan.</p>
                     </div>
                 </details>
 
@@ -456,28 +480,28 @@
                 <details class="guide-item" id="deep-scan-data">
                     <summary>How much data will Deep Scan use?</summary>
                     <div class="guide-content">
-                        <p>The sizes shown are the original file sizes. TorchPhoto reads only the parts it needs when the file format and server allow it. Some files require a full download, so Wi-Fi is a good choice for large collections. Both scans estimate the time remaining based on the current scanning speed.</p>
+                        <p>Check the total size shown before you start. Data use can be as high as the combined size of the selected files. For a large collection, use Wi-Fi and allow extra time, especially if you include videos.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
-                    <summary>Does Metadata Scan download the complete original?</summary>
+                    <summary>Should I start with Metadata Scan or Deep Scan?</summary>
                     <div class="guide-content">
-                        <p>Not by default. TorchPhoto first reads a limited part of the file. Photos are normally inspected from that partial data. Videos can keep metadata in different parts of the container, so TorchPhoto may also inspect another limited section when the protocol supports it. If required video metadata still cannot be confirmed, it can temporarily download the complete video for one deeper check and remove the temporary copy afterward.</p>
+                        <p>A standard scan is usually quicker and uses less data. Start there. If keywords or other details are still missing, choose <b>Deep Scan</b> on the completion screen when available.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
-                    <summary>Will the same video be downloaded in full on every Metadata Scan?</summary>
+                    <summary>Do I need to scan the same videos every time?</summary>
                     <div class="guide-content">
-                        <p>No. Once a complete video inspection finishes, TorchPhoto records that the deeper check was completed—even when the original genuinely has no capture date or GPS—so it does not repeatedly download that video in full. A communication failure can remain eligible for a later retry.</p>
+                        <p>No. If a scan was interrupted or a file has changed, you may need to check it again. Use Wi-Fi when scanning large videos.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Does Metadata Scan support videos as well as photos?</summary>
                     <div class="guide-content">
-                        <p>Yes. Both thumbnail-backed photos and videos are included. Some video containers store metadata differently, which is why a video may require a deeper inspection than a photo.</p>
+                        <p>Yes. Generate thumbnails for the photos and videos you want to scan first. If Deep Scan lists both types, turn on <b>Videos</b> to include them.</p>
                     </div>
                 </details>
 
@@ -512,21 +536,21 @@
                 <details class="guide-item">
                     <summary>Does Metadata Scan work with FTP, SFTP, SMB, and WebDAV?</summary>
                     <div class="guide-content">
-                        <p>Yes. The scan uses the connection path available for each registered protocol. Partial-read capabilities can differ between servers and protocols, so the internal retrieval method may vary, but the capture-date and GPS results are stored in the same local format.</p>
+                        <p>Yes. Connect to the server and make sure the items you want to scan have thumbnails in TorchPhoto.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
-                    <summary>What maintenance runs when Metadata Scan starts?</summary>
+                    <summary>What should I do while Metadata Scan is preparing?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto reconciles the local metadata index with existing thumbnails, removes metadata entries whose matching thumbnails no longer exist, clears outdated timeline catalog data, and rebuilds the timeline from the current results. This keeps the metadata index and thumbnails on the same lifecycle.</p>
+                        <p>Leave the scan screen open while TorchPhoto prepares your library. Large libraries can take a little longer. Scanning starts automatically.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Are timeline search and metadata records included in Backup &amp; Restore?</summary>
                     <div class="guide-content">
-                        <p>Yes. Supported metadata associated with the backed-up thumbnails is included so capture-date sorting, known locations, and metadata search can be restored with matching thumbnail data. Saved Timeline search presets are also included. The backup still does not contain your full-resolution originals.</p>
+                        <p>Yes. Supported metadata associated with the backed-up thumbnails is included so capture-date sorting, known locations, and metadata search can be restored with matching thumbnail data. Saved Timeline search presets are also included. If you have originals in Torch Storage, leave its checkbox selected to include saved copies for the chosen server. A backup does not download the rest of your server library.</p>
                     </div>
                 </details>
 
@@ -554,7 +578,7 @@
                 <details class="guide-item">
                     <summary>How do I add, edit, or remove a caption?</summary>
                     <div class="guide-content">
-                        <p>Open the photo or video, display its metadata details, and use the Caption section to add or edit your note. Captions are saved after surrounding blank spaces are removed. To remove an existing caption, clear its text and save.</p>
+                        <p>Open the item’s details and use <b>Caption</b> to add or edit a note. To remove it, clear the text and save.</p>
                     </div>
                 </details>
 
@@ -568,7 +592,7 @@
                 <details class="guide-item">
                     <summary>Does a caption change the original photo or video?</summary>
                     <div class="guide-content">
-                        <p>No. Captions are stored locally by TorchPhoto for the corresponding server and remote path. They are not written into the original file or its embedded metadata on your server. When you use the PRO thumbnail cache backup and restore feature, saved captions for that server are included with the backup.</p>
+                        <p>No. Your caption appears in TorchPhoto and leaves the original file unchanged. Captions are included when you back up that server with PRO.</p>
                     </div>
                 </details>
 
@@ -589,16 +613,16 @@
                 <details class="guide-item" id="wifi-only-upload">
                     <summary>How can I upload over Wi-Fi only?</summary>
                     <div class="guide-content">
-                        <p>On the <b>Upload</b> screen, turn on <b>Upload over Wi-Fi only</b>, below <b>Screenshot Upload</b>. This option is off by default.</p>
-                        <p>It applies to uploads from the Upload screen and to <a href="#upload-with-auto-detection">Upload with Auto Detection</a>. If Wi-Fi disconnects during an upload, reconnect to Wi-Fi before starting it again. Apple Shortcuts uploads use their own options. The <b>Allow Mobile Data</b> setting in Media Settings controls automatic original downloads in the viewer.</p>
-                        <p>To require Wi-Fi only for automatic detection and uploads started from its count, use the separate <b>Upload over Wi-Fi only</b> switch inside <b>Upload with Auto Detection</b>.</p>
+                        <p>Turn on <b>Upload over Wi-Fi only</b> on the Upload screen. This applies to manual uploads and <b>Upload with Auto Detection</b>. If Wi-Fi disconnects, reconnect before resuming.</p>
+                        <p>To restrict only automatic detection and uploads started from the count, leave the main switch off and enable the Wi-Fi switch inside <b>Upload with Auto Detection</b>. Either switch limits automatic detection to Wi-Fi.</p>
+                        <p><b>Shortcuts</b> can use cellular data regardless of these switches.</p>
                     </div>
                 </details>
 
                 <details class="guide-item" id="upload-with-auto-detection">
                     <summary>How do I set up Upload with Auto Detection? (PRO)</summary>
                     <div class="guide-content">
-                        <p>Open <b>Upload</b> and tap <b>Upload with Auto Detection</b> below <b>Upload over Wi-Fi only</b>. Tap <b>Add Folder</b> and choose a server, a destination folder, and a photo library album. You can add several of these combinations.</p>
+                        <p>Open <b>Upload</b> and tap <b>Upload with Auto Detection</b> below <b>Torch Storage</b>. Tap <b>Add Folder</b> and choose a server, a destination folder, and a photo library album. You can add several of these combinations.</p>
                         <p>The upload button on the server list shows the number of photos and videos waiting to be uploaded. Tap the number once to start uploading them without selecting each item. The ring shows progress as the count goes down. To stop an active upload, tap the button again and confirm.</p>
                     </div>
                 </details>
@@ -621,7 +645,8 @@
                 <details class="guide-item">
                     <summary>Can I download photos and videos from the server?</summary>
                     <div class="guide-content">
-                        <p>Yes. You can download photos and videos stored on the server to your iPhone or iPad.</p>
+                        <p>Yes. In a folder, select the items and tap <b>Save</b> to copy them to Photos. To keep full-quality copies inside TorchPhoto, choose <b>More (…) → Add to Torch Storage</b> instead.</p>
+                        <p>When viewing a single photo in an online folder, tap the down arrow. If prompted, choose <b>Save to Photos</b> or <b>Save to Torch Storage</b>.</p>
                     </div>
                 </details>
 
@@ -643,29 +668,28 @@
                 <details class="guide-item">
                     <summary>What is thumbnail generation?</summary>
                     <div class="guide-content">
-                        <p>Generating thumbnails in advance allows faster and lighter browsing even in large folders or on slow networks. With instant thumbnail generation, TorchPhoto can create quick previews by downloading only part of the original file first, which improves speed and storage efficiency without requiring full original downloads for every thumbnail.</p>
+                        <p>Thumbnails are small previews that help you browse photos and videos quickly. Generate them before you go offline. For full quality offline, save the originals in Torch Storage too.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What is the difference between Low, High, and Ultra for instant thumbnails?</summary>
                     <div class="guide-content">
-                        <p>Low prioritizes speed, so thumbnails can be generated as quickly as possible, but a small number of items may fail. High reads more source data to improve the success rate. Ultra reads the most source data and may take longer, but offers the best chance for difficult files. All three produce thumbnails with the same final dimensions and storage quality.</p>
-                        <p>If some items fail while using Low, try High and then Ultra. If thumbnails appear cropped or do not display correctly, turn off instant thumbnail generation and run thumbnail generation again to create TorchPhoto high-quality thumbnails. You can also keep instant thumbnail generation enabled and use the thumbnail improvement feature to replace selected instant thumbnails with high-quality thumbnails.</p>
+                        <p>Choose <b>Low</b> for speed. If some previews are missing, try <b>High</b> or <b>Ultra</b>. Ultra can take longer. To improve a specific preview, select the item and choose <b>Create Improved Thumbnails</b>.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What should I do if thumbnails do not display correctly or look cropped?</summary>
                     <div class="guide-content">
-                        <p>If an instant thumbnail failed to generate, try High and then Ultra. If a generated thumbnail appears cropped or does not display correctly, turn off instant thumbnail generation and run thumbnail generation again. TorchPhoto will then create a high-quality thumbnail. You can also keep instant thumbnail generation enabled and use the thumbnail improvement feature to replace selected instant thumbnails with high-quality thumbnails.</p>
+                        <p>For a missing instant thumbnail, try <b>High</b> or <b>Ultra</b>. If an existing preview looks cropped or incomplete, select it in its folder and choose <b>Create Improved Thumbnails</b> from the selection menu. This replaces the preview without changing the server original.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What should I do if there is a visible shift when a thumbnail switches to the original?</summary>
                     <div class="guide-content">
-                        <p>Instant thumbnails are created from partial image data or the file's original embedded image information, which may not reflect later edits. As a result, the thumbnail's crop or aspect ratio can occasionally differ from the original and cause a visible shift when the full image appears. To avoid this, use Thumbnail Improvement after creating the instant thumbnail, or turn off Instant Thumbnail Generation and create a TorchPhoto high-quality thumbnail instead. Either option will generate a thumbnail that matches the original more closely.</p>
+                        <p>If a preview looks different from the full photo, select the item in its folder and choose <b>Create Improved Thumbnails</b>. For future previews, you can turn off <b>Instant Thumbnail Generation</b> in Settings.</p>
                     </div>
                 </details>
 
@@ -679,7 +703,7 @@
                 <details class="guide-item">
                     <summary>How does two-step thumbnail generation work?</summary>
                     <div class="guide-content">
-                        <p>If instant thumbnail generation is enabled, TorchPhoto first creates fast, efficient preview thumbnails from partial original data. Later, you can select the items you want and improve them into TorchPhoto's standard high-quality thumbnails. This lets both Free and PRO users save storage and data first, then upgrade only the thumbnails that need clearer detail.</p>
+                        <p>Start with <b>Instant Thumbnail Generation</b> for quick previews. Then select any items that need more detail and choose <b>Create Improved Thumbnails</b>. You can do this with Free or PRO.</p>
                     </div>
                 </details>
 
@@ -695,6 +719,55 @@
                     <summary>Why do instant thumbnails look low quality in widgets?</summary>
                     <div class="guide-content">
                         <p>Instant thumbnails are optimized for speed and capacity savings, so they can look much lower quality in widget-style views. If you want to use specific items in widgets or slideshow-style displays, improve those selected thumbnails to TorchPhoto high-quality thumbnails first.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage">
+                    <summary>Can I view full-resolution photos offline without adding them to Photos?</summary>
+                    <div class="guide-content">
+                        <p>Yes. While connected, select items in a folder, tap <b>More (…) → Add to Torch Storage</b> and confirm. TorchPhoto stores the originals on this device. You can also save videos and paired Live Photos.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-filter">
+                    <summary>How can I find the items I saved in Torch Storage?</summary>
+                    <div class="guide-content">
+                        <p>Look for a blue icon in the lower-right corner of the thumbnail. Choose <b>View → Torch Storage</b> in a folder to show only saved items. You can combine this filter with photos only or videos only. For an overview by server and folder, open <b>Settings → Manage Torch Storage</b>.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-save">
+                    <summary>Why did Save put my selection in the Photos app?</summary>
+                    <div class="guide-content">
+                        <p>In selection mode, <b>Save</b> sends items to Photos. To keep originals inside TorchPhoto, select them in a folder and choose <b>More (…) → Add to Torch Storage</b>. You can view saved copies in the Timeline, but you can’t add them from Timeline selection mode.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-delete">
+                    <summary>Will clearing the thumbnail cache delete my saved originals?</summary>
+                    <div class="guide-content">
+                        <p>No. Torch Storage is separate from the thumbnail cache. To free space, go to <b>Settings → Manage Torch Storage</b> and remove the copies you no longer need. Removing a saved Live Photo also removes its local paired video. The original files stay on your server. <b>Delete Item</b> in a server folder deletes the server original.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-upload">
+                    <summary>Can I keep originals in Torch Storage as I upload them?</summary>
+                    <div class="guide-content">
+                        <p>Turn on <b>Torch Storage</b> on the Upload screen before uploading. New uploads can be saved locally without downloading them again. This also works with Upload with Auto Detection and both <a href="shortcuts.html">backup shortcuts</a>. Files skipped as duplicates are not added. Shortcuts can use cellular data.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-backup">
+                    <summary>How can I move saved originals to another device?</summary>
+                    <div class="guide-content">
+                        <p>Use <a href="#pro-backup-restore">Backup &amp; Restore (PRO)</a>. If Torch Storage contains files, its checkbox appears and is selected by default. Leave it checked to include saved originals for the server you choose. Register the same server on the other device, then restore the .tpb file. Repeat for other servers as needed.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="torch-storage-offline">
+                    <summary>What if the server copy is no longer available?</summary>
+                    <div class="guide-content">
+                        <p>Open <b>Settings → Manage Torch Storage</b> and look in the original server and folder. You can open files that were saved on this device even if the server is unavailable. A thumbnail alone cannot recover a missing original.</p>
                     </div>
                 </details>
 
@@ -754,7 +827,7 @@
                 <details class="guide-item" id="save-live-photo">
                     <summary>How can I save a Live Photo stored on the server?</summary>
                     <div class="guide-content">
-                        <p>With <b>Video Pairing</b> enabled in PRO and your server online, open the photo and tap <b>Save</b> (the down arrow) at the bottom of the image viewer. To save several photos, select them in a folder and tap <b>Save</b>. TorchPhoto tries to save each valid pair as a Live Photo in Photos.</p>
+                        <p>With <b>Video Pairing</b> enabled in PRO and your server online, open the photo and tap <b>Save</b> (the down arrow) at the bottom of the image viewer. Choose <b>Save to Photos</b> if prompted. To save several photos, select them in a folder and tap <b>Save</b>. TorchPhoto tries to save each valid pair as a Live Photo in Photos.</p>
                         <p>You can also press and hold the video in the pairing viewer and tap <b>Save Live Photo</b>.</p>
                     </div>
                 </details>
@@ -776,7 +849,7 @@
                 <details class="guide-item">
                     <summary>Are caches separated by server?</summary>
                     <div class="guide-content">
-                        <p>Yes. If the host and port combination is different, it is treated as a different server, and caches and browsing data are managed separately.</p>
+                        <p>Yes. When you connect to the same NAS in different ways, you may need to generate thumbnails separately for each connection.</p>
                     </div>
                 </details>
 
@@ -804,9 +877,9 @@
                     <summary>Should I choose Exact duplicates, Similar photos, or Burst shots?</summary>
                     <div class="guide-content">
                         <ul>
-                            <li><b>Exact duplicates</b> finds identical files even if their names differ. TorchPhoto downloads originals with matching file sizes to compare their contents. This can take longer and use more data.</li>
-                            <li><b>Similar photos</b> compares saved thumbnails. Use it to find photos that look alike, such as a full-size photo and a smaller copy.</li>
-                            <li><b>Burst shots</b> uses saved capture times and thumbnails to group similar shots taken within a few seconds of one another.</li>
+                            <li><b>Exact duplicates</b> finds identical files even if their names differ. This option can take longer and use more data.</li>
+                            <li><b>Similar photos</b> helps you find photos that look alike, such as a full-size photo and a smaller copy.</li>
+                            <li><b>Burst shots</b> groups similar photos taken just seconds apart.</li>
                         </ul>
                         <p>Two similar photos can capture different moments. Tap a photo to compare expressions or focus before deciding which one to keep.</p>
                     </div>
@@ -845,7 +918,7 @@
                     <div class="guide-content">
                         <p><b>Confirming Delete Selected removes the selected original photos from the server</b> along with their thumbnails and related app data. TorchPhoto can’t undo this. Scanning, using Auto Select, and opening Review are safe ways to inspect your choices.</p>
                         <p><b>Paired videos are kept by default.</b> If you use PRO with Video Pairing enabled and eligible videos are available, turn on <b>Delete paired videos</b> in Review to include them. Check the video filenames before confirming. Videos shared with a photo you keep are preserved.</p>
-                        <p>TorchPhoto checks the files on the server again before deletion and keeps at least one photo in each group. If a file has changed or the copy you plan to keep can’t be verified, TorchPhoto skips that deletion. You can continue reviewing the remaining groups.</p>
+                        <p>At least one photo stays in each group. Some files may be skipped if they change or become unavailable. Review the remaining groups before continuing.</p>
                     </div>
                 </details>
 
@@ -877,7 +950,8 @@
                 <details class="guide-item">
                     <summary>What is the difference between Free and PRO?</summary>
                     <div class="guide-content">
-                        <p>Free provides the core TorchPhoto experience, while PRO removes key limits for more comfortable browsing of larger libraries. Free can register 1 server and has up to 100MB of thumbnail cache, while PRO supports unlimited registered servers and unlimited thumbnail cache. PRO also includes video pairing, large video thumbnail generation, slideshow, and no time limit on thumbnail sharing.</p>
+                        <p><b>Free</b> supports one registered server, a 100 MB thumbnail cache, and up to 50 items per upload. You can save originals in Torch Storage. These copies use device storage separately from the thumbnail cache.</p>
+                        <p><b>PRO</b> removes those limits and adds Timeline Viewer, Video Pairing, Photo Prefetch, Backup &amp; Restore, Shortcuts uploads, Upload with Auto Detection, and Thumbnails for New Files. Available device space still limits local storage.</p>
                     </div>
                 </details>
 
@@ -898,7 +972,7 @@
                 <details class="guide-item">
                     <summary>Can I register the same server with more than one protocol?</summary>
                     <div class="guide-content">
-                        <p>Yes. For example, the same NAS can be registered once with SMB and again with WebDAV. TorchPhoto treats each protocol and port combination as a separate connection, so its browsing data and thumbnail cache remain separate.</p>
+                        <p>Yes. You can add the same NAS using both SMB and WebDAV. You may see the same photos twice when browsing across servers.</p>
                     </div>
                 </details>
 
@@ -954,21 +1028,21 @@
                 <details class="guide-item">
                     <summary>What happens if the server IP address or port changes?</summary>
                     <div class="guide-content">
-                        <p>Edit the saved server with the new address or port. Because the server identity has changed, previously generated cache may be treated separately even if the physical storage is the same.</p>
+                        <p>Update the saved server address or port and test the connection. You may need to generate thumbnails again.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why are the same files cached again after changing the protocol or port?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto separates cache by connection identity to prevent files from different servers from being mixed. Changing FTP to SFTP, SMB to WebDAV, or changing the port creates a separate cache context.</p>
+                        <p>Previews from an earlier connection may be missing after you change the protocol or port. Open the folder with the new connection and generate thumbnails again.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>How are saved server passwords protected?</summary>
                     <div class="guide-content">
-                        <p>Server passwords and supported SFTP key information are stored using the device's secure credential storage rather than being written into the thumbnail files.</p>
+                        <p>TorchPhoto uses your device’s secure storage for saved passwords and supported SFTP keys. Server passwords are excluded from TorchPhoto backups.</p>
                     </div>
                 </details>
 
@@ -1066,14 +1140,14 @@
                 <details class="guide-item">
                     <summary>What happens when I return to TorchPhoto after a long time in the background?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto checks the current network and reloads the server path when needed. A brief offline or retry state can appear while iOS restores the network connection, but cached thumbnails and folder information can remain available during that check.</p>
+                        <p>You may briefly see an offline message when returning to the app. Give the connection a moment to recover. If it stays offline, check that you can reach your server.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Does an offline message mean my server files were deleted?</summary>
                     <div class="guide-content">
-                        <p>No. It means the current connection could not be used. TorchPhoto may show a saved folder snapshot and cached thumbnails until the server becomes reachable again.</p>
+                        <p>No. You can still browse available previews while the server is offline. Reconnect to check the files on the server.</p>
                     </div>
                 </details>
 
@@ -1114,7 +1188,7 @@
                 <details class="guide-item">
                     <summary>Can I show only photos or only videos?</summary>
                     <div class="guide-content">
-                        <p>Yes. Use the media filters to narrow the current folder to the type you want. Filters affect what is shown; they do not delete or move the hidden files.</p>
+                        <p>Yes. In a folder, open <b>View</b> and choose photos only or videos only. Turn on <b>Torch Storage</b> as well to show only saved originals of that type. Clear the filters to see the other items again.</p>
                     </div>
                 </details>
 
@@ -1142,7 +1216,7 @@
                 <details class="guide-item">
                     <summary>Does adding a favorite copy the original file?</summary>
                     <div class="guide-content">
-                        <p>Not necessarily. A favorite is mainly a quick way to return to the selected media item. Whether the original can be opened offline still depends on whether an appropriate local copy is available; the remote original may still require the server.</p>
+                        <p>Adding a favorite bookmarks the item. To keep its original for offline viewing, add it to Torch Storage while the server is reachable. You can then open the saved original from Favorites.</p>
                     </div>
                 </details>
 
@@ -1173,10 +1247,8 @@
                 <details class="guide-item" id="photo-prefetch">
                     <summary>Can Photo Prefetch preload photos for faster swiping between originals?</summary>
                     <div class="guide-content">
-                        <p>Yes. <b>Photo Prefetch</b> quietly downloads the original images before and after the photo you are viewing, following your current browsing order. When a neighboring original is ready, swiping to it can show the original immediately instead of first showing its thumbnail and waiting for a download.</p>
-                        <p>Open <b>Settings &gt; Media Settings</b>, enable <b>Auto-Load Original</b>, then turn on <b>Photo Prefetch</b>. It is off by default, requires <b>PRO</b>, and works over <b>Wi-Fi only</b>, even if Allow Mobile Data is enabled. It does not require the server to be on the same local network.</p>
-                        <p>With Photo Prefetch off, TorchPhoto normally shows the thumbnail first and then loads the original when automatic original loading is enabled. With Photo Prefetch on, a fast Wi-Fi connection to your server can let nearby originals finish downloading before you swipe to them, making full-quality viewing faster and smoother. A photo that is not ready yet can still show its thumbnail while the original loads.</p>
-                        <p><b>Download countdown</b> helps you skim thumbnails efficiently; <b>Photo Prefetch</b> helps prepare nearby originals for viewing. They serve different purposes and can be used together.</p>
+                        <p>Yes. With PRO, open <b>Settings → Media Settings</b>, enable <b>Auto-Load Original</b>, then turn on <b>Photo Prefetch</b>. Once the current original is ready, TorchPhoto starts loading nearby photos in your browsing order.</p>
+                        <p>Prefetch uses Wi-Fi by default. Enable <b>Prefetch on Cellular</b> to allow mobile data. If <b>Allow Mobile Data</b> is off, you can still start prefetching on cellular by loading the current original manually when <b>Prefetch on Cellular</b> is on.</p>
                     </div>
                 </details>
 
@@ -1185,10 +1257,10 @@
                     <div class="guide-content">
                         <p>Once a thumbnail or image is visible, you can normally keep swiping left or right while an original is loading. You do not have to wait for every original download to finish. If you have zoomed in, dragging moves around the enlarged image; zoom back out to change photos. A newly opened item with no preview available yet may need a moment to appear.</p>
                         <p>The following settings are under <b>Settings &gt; Media Settings</b>:</p>
-                        <ul><li><b>Auto-Load Original off:</b> Browse using the available previews without starting automatic original downloads. Download an original manually when you want more detail. Photo Prefetch does not run while Auto-Load Original is off.</li><li><b>Auto-Load Original on, countdown at 0 seconds:</b> Original loading starts as you view each photo, when your network settings allow it. The available preview remains visible until the original is ready.</li><li><b>Auto-Load Original on, countdown at 2–3 seconds:</b> Swipe through thumbnails, then pause on a photo to start its original download. Passing over a photo before the countdown ends avoids that automatic download.</li><li><b>Photo Prefetch on (PRO):</b> While Auto-Load Original is enabled, nearby originals are prepared over Wi-Fi in your browsing order. An original that is ready can appear immediately when you swipe to it. If it is not ready, the available thumbnail is shown first.</li></ul>
+                        <ul><li><b>Auto-Load Original off:</b> Browse using the available previews without starting automatic original downloads. Download an original manually when you want more detail. Photo Prefetch does not run while Auto-Load Original is off.</li><li><b>Auto-Load Original on, countdown at 0 seconds:</b> Original loading starts as you view each photo, when your network settings allow it. The available preview remains visible until the original is ready.</li><li><b>Auto-Load Original on, countdown at 2–3 seconds:</b> Swipe through thumbnails, then pause on a photo to start its original download. Passing over a photo before the countdown ends avoids that automatic download.</li><li><b>Photo Prefetch on (PRO):</b> While Auto-Load Original is enabled, nearby originals are prepared in browsing order over Wi-Fi or, if enabled, cellular data. An original that is ready can appear immediately when you swipe to it. If it is not ready, the available thumbnail is shown first.</li></ul>
                         <p><b>Recommended for quickly browsing many photos:</b> Start with Auto-Load Original on and a <b>2–3 second countdown</b>. For thumbnail-only browsing without automatic downloads, turn Auto-Load Original off.</p>
                         <p><b>Recommended for viewing originals on a fast connection:</b> PRO users can also enable <b>Photo Prefetch</b> on Wi-Fi. It can be used with the countdown, but how quickly originals become available depends on the server, connection, and file size.</p>
-                        <p>Turn <b>Allow Mobile Data</b> off if you do not want automatic originals downloaded over cellular. Photo Prefetch remains Wi-Fi-only even when this option is on. The image enhancement options are optional display features; they do not need to be enabled for these browsing settings.</p>
+                        <p>Turn <b>Allow Mobile Data</b> off if you do not want automatic originals downloaded over cellular. To prevent nearby photos from downloading over cellular too, leave <b>Prefetch on Cellular</b> off. The image enhancement options are optional display features; they do not need to be enabled for these browsing settings.</p>
                     </div>
                 </details>
 
@@ -1246,49 +1318,49 @@
                 <details class="guide-item">
                     <summary>Why can thumbnail generation pause when I open a preview?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto gives the active preview priority and temporarily reduces competing thumbnail work. Generation can continue after the preview closes.</p>
+                        <p>Generation may pause while you view a photo or video. Close the viewer to let it continue.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
-                    <summary>Does thumbnail generation always download the entire original?</summary>
+                    <summary>Should I use Wi-Fi to generate thumbnails?</summary>
                     <div class="guide-content">
-                        <p>Not always. TorchPhoto first tries efficient partial methods for supported images and videos. If a safe thumbnail cannot be produced that way, it can fall back to downloading more data or the full file.</p>
+                        <p>Data use varies by file and thumbnail setting. If you have a limited data plan, use Wi-Fi for large folders.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why did thumbnail generation use more data than expected?</summary>
                     <div class="guide-content">
-                        <p>The file may not contain a usable embedded preview, the server may not support the required partial reads, or the media format may need the complete file. In those cases, the normal full-download thumbnail path is used.</p>
+                        <p>Large folders, high-quality previews, and videos can use more data than expected. To limit data use, start with a smaller folder or select just the items you need.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why does a large video show a placeholder instead of a frame?</summary>
                     <div class="guide-content">
-                        <p>If the configured large-video thumbnail limit is reached, TorchPhoto can mark the item with a placeholder instead of downloading a very large file just to extract one frame. This is a completed skip state, not necessarily an error.</p>
+                        <p>Check your large-video setting under <b>Thumbnail Generation</b>. Videos above the selected limit may show a placeholder. This does not mean the video is damaged.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What happens to thumbnails when a server file is renamed or moved?</summary>
                     <div class="guide-content">
-                        <p>Thumbnail identity includes the file path. A renamed or moved item can therefore appear as a new item and may need a new thumbnail, while old cache data can later be cleaned up.</p>
+                        <p>After moving or renaming a file, open its new location and generate a thumbnail if the preview is missing.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why can an instant thumbnail have a slightly different crop from the original?</summary>
                     <div class="guide-content">
-                        <p>Some cameras and editing apps store an embedded preview with a different aspect ratio or crop. Instant Thumbnail can use that lightweight preview, so the final original can reveal a slightly different composition.</p>
+                        <p>The framing of an instant preview can differ from the finished photo, especially after editing. Open the original to check the final crop.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What should I choose between Instant Thumbnail Low, High, and Ultra?</summary>
                     <div class="guide-content">
-                        <p>Low prioritizes speed but may miss some files. High reads more source data to improve the success rate. Ultra reads the most source data and may take longer, but offers the best chance for difficult files. All three produce thumbnails with the same final dimensions and storage quality. If an item still fails, use Thumbnail Improvement or TorchPhoto's normal high-quality generator.</p>
+                        <p>Use <b>Low</b> for a quick first look at a folder. Try <b>High</b> if some thumbnails are missing. Choose <b>Ultra</b> if you’re willing to wait longer for difficult files.</p>
                     </div>
                 </details>
 
@@ -1302,14 +1374,14 @@
                 <details class="guide-item">
                     <summary>What does SDR Quality Enhancement do?</summary>
                     <div class="guide-content">
-                        <p>When an SDR original is enlarged to at least about 1.5×, TorchPhoto can enhance the visible area on device. Hold the same visible area briefly while processing finishes. This does not modify the original file or overwrite the thumbnail cache.</p>
+                        <p>Turn it on for a clearer view when you zoom in on an SDR photo. Pause briefly after zooming to see the effect. The original stays unchanged.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>If Enhance Thumbnail Quality is off, can zoomed originals still be improved?</summary>
                     <div class="guide-content">
-                        <p>Yes. SDR Quality Enhancement and Enhance Thumbnail Quality are independent settings. Turning off thumbnail enhancement does not disable visible-area enhancement for a sufficiently enlarged SDR original.</p>
+                        <p>Yes. Turn on <b>SDR Quality Enhancement</b> for zoomed SDR photos. You can leave <b>Enhance Thumbnail Quality</b> off.</p>
                     </div>
                 </details>
 
@@ -1332,7 +1404,7 @@
                     <div class="guide-content">
                         <p>A backup can include generated thumbnails for the selected server, captions, timeline and supported metadata records, folder tags, metadata display and Custom Popup preferences, Timeline search presets, recent upload history, supported app settings, and an eligible widget folder selection associated with that server. Supported settings include app language and theme, Image Background, original auto-loading and mobile data permission, Download countdown, Photo Prefetch, image enhancement, video pairing, HDR display, TimeMapStamp, and Quick Start.</p>
                         <p>It can also include your <a href="#thumbnails-for-new-files">Thumbnails for New Files</a> folders, <a href="#upload-with-auto-detection">Upload with Auto Detection</a> destinations and albums, and their Wi-Fi-only settings. For automatic upload settings to be restored, TorchPhoto needs to match the saved servers and albums on your device.</p>
-                        <p>It is not a backup of the original photos, videos, NAS contents, server credentials, or every temporary screen state in the app.</p>
+                        <p>If you have originals in Torch Storage, a checked option lets you include saved copies for the selected server. Uncheck it to exclude those files. The backup does not copy your whole NAS or include server passwords.</p>
                     </div>
                 </details>
 
@@ -1361,7 +1433,7 @@
                     <summary>Can the original load automatically after the thumbnail?</summary>
                     <div class="guide-content">
                         <p>Yes. Enable <b>Settings &gt; Media Settings &gt; Auto-Load Original</b>. TorchPhoto shows the available thumbnail, waits for any Download countdown you have set, then loads the original when the network settings allow it. An original already available on the device can appear directly.</p>
-                        <p>Enabling this setting also reveals <b>Allow Mobile Data</b>, <b>Photo Prefetch</b>, and <b>Download countdown</b>. Allow Mobile Data controls automatic original downloads on cellular connections. Download countdown lets you browse before a download starts, while PRO Photo Prefetch prepares nearby originals over Wi-Fi.</p>
+                        <p>Enabling this setting also reveals <b>Allow Mobile Data</b>, <b>Photo Prefetch</b>, and <b>Download countdown</b>. Allow Mobile Data controls automatic original downloads on cellular connections. Download countdown lets you browse before a download starts, while PRO Photo Prefetch prepares nearby originals over Wi-Fi by default.</p>
                     </div>
                 </details>
 
@@ -1375,8 +1447,7 @@
                 <details class="guide-item">
                     <summary>Can I prevent large original downloads over cellular data?</summary>
                     <div class="guide-content">
-                        <p>Yes. In <b>Settings &gt; Media Settings</b>, enable <b>Auto-Load Original</b> and turn <b>Allow Mobile Data</b> off. Automatic original loading is then restricted to Wi-Fi, while cached thumbnails remain available for browsing.</p>
-                        <p>On mobile data, you can still request an original yourself using the download button in the viewer. <b>Photo Prefetch</b> remains Wi-Fi-only regardless of the Allow Mobile Data setting.</p>
+                        <p>Yes. Under <b>Settings → Media Settings</b>, turn off <b>Allow Mobile Data</b> for automatic original loading. If you use Photo Prefetch, also turn off <b>Prefetch on Cellular</b>. You can still request an original manually while using cellular data.</p>
                     </div>
                 </details>
 
@@ -1391,7 +1462,7 @@
                 <details class="guide-item">
                     <summary>Are originals available offline just because thumbnails are cached?</summary>
                     <div class="guide-content">
-                        <p>No. A cached thumbnail is only a preview. Opening, saving, or sharing the full-quality original still requires the server unless a local copy has already been saved through another supported action.</p>
+                        <p>No. Thumbnails are previews. Before going offline, add the originals to Torch Storage. A blue icon at the lower right of a thumbnail marks a saved original.</p>
                     </div>
                 </details>
 
@@ -1503,7 +1574,7 @@
                 <details class="guide-item">
                     <summary>Which time zone is used for the displayed sunlight times?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto uses the photographed location's time zone when it can be determined from the existing metadata lookup. If that is unavailable, it falls back to the device's current time zone.</p>
+                        <p>Sunlight times use the time zone where the photo was taken when available. Otherwise, they use your device’s current time zone.</p>
                     </div>
                 </details>
 
@@ -1538,49 +1609,49 @@
                 <details class="guide-item">
                     <summary>Which protocols support direct remote video streaming?</summary>
                     <div class="guide-content">
-                        <p>SFTP, SMB, and compatible WebDAV servers can use range-based remote streaming. TorchPhoto requests only the portions needed by the player and can fall back to a temporary download when streaming is not usable.</p>
+                        <p>You can stream videos from SFTP, SMB, and compatible WebDAV servers. Some videos may need to download before playback starts.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>How does video playback work over FTP?</summary>
                     <div class="guide-content">
-                        <p>FTP video playback uses a download-based path rather than the direct remote streaming session used by SFTP, SMB, and compatible WebDAV connections. A large FTP video can therefore take longer before playback begins.</p>
+                        <p>Allow time for the video to download before playback starts. Larger files may take longer, especially on a slower connection.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Is a video over 3GB automatically too large to play?</summary>
                     <div class="guide-content">
-                        <p>No. File size alone is not a fixed playback limit. Large-file success also depends on the protocol, server range-read performance, network stability, available device storage for fallback, and whether the media format can be played by the device.</p>
+                        <p>No. Videos larger than 3 GB can play. Check the file format, server connection, and available space on your device if playback fails.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why can seeking far ahead in a large remote video take time?</summary>
                     <div class="guide-content">
-                        <p>Moving the playhead far away requires new byte ranges from a different part of the file. A slow server, high latency, weak Wi-Fi, or media whose indexing information is difficult to access can delay playback at the new position.</p>
+                        <p>On a slow connection, playback may pause briefly after you skip ahead. Wait for it to resume or try a faster network.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>What happens if remote video streaming stalls?</summary>
                     <div class="guide-content">
-                        <p>TorchPhoto can rebuild the streaming session around the current playback position. If the remote stream still cannot recover, it falls back to temporary-download playback instead of waiting indefinitely.</p>
+                        <p>Give playback a moment to resume. If it stays paused, check the connection to your server and reopen the video. Large videos may need more time and free space.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why does a WebDAV video download instead of stream?</summary>
                     <div class="guide-content">
-                        <p>Direct WebDAV streaming requires correct HTTP byte-range support. If the server does not return partial content reliably, TorchPhoto uses the safer download fallback.</p>
+                        <p>Streaming availability varies by server. If your WebDAV server doesn’t support streaming, allow the video to download before watching.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
-                    <summary>Does streaming remove the need for free device storage?</summary>
+                    <summary>Do I need free space on my device to stream video?</summary>
                     <div class="guide-content">
-                        <p>Not completely. Streaming uses temporary buffers, and a failed or unsupported stream may switch to a temporary full-file download. Very large videos therefore still benefit from adequate free space.</p>
+                        <p>Yes, you still need free space to play some videos. If a large video won’t open, check your device storage and try again.</p>
                     </div>
                 </details>
 
@@ -1592,23 +1663,23 @@
                 </details>
 
                 <details class="guide-item">
-                    <summary>Does closing the video player stop remote requests?</summary>
+                    <summary>How do I stop watching a remote video?</summary>
                     <div class="guide-content">
-                        <p>Yes. Closing or changing the video cancels the old streaming, monitoring, and download work so it is not applied to a different media item.</p>
+                        <p>Close the viewer when you finish watching. If you were casting, playback and sound stop on the TV too. You can stay connected to the TV for the next video.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Why does sharing or saving a streaming video take longer than watching it?</summary>
                     <div class="guide-content">
-                        <p>Playback can request only the ranges it needs, but saving or sharing normally requires a complete temporary copy of the original video. The transfer time therefore depends on the full file size.</p>
+                        <p>A long video may start playing before it’s ready to share. Keep TorchPhoto open until the file is ready, especially on a slow connection.</p>
                     </div>
                 </details>
 
                 <details class="guide-item">
                     <summary>Is a video thumbnail the same as video streaming?</summary>
                     <div class="guide-content">
-                        <p>No. A video thumbnail is one small preview frame. Streaming supplies media data continuously for playback, so a generated thumbnail does not guarantee that the current server and network can stream the full video smoothly.</p>
+                        <p>No. A thumbnail is a still preview. To watch the video offline, save the original to Torch Storage while you’re connected.</p>
                     </div>
                 </details>
 
@@ -1682,7 +1753,7 @@
                     <div class="guide-content">
                         <p>Yes. With <b>TorchPhoto PRO</b>, open <b>Settings &gt; Set Up Shortcut</b>. Choose a shortcut for today’s captures or selected items to open its iCloud import link. During setup, choose a saved <b>Server</b> and <b>Folder</b>.</p>
                         <p>The shortcuts use the supported media and conversion options saved on TorchPhoto’s Upload page. However, <b>Upload over Wi-Fi only does not apply to Shortcuts</b>. Enabling that option in TorchPhoto does not make a Shortcuts upload Wi-Fi-only.</p>
-                        <p><a href="shortcutsetting.html">Set up a backup shortcut</a> or <a href="shortcuts.html">read the full Shortcuts guide</a>.</p>
+                        <p><a href="shortcuts.html#setup">Set up and test a backup shortcut</a>.</p>
                     </div>
                 </details>
 
@@ -1728,7 +1799,7 @@
                 <details class="guide-item">
                     <summary>Should I keep TorchPhoto open during a very large upload or backup?</summary>
                     <div class="guide-content">
-                        <p>For the most reliable result, keep the app in the foreground until a long transfer finishes. iOS can limit background execution, especially during large uploads, full-file video fallbacks, and thumbnail backup or restore.</p>
+                        <p>Yes. Keep TorchPhoto open until a large upload, backup, or restore finishes. Switching apps or locking your screen can interrupt the transfer.</p>
                     </div>
                 </details>
 
@@ -1795,7 +1866,7 @@
                 <details class="guide-item">
                     <summary>Does Local Wi-Fi Gallery Share upload my library to a cloud service?</summary>
                     <div class="guide-content">
-                        <p>No. It serves the gallery from the device over the local network for the active sharing session.</p>
+                        <p>No. People with access to your gallery can browse it on your local network while sharing is active. Close the sharing screen to end the session.</p>
                     </div>
                 </details>
 
@@ -1825,7 +1896,7 @@
                 <details class="guide-item">
                     <summary>What should I check if thumbnails work but originals do not open?</summary>
                     <div class="guide-content">
-                        <p>Cached thumbnails can work offline even when the server cannot deliver the original. Check the current connection, credentials, file permissions, remote path, Wi-Fi or cellular original-loading setting, and available storage for large temporary downloads.</p>
+                        <p>Cached thumbnails can work offline even when the server cannot deliver the original. Check the current connection, credentials, file permissions, remote path, Wi-Fi or cellular original-loading setting, and available space on your device.</p>
                     </div>
                 </details>
 
@@ -1885,7 +1956,7 @@
                     <summary>What are the main default settings on a new installation?</summary>
                     <div class="guide-content">
                         <p>These are the initial choices when you install TorchPhoto for the first time. They do not replace settings already saved by an existing user.</p>
-                        <ul><li><b>Theme and Language:</b> System. <b>Image Background:</b> Blur.</li><li><b>Media-Only Mode and Auto-Load Original:</b> On.</li><li><b>Allow Mobile Data:</b> On. Turn it off in Media Settings if you want to prevent automatic original downloads over cellular.</li><li><b>Download countdown:</b> 2 seconds.</li><li><b>Photo Prefetch:</b> Off. Enabling it requires PRO, Auto-Load Original, and Wi-Fi.</li><li><b>Instant Thumbnail:</b> Off. Its selected quality is Ultra, which applies if you enable the feature.</li><li><b>Preview quality enhancement options:</b> Off.</li><li><b>TimeMapStamp and Sunrise &amp; Sunset:</b> On. <b>Moon Phase:</b> Off.</li><li><b>Upload over Wi-Fi only:</b> Off. Enable it on the Upload screen if needed.</li></ul>
+                        <ul><li><b>Theme and Language:</b> System. <b>Image Background:</b> Blur.</li><li><b>Media-Only Mode and Auto-Load Original:</b> On.</li><li><b>Allow Mobile Data:</b> On. Turn it off in Media Settings if you want to prevent automatic original downloads over cellular.</li><li><b>Download countdown:</b> 2 seconds.</li><li><b>Photo Prefetch:</b> Off. It requires PRO and Auto-Load Original. Prefetch on Cellular is off by default.</li><li><b>Instant Thumbnail:</b> Off. Its selected quality is Ultra, which applies if you enable the feature.</li><li><b>Preview quality enhancement options:</b> Off.</li><li><b>TimeMapStamp and Sunrise &amp; Sunset:</b> On. <b>Moon Phase:</b> Off.</li><li><b>Upload over Wi-Fi only:</b> Off. Enable it on the Upload screen if needed.</li></ul>
                         <p>Automatic original downloads, Photo Prefetch, and Wi-Fi-only uploads have separate controls. Setting a Wi-Fi restriction for one does not change the others.</p>
                     </div>
                 </details>
@@ -1893,7 +1964,7 @@
                 <details class="guide-item">
                     <summary>How can I see the default popup guides again?</summary>
                     <div class="guide-content">
-                        <p>Open TorchPhoto Settings, scroll to the bottom, and tap <b>Reset Tips</b>. This clears saved “Don’t show again” choices for supported feature tips, including the Timeline Viewer guide and Upload page’s Shortcuts suggestion, so each related tip can appear again the next time you enter its screen or use its action.</p>
+                        <p>Open TorchPhoto Settings, scroll to the bottom, and tap <b>Reset Tips</b>. This clears saved “Don’t show again” choices for supported feature tips, including the Timeline Viewer guide, the Torch Storage guide, and the Shortcuts suggestion on the Upload screen, so each related tip can appear again the next time you enter its screen or use its action.</p>
                         <p>Reset Tips does not remove registered servers, photos, captions, thumbnail caches, subscriptions, or your other app settings.</p>
                     </div>
                 </details>

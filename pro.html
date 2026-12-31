@@ -93,64 +93,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero-actions a { gap: 13px; font-size: 16px; font-weight: 560; }
 .hero-actions a [aria-hidden] { font-size: 20px; transition: transform .25s var(--ease); }
 .hero-actions a:hover [aria-hidden] { transform: translateY(3px); }
-.optics {
-    position: absolute;
-    width: 69%;
-    aspect-ratio: 1;
-    left: 53%;
-    top: 50%;
-    transform: translateY(-46%) rotate(-15deg);
-    border-radius: 50%;
-    background: conic-gradient(from 45deg, #141311, #473b2e, #161513, #171613, #736554, #b29c7d, #4d473d, #141311);
-    box-shadow: -22px 32px 60px #000a, 0 0 3px #000;
-    pointer-events: none;
-}
-.optics::before, .optics::after, .barrel, .barrel::before, .barrel::after, .diaphragm {
-    position: absolute;
-    content: "";
-    border-radius: 50%;
-}
-.optics::before {
-    inset: .32%;
-    background: repeating-conic-gradient(#0b0b0ac9 0deg .28deg, transparent .39deg .72deg, #0009 .95deg 1deg),
-        conic-gradient(from 75deg,#1b1a17,#090909,#443f36,#ada08c,#403e39,#1b1a17);
-    box-shadow: inset 0 0 10px #000, inset 0 0 2px 1px #080808;
-}
-.optics::after {
-    inset: 2.25%;
-    background: linear-gradient(142deg, #928877, #424039 18%, #201f1d 38%, #0b0b0b 73%, #4a4134);
-    box-shadow: 0 0 0 2px #0c0c0c, inset 1px 1px 2px #f9e7c688, inset -5px -4px 16px #050505;
-}
-.barrel {
-    inset: 6.5%;
-    z-index: 1;
-    background: conic-gradient(from 186deg,#2c241b,#ad875a 20%,#ffe1ac 30%,#a18056 37%,#f2d7b0 41%,#694e31 56%,#241e17 66%,#ab8558 88%,#2c241b);
-    box-shadow: 0 0 0 2px #070706, 0 0 0 4px #191917, 0 1px 0 5px #ffffff16, 0 -1px 10px #000a;
-}
-.barrel::before {
-    inset: .85%;
-    background: repeating-radial-gradient(circle,#131311 0px,#131311 2px,#292723 3px,#090909 4px);
-    box-shadow: inset 1px 2px 6px #000, 0 1px 1px #ffda99;
-}
-.barrel::after {
-    inset: 4.7%;
-    background: linear-gradient(145deg,#080807,#292824 70%,#645948);
-    box-shadow: 0 -2px 4px #000, 0 2px 2px #fae3c126;
-}
-.diaphragm {
-    inset: 7%;
-    overflow: hidden;
-    z-index: 1;
-    background: radial-gradient(ellipse at 46% 58%, #101214 0%, #080807 12%, #020202 22%, #111 40%);
-    box-shadow: 0 0 0 1px #040404, 0 0 0 3px #38342e, 0 0 0 5px #0c0b09;
-}
-.diaphragm svg { width: 100%; height: 100%; display: block; }
-.diaphragm::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at 36% 6%, #f0d4a748, transparent 46%), linear-gradient(155deg,transparent 37%, #07070688 84%), radial-gradient(closest-side,transparent 60%,#05050445 85%,#000b);
-}
+/* The raised edge and satin finish belong to the large hero mark only. */
+.pro-flame { position: absolute; top: 50%; right: 1%; width: 41%; aspect-ratio: 1; transform: translateY(-50%); pointer-events: none; }
+.pro-flame svg { display: block; width: 100%; height: auto; filter: drop-shadow(1px 3px 2px #0c0702a6) drop-shadow(4px 12px 11px #0c06024d); }
 .features { background: var(--surface); }
 .feature-block {
     --gap: clamp(38px,5vw,82px);
@@ -176,6 +121,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .availability-pro b { color: var(--accent); }
 .feature-media {
     display: flex;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
     gap: clamp(12px,1.5vw,26px);
@@ -234,8 +180,9 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
 .image-lightbox { position: fixed; inset: 0; z-index: 200; display: none; align-items: center; justify-content: center; padding: 28px; background: rgba(20,20,20,.96); }
 .image-lightbox.is-open { display: flex; }
 .image-lightbox img { display: block; width: auto; max-width: min(90vw, 900px); max-height: 90dvh; object-fit: contain; border-radius: var(--screenshot-radius); }
-.image-lightbox-close { position: fixed; top: 20px; right: 24px; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid #887357; border-radius: 8px; color: var(--ink); background: var(--charcoal-panel); font-size: 30px; line-height: 1; cursor: pointer; }
-.image-lightbox-nav { position: fixed; top: 50%; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid #887357; border-radius: 8px; color: var(--ink); background: var(--charcoal-panel); transform: translateY(-50%); cursor: pointer; transition: background .2s; }
+.image-lightbox-close { position: fixed; top: 20px; right: 24px; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 8px; color: var(--ink); background: var(--charcoal-panel); font-size: 30px; line-height: 1; cursor: pointer; }
+.image-lightbox-nav { position: fixed; top: 50%; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 8px; color: var(--ink); background: var(--charcoal-panel); transform: translateY(-50%); cursor: pointer; transition: background .2s; }
+.image-lightbox-nav:focus-visible, .image-lightbox-close:focus-visible { outline: none; background: #4a4b50; }
 .image-lightbox-nav[hidden] { display: none; }
 .image-lightbox-prev { left: 24px; }
 .image-lightbox-next { right: 24px; }
@@ -250,7 +197,7 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
     .hero-copy { width: 55%; }
     .hero h1 { font-size: 6.25vw; }
     .hero-copy p { font-size: 17px; }
-    .optics { width: 78%; left: 56%; }
+    .pro-flame { right: 0; }
     .purchase-card { grid-template-columns: minmax(0,1fr); }
     .pricing-grid { grid-column: 1; grid-row: auto; gap: 40px; margin-top: 42px; }
 }
@@ -275,13 +222,13 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
     .nav-links.is-open { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
     .nav-links a { font-size: 14px; }
     .hero { margin-top: 62px; }
-    .hero-grid { min-height: 0; padding-block: 52px clamp(215px,64vw,390px); }
+    .hero-grid { min-height: 0; padding-block: 42px 34px; flex-direction: column; }
     .hero-copy { width: 100%; }
     .hero h1 { font-size: clamp(36px,10.4vw,68px); }
     .hero-copy p { font-size: 17px; max-width: 32em; line-height: 1.56; margin-top: 18px; }
     .hero-actions { margin-top: 16px; }
     .hero-actions a { font-size: 15px; }
-    .optics { width: 107%; top: auto; left: 10%; bottom: 0; transform: translateY(40%) rotate(-16deg); }
+    .pro-flame { position: relative; top: auto; transform: none; width: min(82%,316px); margin: 12px auto 0; }
     .feature-block { padding-block: 50px; }
     .feature-intro { margin-bottom: 19px; }
     .feature-intro h2 { font-size: clamp(28px,7.5vw,36px); }
@@ -289,8 +236,16 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
     .availability-line { grid-template-columns: 38px minmax(0,1fr); gap: 9px; }
     .feature-media { gap: 8px; margin-top: 32px; }
     .feature-media-arrow { flex-basis: 16px; }
-    .feature-block--wide .feature-media { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; justify-items: center; }
-    .feature-block--wide .feature-image-button:nth-of-type(odd):last-child { grid-column: 1 / -1; width: calc(50% - 8px); }
+    .feature-media:has(.feature-image-button:nth-of-type(3)) {
+        justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto;
+        scroll-snap-type: x proximity; overscroll-behavior-x: contain;
+        scrollbar-width: thin; scrollbar-color: #ab926a #ffffff0d;
+        padding: 5px 2px 19px; gap: 12px;
+    }
+    .feature-media:has(.feature-image-button:nth-of-type(3)) .feature-image-button {
+        flex: 0 0 min(42%, 196px); scroll-snap-align: start;
+    }
+    .feature-media:has(.feature-image-button:nth-of-type(3)) .feature-media-arrow { display: none; }
     .pricing-grid { grid-template-columns: minmax(0,1fr); }
     .plan-price { margin-block: 17px; }
     .purchase-card > .price-note { margin-top: 34px; }
@@ -306,7 +261,7 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
     *, *::before, *::after { transition-duration: 0s !important; }
 }
 @media (forced-colors:active) {
-    .optics, .hero::after, .purchase::after { display: none; }
+    .pro-flame, .hero::after, .purchase::after { display: none; }
     .hero-grid { padding-block: 52px; }
 }
 
@@ -338,34 +293,59 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
                         <a href="#features">Explore PRO Features <span aria-hidden="true">↓</span></a>
                     </div>
                 </div>
-                <div class="optics" aria-hidden="true">
-                    <div class="barrel">
-                        <div class="diaphragm">
-                            <svg viewBox="0 0 100 100" focusable="false">
-                                <defs>
-                                    <linearGradient id="leaf" gradientUnits="userSpaceOnUse" x1="75" x2="68" y1="36" y2="62">
-                                        <stop stop-color="#8b7963"/>
-                                        <stop offset=".035" stop-color="#696053"/>
-                                        <stop offset=".3" stop-color="#484439"/>
-                                        <stop offset=".83" stop-color="#282722"/>
-                                        <stop offset="1" stop-color="#151510"/>
-                                    </linearGradient>
-                                    <path id="blade" d="M44.528 34.965Q50 34.45 55.472 34.965Q79.3456 54.3248 91.3242 78.1481A50 50 0 0 0 99.7494 45Q75.26 34.45 44.528 34.965Z" fill="url(#leaf)" stroke="#100f0d" stroke-width=".22"/>
-                                </defs>
-                                <g transform="rotate(-6 50 50)">
-                                    <use href="#blade"/>
-                                    <use href="#blade" transform="rotate(40 50 50)"/>
-                                    <use href="#blade" transform="rotate(80 50 50)"/>
-                                    <use href="#blade" transform="rotate(120 50 50)"/>
-                                    <use href="#blade" transform="rotate(160 50 50)"/>
-                                    <use href="#blade" transform="rotate(200 50 50)"/>
-                                    <use href="#blade" transform="rotate(240 50 50)"/>
-                                    <use href="#blade" transform="rotate(280 50 50)"/>
-                                    <use href="#blade" transform="rotate(320 50 50)"/>
-                                </g>
-                            </svg>
-                        </div>
-                    </div>
+                <div class="pro-flame" aria-hidden="true">
+                    <svg viewBox="95 47 731 731" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- AppLogo contours in its native 900-unit coordinate system. -->
+                            <path id="flame-edge" d="M432 101 Q429 85 447 91 C519 122 589 237 584 330 C596 308 601 276 602 255 Q603 239 617 252 C670 316 710 414 710 500 C710 631 598 729 461 729 C321 729 211 632 211 501 C211 390 284 303 353 213 Q362 203 369 216 C382 237 378 268 368 293 C429 229 449 175 432 101Z"/>
+                            <path id="flame-lines" d="M432 99 C459 162 497 210 467 300 C428 404 295 440 294 569 C293 638 335 703 394 723 M478 224 C524 286 546 390 495 458 M584 330 C567 397 511 441 461 493 C377 579 378 678 447 730 M584 330 C627 393 636 467 596 532 M675 354 C684 429 658 483 596 532 C526 589 478 647 488 730 M367 293 C257 406 203 512 246 623"/>
+                            <clipPath id="flame-cut"><use href="#flame-edge"/></clipPath>
+                            <linearGradient id="gold-wall" x1="0" y1="0" x2="1" y2=".15">
+                                <stop stop-color="#402209"/><stop offset=".14" stop-color="#efb449"/><stop offset=".27" stop-color="#805014"/>
+                                <stop offset=".44" stop-color="#432207"/><stop offset=".62" stop-color="#c3872b"/><stop offset=".74" stop-color="#56310a"/>
+                                <stop offset=".91" stop-color="#fec95e"/><stop offset="1" stop-color="#513209"/>
+                            </linearGradient>
+                            <linearGradient id="gold-rim" gradientUnits="userSpaceOnUse" x1="340" y1="115" x2="570" y2="689">
+                                <stop stop-color="#d59a34"/><stop offset=".06" stop-color="#ffffdd"/><stop offset=".18" stop-color="#efb44d"/>
+                                <stop offset=".24" stop-color="#8b5017"/><stop offset=".32" stop-color="#ffda74"/><stop offset=".38" stop-color="#fffbd4"/>
+                                <stop offset=".49" stop-color="#e6a444"/><stop offset=".57" stop-color="#88501d"/><stop offset=".63" stop-color="#ffcf60"/>
+                                <stop offset=".72" stop-color="#fff2af"/><stop offset=".85" stop-color="#bf771e"/><stop offset="1" stop-color="#fff4b2"/>
+                            </linearGradient>
+                            <linearGradient id="gold-reflection" x1=".05" y1="0" x2=".78" y2="1">
+                                <stop stop-color="#fff3b4" stop-opacity=".28"/><stop offset=".21" stop-color="#9d590c" stop-opacity=".25"/>
+                                <stop offset=".4" stop-color="#fff2ac" stop-opacity=".36"/><stop offset=".55" stop-color="#fff3b0" stop-opacity=".02"/>
+                                <stop offset=".82" stop-color="#492506" stop-opacity=".33"/><stop offset="1" stop-color="#ffbc4a" stop-opacity=".25"/>
+                            </linearGradient>
+                            <filter id="satin-gold" color-interpolation-filters="sRGB" x="20%" y="8%" width="62%" height="76%">
+                                <feColorMatrix type="matrix" values=".54 .62 .14 0 -.12  .54 .62 .14 0 -.12  .54 .62 .14 0 -.12  0 0 0 1 0"/>
+                                <feComponentTransfer result="gold">
+                                    <feFuncR type="table" tableValues=".34 .55 .78 .96 1 1"/>
+                                    <feFuncG type="table" tableValues=".18 .29 .46 .66 .82 .93"/>
+                                    <feFuncB type="table" tableValues=".04 .06 .12 .22 .44 .72"/>
+                                </feComponentTransfer>
+                                <feTurbulence type="fractalNoise" baseFrequency=".53" numOctaves="2"/>
+                                <feColorMatrix type="matrix" values="0 0 0 0 .23  0 0 0 0 .1  0 0 0 0 .01  1.05 0 0 0 -.43"/>
+                                <feComposite in2="gold" operator="atop"/>
+                            </filter>
+                        </defs>
+                        <use href="#flame-edge" fill="url(#gold-wall)" transform="translate(2 9)" stroke="#341900" stroke-width="2"/>
+                        <use href="#flame-edge" fill="url(#gold-wall)" transform="translate(1 5)"/>
+                        <g clip-path="url(#flame-cut)">
+                            <use href="#flame-edge" fill="#ba7825"/>
+                            <image href="torchphoto-app-logo.png" width="900" height="900" filter="url(#satin-gold)"/>
+                            <use href="#flame-edge" fill="url(#gold-reflection)"/>
+                            <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+                                <use href="#flame-lines" stroke="#602e06" stroke-width="9" opacity=".55" transform="translate(1 2)"/>
+                                <use href="#flame-lines" stroke="#82480f" stroke-width="6"/>
+                                <use href="#flame-lines" stroke="url(#gold-rim)" stroke-width="4.5" transform="translate(-.5 -1)"/>
+                                <use href="#flame-lines" stroke="#fff8d3" stroke-width="1.25" opacity=".85" transform="translate(-1.3 -2)"/>
+                                <use href="#flame-edge" stroke="#6f3a0c" stroke-width="24" opacity=".75"/>
+                                <use href="#flame-edge" stroke="url(#gold-wall)" stroke-width="20"/>
+                                <use href="#flame-edge" stroke="url(#gold-rim)" stroke-width="15"/>
+                                <use href="#flame-edge" stroke="#fff9cc" stroke-width="4" opacity=".85"/>
+                            </g>
+                        </g>
+                    </svg>
                 </div>
             </div>
         </header>
@@ -383,7 +363,7 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
                     <article class="feature-block feature-block--single" id="feature-02">
                         <div class="feature-story">
                         <div class="feature-intro"><h2>Automate backups with Shortcuts.</h2></div>
-                        <div class="feature-copy"><p>FREE backups are started manually in TorchPhoto. Repeatedly opening the app, choosing the same destination, and preparing the same kind of upload can become tedious when you follow a regular backup routine.</p><p><strong>PRO enables backups with Upload by Date and Upload Files.</strong> Open Settings → Set Up Shortcut and choose today’s captures or selected items. Both use a saved server, folder, and your Upload options. Today’s shortcut can run from a Personal Automation; the selected-items shortcut asks you to choose items each time. <a href="shortcutsetting.html">See the setup guide</a>.</p><div class="feature-availability"><div class="availability-line availability-free"><b>FREE</b><span>The actions may be visible in Shortcuts, but uploading through them requires PRO.</span></div><div class="availability-line availability-pro"><b>PRO</b><span>Back up photos and videos by date, or files supplied to the shortcut, to your chosen server.</span></div></div></div>
+                        <div class="feature-copy"><p>FREE backups are started manually in TorchPhoto. Repeatedly opening the app, choosing the same destination, and preparing the same kind of upload can become tedious when you follow a regular backup routine.</p><p><strong>PRO enables backups with Upload by Date and Upload Files.</strong> Open Settings → Set Up Shortcut and choose today’s captures or selected items. Both use a saved server, folder, and your Upload options. Today’s shortcut can run from a Personal Automation; the selected-items shortcut asks you to choose items each time. <a href="shortcuts.html#setup">See the setup guide</a>.</p><div class="feature-availability"><div class="availability-line availability-free"><b>FREE</b><span>The actions may be visible in Shortcuts, but uploading through them requires PRO.</span></div><div class="availability-line availability-pro"><b>PRO</b><span>Back up photos and videos by date, or files supplied to the shortcut, to your chosen server.</span></div></div></div>
                         </div>
                         <div class="feature-media feature-media--single"><button class="feature-image-button" type="button" data-lightbox-src="PRO/2-1.jpg"><img src="PRO/2-1.jpg" width="1179" height="2556" alt="TorchPhoto action in iOS Shortcuts" loading="lazy" decoding="async"></button></div>
                     </article>

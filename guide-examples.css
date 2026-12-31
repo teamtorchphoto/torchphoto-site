@@ -1,0 +1,38 @@
+.tp-guide details.guide-item { scroll-margin-top: 90px; }
+.tp-guide .guide-body, .tp-guide :is(#vpn-ftp-security,#instant-thumbnail-generation,#send-diagnostics) .guide-body {
+    margin:0; max-width:none; padding:23px 0 0; display:grid;
+    grid-template-columns: minmax(280px, .95fr) minmax(0,1.12fr);
+    gap:30px; align-items:start; text-align:left;
+}
+.tp-visual { width:100%; position:sticky; top:95px; }
+.tp-demo {
+    display:block; width:100%; height:auto; border-radius:20px; overflow:hidden;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    box-shadow:0 0 0 1px #25395514,0 8px 22px #1439620c;
+}
+.tp-guide .guide-copy { min-width:0; font-size:16px; line-height:1.62; }
+.tp-guide .guide-copy ol,.tp-guide .guide-copy ul { padding-left:1.2em; margin-bottom:14px; }
+.tp-guide .guide-copy :last-child { margin-bottom:0; }
+.tp-guide .guide-copy h3 { font-size:21px; line-height:1.25; }
+.tp-guide .guide-copy a,.tp-guide .page-hero p a { color:#095ab7; text-underline-offset:3px; }
+.tp-guide #send-diagnostics .guide-copy a { color:white; }
+.tp-demo .demo-tap { opacity:0; }
+@media(max-width:800px) {
+    .tp-guide .guide-body, .tp-guide :is(#vpn-ftp-security,#instant-thumbnail-generation,#send-diagnostics) .guide-body {
+        grid-template-columns:minmax(0,1fr); gap:22px; padding-top:16px;
+    }
+    .tp-visual { max-width:390px; margin:auto; position:static; }
+}
+@media (prefers-reduced-motion:no-preference) {
+    .tp-guide [open] .tp-demo :is(.demo-appear,.demo-fill,.demo-tap,.demo-rotate) {
+        animation: tp-appear .63s ease-out calc(var(--step)*.39s) both;
+        transform-box:fill-box; transform-origin:center;
+    }
+    .tp-guide [open] .tp-demo .demo-tap { animation-name:tp-tap; }
+    .tp-guide [open] .tp-demo .demo-rotate { animation-name:tp-rotate; }
+    .tp-guide [open] .tp-demo .demo-fill { animation:tp-fill 1.9s ease-in-out .3s both; transform-origin:left; }
+}
+@keyframes tp-appear { from {opacity:0;transform:translateY(4px)} to {opacity:1;transform:translateY(0)} }
+@keyframes tp-fill { from {transform:scaleX(.04)} to {transform:scaleX(1)} }
+@keyframes tp-tap { 0%{opacity:0;transform:scale(.5)} 35%{opacity:.9;transform:scale(.78)} 100%{opacity:0;transform:scale(1.65)} }
+@keyframes tp-rotate { from {opacity:0;transform:rotate(-90deg)} to {opacity:1;transform:rotate(0)} }

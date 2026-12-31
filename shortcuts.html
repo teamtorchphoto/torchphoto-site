@@ -15,65 +15,10 @@
     <meta name="twitter:title" content="TorchPhoto Shortcuts">
     <meta name="twitter:description" content="Upload today’s captures or selected items to your server with TorchPhoto PRO.">
     <meta name="twitter:image" content="https://torchphoto.com/main.jpg">
-    <link rel="stylesheet" href="style.css?v=shortcuts-responsive-notes-v2">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/png" href="logo.png">
-    <style>
-        .shortcut-choice-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 20px;
-            max-width: 820px;
-            margin: 28px auto 0;
-            text-align: left;
-        }
-        .shortcut-choice-card {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            min-width: 0;
-            padding: 22px;
-            border: 1px solid #dce6f3;
-            border-radius: 20px;
-            background: #fff;
-            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
-        }
-        .shortcut-choice-card h2 {
-            margin: 0;
-            font-size: 1.18rem;
-            line-height: 1.4;
-            color: #172033;
-        }
-        .shortcut-choice-card p {
-            margin: 0;
-            font-size: 0.95rem;
-            line-height: 1.65;
-            color: #5f6b7c;
-        }
-        .shortcut-choice-card .shortcut-download-button {
-            width: 100%;
-            min-height: 64px;
-            margin-top: auto;
-            padding: 14px;
-            border-radius: 16px;
-            font-size: 0.96rem;
-            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.18);
-        }
-        .shortcut-choice-card .shortcut-download-button:focus-visible {
-            outline: 3px solid #172033;
-            outline-offset: 4px;
-        }
-        .shortcut-pro-note {
-            margin-top: 14px;
-            color: #1d4ed8;
-            font-size: 0.95rem;
-            font-weight: 700;
-        }
-        @media (max-width: 640px) {
-            .shortcut-choice-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-            .shortcut-choice-card { padding: 20px; }
-        }
-    </style>
+    <link rel="stylesheet" href="shortcuts.css">
 </head>
 <body class="subpage-body">
 
@@ -98,34 +43,43 @@
         </div>
     </nav>
 
-    <main class="guide">
+    <main class="sc-page">
         <div class="container narrow-container">
-            <div class="page-hero">
-                <span class="page-eyebrow">Support</span>
-                <h1>Shortcuts</h1>
-                <p>Choose a shortcut for today’s captures or for the items you select.</p>
-                <p class="shortcut-pro-note">Both upload shortcuts require TorchPhoto PRO.</p>
-                <div class="shortcut-choice-grid">
-                    <article class="shortcut-choice-card">
-                        <h2>Back Up Today’s Items</h2>
-                        <p>Automatically back up photos and videos captured today. The date updates each time the shortcut runs.</p>
-                        <a class="shortcut-download-button" href="https://www.icloud.com/shortcuts/b84835b9b366486c8a3797c65c819bc3" aria-label="Get the Back Up Today’s Items shortcut">
-                            <i class="fas fa-calendar-day" aria-hidden="true"></i>
-                            <span>Get Today’s Backup</span>
-                        </a>
-                    </article>
-                    <article class="shortcut-choice-card">
-                        <h2>Back Up Selected Items</h2>
-                        <p>Open the photo picker and back up the items you choose, regardless of when they were captured.</p>
-                        <a class="shortcut-download-button" href="https://www.icloud.com/shortcuts/ec942e301b9b43be9fd17d10a2d84d74" aria-label="Get the Back Up Selected Items shortcut">
-                            <i class="fas fa-images" aria-hidden="true"></i>
-                            <span>Get Selected Items Backup</span>
-                        </a>
-                    </article>
-                </div>
-                <p style="margin-top: 22px;"><a href="shortcutsetting.html">View setup instructions</a></p>
-            </div>
-
+            <header class="sc-heading">
+                <span>TorchPhoto PRO</span>
+                <h1>Backup Shortcuts</h1>
+                <p>Choose a shortcut to add to Apple Shortcuts.</p>
+            </header>
+            <section class="sc-options" aria-label="Download a shortcut">
+                <article>
+                    <svg viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="M5 10a12 12 0 1 1-.4 11M5 3.8V10h6.2M16 9.5V16l5 3"/>
+                    </svg>
+                    <div><h2>Back Up Today’s Items</h2>
+                    <p>Upload everything captured today, on demand or on a schedule.</p></div>
+                    <a href="https://www.icloud.com/shortcuts/b84835b9b366486c8a3797c65c819bc3" aria-label="Get Back Up Today’s Items on iCloud">Get Shortcut <span aria-hidden="true">↗</span></a>
+                </article>
+                <article>
+                    <svg viewBox="0 0 32 32" aria-hidden="true">
+                        <rect x="3" y="7" width="23" height="20" rx="4"/>
+                        <path d="M8 3.5h17A5 5 0 0 1 30 8.5V21M3 22l6-6 5 5 4-4 8 8"/>
+                        <circle cx="18" cy="12" r="1.6"/>
+                    </svg>
+                    <div><h2>Back Up Selected Items</h2>
+                    <p>Pick photos and videos from any date each time you run it.</p></div>
+                    <a href="https://www.icloud.com/shortcuts/ec942e301b9b43be9fd17d10a2d84d74" aria-label="Get Back Up Selected Items on iCloud">Get Shortcut <span aria-hidden="true">↗</span></a>
+                </article>
+            </section>
+            <section id="setup" class="sc-setup">
+                <h2>Set up your first backup</h2>
+                <ol>
+                    <li><h3>Connect your server</h3><p>Add an FTP, SFTP, SMB, or WebDAV server in TorchPhoto. Check that you can open the destination folder. For date-based backups, allow access to the photos you want to include.</p></li>
+                    <li><h3>Choose a shortcut</h3><p>Tap <b>Get Shortcut</b> above or go to <b>Settings → Set Up Shortcut</b> in TorchPhoto. In Shortcuts, choose the <b>Server</b> and <b>Folder</b> for this backup. You can change either later in the shortcut editor.</p></li>
+                    <li><h3>Run a test backup</h3><p>Run the shortcut once and check <b>Upload Logs</b> on the Upload screen. For a daily schedule, <a href="#automation-triggers">set up an automation</a> with Back Up Today’s Items.</p></li>
+                </ol>
+                <aside><strong>Before you run it</strong><p>Shortcuts can use cellular data even when <b>Upload over Wi-Fi only</b> is on. To keep a local copy of new uploads, turn on Torch Storage on the Upload screen.</p></aside>
+            </section>
+            <h2 class="sc-more">Options and troubleshooting</h2>
             <div class="guide-list">
                 <details class="guide-item" id="shortcuts-auto-upload">
                     <summary><span class="guide-number">1.</span> Choose Your Backup Shortcut</summary>
@@ -176,7 +130,7 @@
                 <details class="guide-item" id="automation-triggers">
                     <summary><span class="guide-number">5.</span> Set Up an Automation</summary>
                     <div class="guide-content">
-                        <p>In the Shortcuts app, create a <b>Personal Automation</b> that runs <b>Back Up Today’s Items</b> at your preferred time or when your device connects to a charger. Choose automatic execution if your iOS version and trigger offer that option.</p>
+                        <p>In the Shortcuts app, create a <b>Personal Automation</b> that runs <b>Back Up Today’s Items</b> at your preferred time or when your device connects to a charger or joins your home Wi-Fi network. Choose automatic execution if your iOS version and trigger offer that option.</p>
                         <p><b>Back Up Selected Items</b> is suited to manual use, such as launching it from Shortcuts or the Action Button. Its photo picker requires your input, even if an automation starts it.</p>
                     </div>
                 </details>
@@ -196,6 +150,7 @@
                     </div>
                 </details>
             </div>
+            <p class="sc-note">To bring back the Shortcuts tip on the Upload screen, choose <b>Reset Tips</b> at the bottom of Settings.</p>
         </div>
     </main>
 
@@ -257,13 +212,13 @@
             const hash = window.location.hash;
             if (!hash) return;
 
-            const target = document.querySelector(hash);
+            const target = document.getElementById(hash.slice(1));
             if (!target) return;
 
             if (target.classList.contains('guide-item')) {
                 target.open = true;
                 requestAnimationFrame(() => {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    target.scrollIntoView({ behavior: 'instant', block: 'start' });
                 });
             }
         }
