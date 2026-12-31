@@ -173,6 +173,63 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .plan-price small { font-size: 14px; letter-spacing: 0; color: var(--muted); font-weight: 400; }
 .pricing-card p { font-size: 16px; line-height: 1.65; color: var(--muted); }
 .purchase-card > .price-note { grid-column: 1 / -1; margin-top: 42px; font-size: 14px; }
+.more-pro {
+    padding-block: clamp(56px, 7vw, 108px);
+    background: var(--surface);
+}
+.more-pro h2 {
+    margin-bottom: clamp(28px, 3vw, 46px);
+    font-size: clamp(32px, 3.6vw, 54px);
+    line-height: 1.12;
+    font-weight: 610;
+    letter-spacing: -.04em;
+}
+.more-pro dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 7%;
+}
+.more-pro dl > div {
+    min-width: 0;
+    border-top: 1px solid rgba(217,186,140,.23);
+    padding-block: clamp(26px, 3vw, 46px);
+}
+.more-pro dt {
+    width: fit-content;
+    max-width: 100%;
+    color: var(--gold-light);
+    font-weight: 630;
+    font-size: clamp(28px, 2.5vw, 38px);
+    line-height: 1.16;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+    @media screen and (forced-colors: none) {
+        .more-pro dt {
+            background-image: var(--grain), linear-gradient(113deg, #d3a461, #f5d89d 24%, #ffebbb 42%, #ddb16c 72%, #f4d39a);
+            background-blend-mode: soft-light, normal;
+            background-size: 116px 116px, 100% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    }
+}
+.more-pro dd {
+    margin-top: 13px;
+    max-width: 56ch;
+    font-size: clamp(17px, 1.24vw, 19px);
+    line-height: 1.58;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+@media (max-width:820px) {
+    .more-pro dl { grid-template-columns: minmax(0, 1fr); }
+    .more-pro dt { font-size: clamp(26px, 6.8vw, 32px); }
+}
+
 footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px; padding-block: 22px; }
 
 
@@ -439,6 +496,70 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
                     </div>
                     <p class="price-note">Prices shown above are in USD. Your current price is shown in local currency in the app before purchase, and may vary by storefront, currency, or applicable tax.</p>
                 </div>
+            </div>
+        </section>
+
+        <section class="more-pro" aria-labelledby="more-pro-title">
+            <div class="container">
+                <h2 id="more-pro-title">More PRO features</h2>
+                <dl>
+                    <div>
+                        <dt>Torch Storage</dt>
+                        <dd>Save photos, videos, and Live Photos at full quality in TorchPhoto. View them offline without adding them to the Photos app. If you switch back to Free, you can still view, share, or remove saved copies.</dd>
+                    </div>
+                    <div>
+                        <dt>Backup &amp; Restore</dt>
+                        <dd>Moving to a new device? Back up a server’s thumbnails, photo details, and supported settings. You can include originals saved in Torch Storage, too.</dd>
+                    </div>
+                    <div>
+                        <dt>Upload with Auto Detection</dt>
+                        <dd>Link an album to a server folder. On the server list, tap the number on the upload button to send just the items missing from that folder.</dd>
+                    </div>
+                    <div>
+                        <dt>Thumbnails for New Files</dt>
+                        <dd>Pick the folders you use most. When you open TorchPhoto, it creates missing thumbnails without making you visit each folder.</dd>
+                    </div>
+                    <div>
+                        <dt>Upload options</dt>
+                        <dd>Choose whether to include Live Photo videos, portraits, RAW files, bursts, and screenshots. You can also convert HEIC photos to JPEG before uploading.</dd>
+                    </div>
+                    <div>
+                        <dt>Thumbnail sharing</dt>
+                        <dd>Share more than 1,000 thumbnails at once and send the next set without waiting 30 minutes.</dd>
+                    </div>
+                    <div>
+                        <dt>Timeline Search &amp; Insights</dt>
+                        <dd>Search by keyword and filter the results by year, month, or day. Open Insights to browse by camera, lens, or file type.</dd>
+                    </div>
+                    <div>
+                        <dt>Metadata Scan &amp; Deep Scan</dt>
+                        <dd>Make photo details like keywords searchable for items with thumbnails. If a keyword is missing, Deep Scan checks the original file.</dd>
+                    </div>
+                    <div>
+                        <dt>Photo Prefetch</dt>
+                        <dd>Turn on Auto-Load Original and Photo Prefetch to load nearby photos in advance. You’ll spend less time waiting as you swipe.</dd>
+                    </div>
+                    <div>
+                        <dt>TimeMapStamp shortcuts</dt>
+                        <dd>Touch and hold a photo’s date to open that day in the Timeline. Touch and hold the mini map to explore photos taken nearby.</dd>
+                    </div>
+                    <div>
+                        <dt>Quick Tools</dt>
+                        <dd>Choose which tools appear at the bottom of a folder and arrange them in the order you use them.</dd>
+                    </div>
+                    <div>
+                        <dt>Quick Actions</dt>
+                        <dd>Save up to three folders. Touch and hold the TorchPhoto icon on your Home Screen to open a saved folder or the Timeline.</dd>
+                    </div>
+                    <div>
+                        <dt>Photo widget</dt>
+                        <dd>Pick a folder on your server and see its photos on your Home Screen.</dd>
+                    </div>
+                    <div>
+                        <dt>Hide files and folders by name</dt>
+                        <dd>Enter the first few characters of a name to hide matching files and folders. TorchPhoto also skips them when creating thumbnails or scanning metadata.</dd>
+                    </div>
+                </dl>
             </div>
         </section>
     </main>
