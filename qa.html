@@ -1202,16 +1202,31 @@
                 </details>
 
                 <details class="guide-item">
-                    <summary>Why does a folder show a four-image preview?</summary>
+                    <summary>Can I replace the automatic four-image folder preview with one photo?</summary>
                     <div class="guide-content">
-                        <p>When suitable child thumbnails are available, TorchPhoto can combine them into a compact folder preview. The preview is only a visual guide and does not change the contents of the folder.</p>
+                        <p>Yes. Open the folder, tap <b>More (…)</b> in the upper-right corner and choose <b>Folder Thumbnail</b>. Select one photo to fill the cover, then tap the arrow and <b>Set</b>. You can also combine up to four photo or video thumbnails.</p>
                     </div>
                 </details>
 
-                <details class="guide-item">
-                    <summary>Why does a folder not have a preview image yet?</summary>
+                <details class="guide-item" id="folder-cover-subfolders">
+                    <summary>Can I use photos from different subfolders on the same folder cover?</summary>
                     <div class="guide-content">
-                        <p>The folder may not contain supported media, its child thumbnails may not have been generated, or the server may currently be offline. Open the folder or generate thumbnails, then refresh after the required previews are available.</p>
+                        <p>Yes. Start in the folder you want to customize and open <b>Folder Thumbnail</b> from the <b>More (…)</b> menu. Your selections stay in place as you move between its subfolders. The cover applies to the folder where you started.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="folder-cover-missing">
+                    <summary>Why is a folder preview missing, or why can’t I select a photo for the cover?</summary>
+                    <div class="guide-content">
+                        <p>Folder previews use available thumbnails. If a photo or video has no thumbnail yet, connect to your server and generate its thumbnail. Then open <b>Folder Thumbnail</b> again.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="folder-cover-reset">
+                    <summary>Does changing or resetting a folder cover affect the files on my NAS?</summary>
+                    <div class="guide-content">
+                        <p>No. TorchPhoto saves the cover on your device. Your original photos, videos and folders on the NAS stay unchanged.</p>
+                        <p>To restore the automatic preview, open <b>More (…) → Folder Thumbnail</b> in that folder. With no items selected, tap <b>Reset</b> in the lower-left corner and confirm.</p>
                     </div>
                 </details>
 
@@ -1411,7 +1426,7 @@
                 <details class="guide-item" id="pro-backup-restore">
                     <summary>What is included in PRO Backup &amp; Restore?</summary>
                     <div class="guide-content">
-                        <p>A backup can include generated thumbnails for the selected server, captions, timeline and supported metadata records, folder tags, metadata display and Custom Popup preferences, Timeline search presets, recent upload history, supported app settings, and an eligible widget folder selection associated with that server. Supported settings include app language and theme, Image Background, original auto-loading and mobile data permission, Download countdown, Photo Prefetch, image enhancement, video pairing, HDR display, TimeMapStamp, and Quick Start.</p>
+                        <p>A backup can include generated thumbnails for the selected server, captions, timeline and supported metadata records, folder tags, custom folder covers, metadata display and Custom Popup preferences, Timeline search presets, recent upload history, supported app settings, and an eligible widget folder selection associated with that server. Supported settings include app language and theme, Image Background, original auto-loading and mobile data permission, Download countdown, Photo Prefetch, image enhancement, video pairing, HDR display, TimeMapStamp, and Quick Start.</p>
                         <p>It can also include your <a href="#thumbnails-for-new-files">Thumbnails for New Files</a> folders, <a href="#upload-with-auto-detection">Upload with Auto Detection</a> destinations and albums, and their Wi-Fi-only settings. For automatic upload settings to be restored, TorchPhoto needs to match the saved servers and albums on your device.</p>
                         <p>If you have originals in Torch Storage, a checked option lets you include saved copies for the selected server. Uncheck it to exclude those files. The backup does not copy your whole NAS or include server passwords.</p>
                     </div>
