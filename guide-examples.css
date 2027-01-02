@@ -16,23 +16,29 @@
 .tp-guide .guide-copy h3 { font-size:21px; line-height:1.25; }
 .tp-guide .guide-copy a,.tp-guide .page-hero p a { color:#095ab7; text-underline-offset:3px; }
 .tp-guide #send-diagnostics .guide-copy a { color:white; }
-.tp-demo .demo-tap { opacity:0; }
+
 @media(max-width:800px) {
     .tp-guide .guide-body, .tp-guide :is(#vpn-ftp-security,#instant-thumbnail-generation,#send-diagnostics) .guide-body {
         grid-template-columns:minmax(0,1fr); gap:22px; padding-top:16px;
     }
     .tp-visual { max-width:390px; margin:auto; position:static; }
 }
+
+.tp-demo [data-fx] { transform-box:fill-box; transform-origin:center; }
+.tp-demo [data-fx^="fill "] { transform-origin:left center; }
+.tp-demo :is([data-fx^="tap "],[data-fx^="out "]) { opacity:0; }
+.tp-play { display:none; }
 @media (prefers-reduced-motion:no-preference) {
-    .tp-guide [open] .tp-demo :is(.demo-appear,.demo-fill,.demo-tap,.demo-rotate) {
-        animation: tp-appear .63s ease-out calc(var(--step)*.39s) both;
-        transform-box:fill-box; transform-origin:center;
+    .tp-play:not([hidden]) {
+        display:flex; align-items:center; justify-content:center; gap:6px; min-height:44px; min-width:100px;
+        margin:4px auto 0; border:0; background:transparent; cursor:pointer; color:#095ab7;
+        font:550 14px/1.3 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
     }
-    .tp-guide [open] .tp-demo .demo-tap { animation-name:tp-tap; }
-    .tp-guide [open] .tp-demo .demo-rotate { animation-name:tp-rotate; }
-    .tp-guide [open] .tp-demo .demo-fill { animation:tp-fill 1.9s ease-in-out .3s both; transform-origin:left; }
 }
-@keyframes tp-appear { from {opacity:0;transform:translateY(4px)} to {opacity:1;transform:translateY(0)} }
-@keyframes tp-fill { from {transform:scaleX(.04)} to {transform:scaleX(1)} }
-@keyframes tp-tap { 0%{opacity:0;transform:scale(.5)} 35%{opacity:.9;transform:scale(.78)} 100%{opacity:0;transform:scale(1.65)} }
-@keyframes tp-rotate { from {opacity:0;transform:rotate(-90deg)} to {opacity:1;transform:rotate(0)} }
+.tp-play:focus-visible { outline:2px solid currentColor; border-radius:12px; }
+.tp-play svg > * { display:none; }
+.tp-play[data-state="playing"] path,
+.tp-play[data-state="finished"] use:last-child,
+.tp-play:is([data-state="paused"],[data-state="ready"]) use:first-of-type {display:block;}
+@media (forced-colors:active) { .tp-demo { forced-color-adjust:none; } }
+.tp-guide :is(#vpn-ftp-security,#instant-thumbnail-generation,#send-diagnostics) .tp-play {color:#fff;}
