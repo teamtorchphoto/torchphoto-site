@@ -129,8 +129,21 @@
 
             <div class="guide-list">
 
-                <details class="guide-item" id="v20-9" open>
-                    <summary>v20.9 <span class="review-status">Coming soon</span></summary>
+                <details class="guide-item" id="v21-0" open>
+                    <summary>v21.0 <span class="review-status">Coming soon</span></summary>
+                    <div class="guide-content">
+                        <p><strong>1. More accurate upload counts</strong> : Fixed an issue where Automatic Upload Detection could count previously uploaded files as new because of differences in capitalization or numbers added to filenames. TorchPhoto checks the destination folder again before uploading to avoid sending duplicates.</p>
+
+                        <p><strong>2. More reliable Live Photo backups</strong> : When Live Photo uploads are enabled, TorchPhoto checks that both the photo and its paired video are on the server before marking a Live Photo as backed up.</p>
+
+                        <p><strong>3. Retry upload checks</strong> : Items that TorchPhoto couldn’t verify are kept separate from the upload count. When only unverified items remain, tap the retry button to check again or switch to manual upload.</p>
+
+                        <p><strong>4. App Store update indicator</strong> : When a newer version is available for your device, the More (…) button in the server list briefly changes to a pair of blue arrows forming a circle. Open the menu to see the new version number and tap it to visit the App Store.</p>
+                    </div>
+                </details>
+
+                <details class="guide-item" id="v20-9">
+                    <summary>v20.9 <time class="release-date" datetime="2027-01-02">January 2, 2027</time></summary>
                     <div class="guide-content">
                         <p>Fixed various bugs and improved usability.</p>
                     </div>
