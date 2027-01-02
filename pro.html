@@ -88,6 +88,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 .hero h1 span { color: var(--accent); letter-spacing: -.045em; font-weight: 520; }
 .hero-copy p { max-width: min(95%, 29em); font-size: clamp(18px,1.48vw,22px); line-height: 1.62; margin-top: 24px; color: #d1cac0; text-wrap: pretty; letter-spacing: -.012em; }
+.hero-copy p a { color: var(--gold-light); text-decoration-thickness: 1px; text-decoration-color: var(--accent); white-space: nowrap; }
+.hero-copy p a:is(:hover,:focus-visible) { color: #fff; text-decoration-color: currentColor; }
 .hero-actions { margin-top: 29px; }
 .hero-actions a { gap: 13px; font-size: 16px; font-weight: 560; }
 .hero-actions a [aria-hidden] { font-size: 20px; transition: transform .25s var(--ease); }
@@ -167,11 +169,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .purchase-card h2 { grid-column: 1; font-size: clamp(38px,4vw,64px); line-height: 1.07; letter-spacing: -.048em; font-weight: 620; }
 .purchase-card > p { grid-column: 1; margin-top: 20px; font-size: 18px; color: var(--muted); }
 .pricing-grid { grid-column: 2; grid-row: 1 / 5; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(22px,3vw,58px); }
-.pricing-card h3 { font-size: 22px; line-height: 1.25; font-weight: 560; letter-spacing: -.025em; }
-.plan-price { display: flex; gap: 8px; align-items: baseline; color: var(--accent); margin: 24px 0 20px; font-size: clamp(40px,4.3vw,66px); line-height: 1; font-weight: 550; letter-spacing: -.035em; }
-.plan-price small { font-size: 14px; letter-spacing: 0; color: var(--muted); font-weight: 400; }
-.pricing-card p { font-size: 16px; line-height: 1.65; color: var(--muted); }
-.purchase-card > .price-note { grid-column: 1 / -1; margin-top: 42px; font-size: 14px; }
+.pricing-card h3 { font-size: clamp(24px,2.1vw,30px); line-height: 1.25; font-weight: 560; letter-spacing: -.025em; }
+.plan-price { display: flex; gap: 10px; align-items: baseline; color: var(--accent); margin: 24px 0 20px; font-size: clamp(54px,5.5vw,84px); line-height: 1; font-weight: 550; letter-spacing: -.035em; }
+.plan-price small { font-size: clamp(17px,1.4vw,21px); letter-spacing: 0; color: var(--muted); font-weight: 400; white-space: nowrap; }
+.pricing-card p { font-size: clamp(17px,1.35vw,19px); line-height: 1.6; color: var(--muted); }
+.purchase-card > .price-note { grid-column: 1 / -1; margin-top: 42px; font-size: 16px; }
 .more-pro {
     padding-block: clamp(56px, 7vw, 108px);
     background: var(--surface);
@@ -402,7 +404,7 @@ footer { color: var(--muted); background: var(--charcoal-deep); font-size: 14px;
             <div class="container hero-grid">
                 <div class="hero-copy">
                     <h1>TorchPhoto <span>PRO</span></h1>
-                    <p>Browse every registered server, bring generated thumbnails into one timeline, automate backups, and remove the limits around larger photo and video libraries.</p>
+                    <p>Browse all your servers in one timeline and automate backups. Experience an app that keeps getting better with <a href="update.html">regular updates</a> shaped by feedback from users like you.</p>
                     <div class="hero-actions">
                         <a href="#features">Explore PRO Features <span aria-hidden="true">↓</span></a>
                     </div>
